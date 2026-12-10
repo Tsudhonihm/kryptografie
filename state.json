@@ -8,10 +8,10 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // ACTIVE_PQC_DEBATE_MIGRATIN",
+  "label": "STATE: CONFLICT // PQC DEBATE ACTIVE, NO IMM",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-10 11:30:22 UTC"
+  "updated_at": "2026-12-10 11:31:09 UTC"
 }
