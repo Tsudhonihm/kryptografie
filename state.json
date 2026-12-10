@@ -8,10 +8,10 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQ RACE ON. TIMELINES UNC",
+  "label": "STATE: CONFLICT // SPLIT: PQ RACES VS DREAD",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-10 14:21:25 UTC"
+  "updated_at": "2026-12-10 14:22:00 UTC"
 }
