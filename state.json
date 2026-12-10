@@ -1,0 +1,17 @@
+{
+  "state": "conflict",
+  "ring_color": "#f59e0b",
+  "sphere_light": "#fde047",
+  "sphere_mid": "#0284c7",
+  "sphere_dark": "#78350f",
+  "sphere_rim": "#f59e0b",
+  "hex_tag": "0x7C_CONFLICT",
+  "emoji": "\ud83e\uddd0",
+  "mode": "conflict-active",
+  "label": "STATE: CONFLICT // CRYPTO_DEBATE_HEATED_PQC",
+  "sources": {
+    "farcaster_count": 0,
+    "hackernews_count": 8
+  },
+  "updated_at": "2026-12-10 01:24:28 UTC"
+}
