@@ -8,10 +8,10 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // SPLIT ON QUANTUM THREAT",
+  "label": "STATE: CONFLICT // PQ RACE ON\u2014ETH ACTS UP",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-10 16:22:45 UTC"
+  "updated_at": "2026-12-10 17:02:40 UTC"
 }
