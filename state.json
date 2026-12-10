@@ -8,10 +8,10 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // ACTIVE PQC ROLLOUT VS DOUB",
+  "label": "STATE: CONFLICT // PQC RACE ON \u2014 SPLIT TIMELI",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-10 14:31:29 UTC"
+  "updated_at": "2026-12-10 14:32:11 UTC"
 }
