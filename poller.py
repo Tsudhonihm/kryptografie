@@ -58,7 +58,7 @@ def fetch_farcaster_casts():
     if not api_key or api_key == "your_neynar_key_here":
         return []
     try:
-        params = urllib.parse.urlencode({"q": "quantum cryptography", "limit": 8})
+        params = urllib.parse.urlencode({"q": "quantum", "limit": 8})
         host = "api.neynar.com"
         path = "/v2/farcaster/cast/search"
         url = f"https://{host}{path}?{params}"
@@ -166,6 +166,7 @@ def update_state_file():
     with open("state.json", "w") as f:
         json.dump(output, f, indent=2)
     print(f"[{output['updated_at']}] Updated state.json -> {state_key} ({label})")
+    os.system('git add state.json && git commit -m "Sync live sentiment" --quiet && git push --quiet')
 
 if __name__ == "__main__":
     print("Kryptografie ($KRYPT) Dual-Source Poller started (5-min cycle)...")
