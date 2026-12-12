@@ -8,10 +8,10 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // QUANTUM_MIGRATION_DEBATE_R",
+  "label": "STATE: CONFLICT // ACTIVE MIGRATION, DEBATE R",
   "sources": {
     "farcaster_count": 8,
-    "hackernews_count": 0
+    "hackernews_count": 8
   },
-  "updated_at": "2026-12-12 12:00:21 UTC"
+  "updated_at": "2026-12-12 12:05:44 UTC"
 }
