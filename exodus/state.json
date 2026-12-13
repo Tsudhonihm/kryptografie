@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // ACTIVE_MIGRATION",
+  "label": "STATE: CONFLICT // ACTIVE PQC ROLLOUT",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-13 09:09:02 UTC",
+  "updated_at": "2026-12-13 09:54:12 UTC",
   "top_reply": "X TOP: @Legend_whale1 \u2014 \"LFG Follow back let's PUMP this together\""
 }
