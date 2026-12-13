@@ -172,8 +172,39 @@ def update_state_file():
 
     with open("state.json", "w") as f:
         json.dump(output, f, indent=2)
-    print(f"[{output['updated_at']}] Updated state.json -> {state_key} ({label})")
-    os.system('git add state.json && git commit -m "Sync live sentiment" --quiet && git push --quiet')
+
+    hue_names = {
+        "fortified": "Royal Violet",
+        "secure": "Emerald Green",
+        "vigilant": "Cyan Blue",
+        "neutral": "Silver Slate",
+        "conflict": "Amber Yellow",
+        "anxious": "Solar Orange",
+        "breach": "Crimson Red",
+        "blackout": "Obsidian Void"
+    }
+    meta = {
+        "name": "Kryptografie ($KRYPT) — Live Sentiment Barometer",
+        "description": "A living 3D cryptographic mood ring on Base tracking real-time sentiment around the quantum computing vs. cryptography debate.",
+        "image": "https://github.io",
+        "animation_url": "https://github.io",
+        "external_url": "https://github.io",
+        "attributes": [
+            {"trait_type": "Network", "value": "Base"},
+            {"trait_type": "Sentiment State", "value": state_key.capitalize()},
+            {"trait_type": "Mood Ring Hue", "value": hue_names.get(state_key, output.get("ring_color", "Amber Yellow"))},
+            {"trait_type": "Kinetic Mode", "value": output.get("mode", "").replace("-", " ").title()},
+            {"trait_type": "Hex Signature", "value": output.get("hex_tag", "")},
+            {"trait_type": "Signal Emblem", "value": output.get("emoji", "")},
+            {"trait_type": "Farcaster Signal", "value": f"{len(fc_posts)} Casts"},
+            {"trait_type": "Hacker News Signal", "value": f"{len(hn_posts)} Posts"}
+        ]
+    }
+    with open("metadata.json", "w") as f:
+        json.dump(meta, f, indent=2)
+
+    print(f"[{output['updated_at']}] Updated state.json & metadata.json -> {state_key} ({label})")
+    os.system('git add state.json metadata.json && git commit -m "Sync live sentiment & metadata" --quiet && git push --quiet')
 
 if __name__ == "__main__":
     print("Kryptografie ($KRYPT) Dual-Source Poller started (5-min cycle)...")
