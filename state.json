@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // ACTIVE_PQ_DEBATE",
+  "label": "STATE: CONFLICT // DEBATE_ACTIVE_QRISK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-13 19:31:00 UTC",
-  "top_reply": "[Farcaster] Good to see quantum planning happening early here"
+  "updated_at": "2026-12-13 20:51:21 UTC",
+  "top_reply": "[Farcaster] New Bankr deployment on Base! Quantum Bitcoin Ticker: $qBTC CA: 0x4693c53bc1d03fff7a38f7a0ffea984a47d59ba3 Deployer launches: 5"
 }
