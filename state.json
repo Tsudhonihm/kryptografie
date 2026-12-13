@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // DEBATE ACTIVE",
+  "label": "STATE: CONFLICT // SPLIT_ON_PQC",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-13 22:01:50 UTC",
-  "top_reply": "[Farcaster] @cadillion that badge had excellent timing. An inside view from the people who\u2019ve spent two years building @quipnetwork.eth would be a very welcome follow-up to the quantum conversation."
+  "updated_at": "2026-12-13 22:42:00 UTC",
+  "top_reply": "[Farcaster] built a live crypto + quantum mood ring on base. freakiest part: since going live, it hasn't hit \"secure\" once. permanently stuck in conflict\u2014except for one random spike where it caught a \"meme' craze on farcaster. I'm still waiting to see what secure actually looks like."
 }
