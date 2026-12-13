@@ -1,3 +1,4 @@
+import re
 import os
 import json
 import time
@@ -162,7 +163,12 @@ def update_state_file():
     output["label"] = label
     output["sources"] = {"farcaster_count": len(fc_posts), "hackernews_count": len(hn_posts)}
     output["updated_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
-    if os.path.exists("state.json"):
+    live_top = fc_posts[0] if fc_posts else (hn_posts[0] if hn_posts else "")
+    if live_top:
+        clean_top = re.sub(r"<[^>]+>", " ", live_top)
+        clean_top = " ".join(clean_top.split())
+        output["top_reply"] = clean_top
+    elif os.path.exists("state.json"):
         try:
             old_data = json.load(open("state.json"))
             if "top_reply" in old_data:

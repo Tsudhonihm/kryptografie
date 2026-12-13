@@ -288,7 +288,7 @@
     document.getElementById('hexTag').textContent = s.hex_tag;
     document.getElementById('centerEmoji').textContent = s.emoji;
     document.getElementById('stateLabel').setAttribute('fill', s.ring_color);
-    if (s.top_reply && document.getElementById('topReplyLabel')) { document.getElementById('topReplyLabel').textContent = s.top_reply.slice(0, 72); }
+    if (s.top_reply && document.getElementById('topReplyLabel')) { document.getElementById('topReplyLabel').textContent = s.top_reply.length > 72 ? s.top_reply.slice(0, 69) + '...' : s.top_reply; }
       document.getElementById('stateLabel').textContent = s.label;
 
     const assembly = document.getElementById('sphereAssembly');
