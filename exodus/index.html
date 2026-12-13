@@ -112,7 +112,8 @@
   <circle cx="210" cy="210" r="160" fill="url(#ringGlow)"/>
   <circle cx="210" cy="210" r="134" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 5"/>
   <circle id="moodRing" cx="210" cy="210" r="114" fill="#ffffff" stroke="#0ea5e9" stroke-width="14"/>
-  <image id="crestWatermark" href="./krypt-coa-token.png" x="115" y="115" width="190" height="190" opacity="0.16" preserveAspectRatio="xMidYMid meet" style="transform-origin: 210px 210px;"/>
+  <clipPath id="ringClip"><circle cx="210" cy="210" r="106"/></clipPath>
+  <image id="crestWatermark" clip-path="url(#ringClip)" href="./krypt-coa-token.png" x="115" y="115" width="190" height="190" opacity="0.16" preserveAspectRatio="xMidYMid meet" style="transform-origin: 210px 210px;"/>
 
   <text x="210" y="68" fill="#64748b" font-size="14" text-anchor="middle" letter-spacing="10">◈ ⬡ ⟁ ⌘ ⧖ ⌖</text>
   <text x="210" y="362" fill="#64748b" font-size="14" text-anchor="middle" letter-spacing="10">⌖ ⧖ ⌘ ⟁ ⬡ ◈</text>
