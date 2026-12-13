@@ -1,13 +1,41 @@
 {
-  "name": "Kryptografie ($KRYPT) — Live Sentiment Barometer",
+  "name": "Kryptografie ($KRYPT) \u2014 Live Sentiment Barometer",
   "description": "A living 3D cryptographic mood ring on Base tracking real-time sentiment around the quantum computing vs. cryptography debate.",
   "image": "https://github.io",
   "animation_url": "https://github.io",
   "external_url": "https://github.io",
   "attributes": [
-    { "trait_type": "Network", "value": "Base" },
-    { "trait_type": "Standard", "value": "ERC-721 Live" },
-    { "trait_type": "Signal Sources", "value": "Farcaster + Hacker News" },
-    { "trait_type": "Subject", "value": "Quantum Computing vs. Cryptography" }
+    {
+      "trait_type": "Network",
+      "value": "Base"
+    },
+    {
+      "trait_type": "Sentiment State",
+      "value": "Conflict"
+    },
+    {
+      "trait_type": "Mood Ring Hue",
+      "value": "Amber Yellow"
+    },
+    {
+      "trait_type": "Kinetic Mode",
+      "value": "Conflict Active"
+    },
+    {
+      "trait_type": "Hex Signature",
+      "value": "0x7C_CONFLICT"
+    },
+    {
+      "trait_type": "Signal Emblem",
+      "value": "\ud83e\uddd0"
+    },
+    {
+      "trait_type": "Farcaster Signal",
+      "value": "8 Casts"
+    },
+    {
+      "trait_type": "Hacker News Signal",
+      "value": "8 Posts"
+    }
   ]
 }
