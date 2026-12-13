@@ -186,9 +186,9 @@ def update_state_file():
     meta = {
         "name": "Kryptografie ($KRYPT) — Live Sentiment Barometer",
         "description": "A living 3D cryptographic mood ring on Base tracking real-time sentiment around the quantum computing vs. cryptography debate.",
-        "image": "https://github.io",
-        "animation_url": "https://github.io",
-        "external_url": "https://github.io",
+        "image": "https://tsudhonihm.github.io/kryptografie/krypt-coa-token.png",
+        "animation_url": "https://tsudhonihm.github.io/kryptografie/index.html",
+        "external_url": "https://tsudhonihm.github.io/kryptografie/",
         "attributes": [
             {"trait_type": "Network", "value": "Base"},
             {"trait_type": "Sentiment State", "value": state_key.capitalize()},
