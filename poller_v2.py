@@ -173,7 +173,7 @@ def update_state_file():
     with open("state.json", "w") as f:
         json.dump(output, f, indent=2)
     print(f"[{output['updated_at']}] Updated state.json -> {state_key} ({label})")
-#    os.system('git add state.json && git commit -m "Sync live sentiment" --quiet && git push --quiet')
+    os.system('git add state.json && git commit -m "Sync live sentiment" --quiet && git push --quiet')
 
 if __name__ == "__main__":
     print("Kryptografie ($KRYPT) Dual-Source Poller started (5-min cycle)...")
