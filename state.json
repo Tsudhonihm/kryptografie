@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // MASS FUND MIGRATION FROM QC",
+  "label": "STATE: ANXIOUS // $30B FLEEING QUANTUM RISK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-14 10:56:26 UTC",
-  "top_reply": "[Farcaster] MONDAY. DIGEST \u200b The week. BTC closed at $47,587, +2.5% - first green weekly bar since October, ending a nine-week decline (-46%). Weekend. Rebound to $48,721, Monday morning pullback to $47,200. Fear & Greed index around 5/100. \u200b ETF. $571M returned after six weeks of outflows. Almost all inflow came from Fidelity, not BlackRock. A test, not a reversal. AI. The week\u2019s trigger was quantum fear, not the Fed rate. After the NSA warning, BTC dipped below $51,000. \u200b Noise or signal Noise: \u201cBitcoin at risk from AI.\u201d Signal: can networks move to post-quantum cryptography in time? \u200b Noise: talk of \u201cthe bottom.\u201d Signal: weekend volume was 5K BTC/day vs 32K a week earlier. Bottom line. Panic eased; the question remains: upgrades vs AI speed. \u200b What to unpack? One word."
+  "updated_at": "2026-12-14 11:11:36 UTC",
+  "top_reply": "[Farcaster] The Ether, December 13 - Ethlabs Week 25: Hegot\u00e1 cut to post-quantum scope - ethresear.\u200bch talk examines how the realized transaction order leaks - ethresear.\u200bch post benchmarks a Solidity SLH-DSA verifier https://ethernews.org/day/2026-12-13"
 }
