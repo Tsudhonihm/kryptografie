@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // $30B FLED QS VULN ADDRS",
+  "label": "STATE: ANXIOUS // MASS FUND MIGRATION LIVE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-14 13:19:58 UTC",
-  "top_reply": "[Farcaster] The QNS sale just went live, and I finally snagged my two Q-names! Quantum-proof identities for life with no annual \"renewal fee\" scams... I mean, who can resist? tannnkkkkzzz frenpais @mrfranc @cassie \ud83d\ude3b"
+  "updated_at": "2026-12-14 13:25:04 UTC",
+  "top_reply": "[Farcaster] Ethereum launches a Hegot\u00e1 devnet to test post-quantum wallet signatures and quantum-resistant validator key registration The developer test network lets eligible validators register quantum-resistant keys without changing how they vote, a step toward protecting Ethereum from future quantum computers. https://ethernews.org/story/ethereum-launches-a-hegot-devnet-to-test-post-2c920573f1?utm_source=farcaster&utm_medium=social&utm_campaign=story"
 }
