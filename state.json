@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // MASS WALLET MIGRATION IN",
+  "label": "STATE: ANXIOUS // MASS WALLET MIGRATION UNDERWAY",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-14 12:39:04 UTC",
+  "updated_at": "2026-12-14 12:44:42 UTC",
   "top_reply": "[Farcaster] \ud83d\udc40 Bitcoin Holders Move $30 Billion Out of Quantum-Vulnerable Addresses in a Week Holders moved more than $30 billion of $BTC out of addresses with exposed public keys between Dec. 3 and Dec. 10. The share of Bitcoin in those addresses fell from 35.9% to 33%. A future quantum computer could attack these addresses. The NSA urged a switch to quantum-resistant tech on Dec. 2, and most moves came within four days. \ud83e\ude99"
 }
