@@ -1,18 +1,18 @@
 {
-  "state": "anxious",
-  "ring_color": "#f97316",
-  "sphere_light": "#fdba74",
-  "sphere_mid": "#ea580c",
-  "sphere_dark": "#7c2d12",
-  "sphere_rim": "#fb923c",
-  "hex_tag": "0x9D_VOLATILE",
-  "emoji": "\u26a1",
-  "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE BTC MIGRATION, PQC TALK",
+  "state": "fortified",
+  "ring_color": "#a855f7",
+  "sphere_light": "#e9d5ff",
+  "sphere_mid": "#7e22ce",
+  "sphere_dark": "#3b0764",
+  "sphere_rim": "#c084fc",
+  "hex_tag": "0x1A_FORTIFIED",
+  "emoji": "\ud83d\udd2e",
+  "mode": "none",
+  "label": "STATE: FORTIFIED // ETH PQ DEVNET SHIPPED",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-14 15:51:19 UTC",
-  "top_reply": "[Farcaster] Appreciate the timestamped rundown \u2014 the ZEC quantum upgrade and ETH update sections are the ones I want to catch up on first."
+  "updated_at": "2026-12-14 16:11:32 UTC",
+  "top_reply": "[Farcaster] Hash functions give AI and quantum computers fewer patterns to exploit. The trade-off: huge signatures, heavier wallets, and complex code. Safer math doesn't remove security risk. It moves it into the implementation."
 }
