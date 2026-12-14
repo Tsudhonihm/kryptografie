@@ -238,7 +238,8 @@
 
   function buildFallbackAttributes(s) {
     const stateTitle = s.state ? s.state.charAt(0).toUpperCase() + s.state.slice(1) : 'Conflict';
-    const hueName = s.mood_ring ? s.mood_ring.split(' (')[0] : 'Solar Orange';
+    const HUE_NAMES = { fortified: 'Royal Violet', secure: 'Emerald Green', vigilant: 'Cyan Blue', neutral: 'Silver Slate', conflict: 'Amber Yellow', anxious: 'Solar Orange', breach: 'Crimson Red', blackout: 'Obsidian Void' };
+    const hueName = s.mood_ring ? s.mood_ring.split(' (')[0] : (HUE_NAMES[s.state] || 'Solar Orange');
     const modeName = (!s.mode || s.mode === 'none')
       ? 'Static'
       : s.mode.replace('-', ' ').replace(/\b\w/g, c => c.toUpperCase());
