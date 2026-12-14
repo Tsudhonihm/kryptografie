@@ -1,18 +1,18 @@
 {
-  "state": "fortified",
-  "ring_color": "#a855f7",
-  "sphere_light": "#e9d5ff",
-  "sphere_mid": "#7e22ce",
-  "sphere_dark": "#3b0764",
-  "sphere_rim": "#c084fc",
-  "hex_tag": "0x1A_FORTIFIED",
-  "emoji": "\ud83d\udd2e",
-  "mode": "none",
-  "label": "STATE: FORTIFIED // ETH PQ DEVNET SHIPPED",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // WHALE MOVES ON QUANTUM FEAR",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-14 16:11:32 UTC",
-  "top_reply": "[Farcaster] Hash functions give AI and quantum computers fewer patterns to exploit. The trade-off: huge signatures, heavier wallets, and complex code. Safer math doesn't remove security risk. It moves it into the implementation."
+  "updated_at": "2026-12-14 16:26:38 UTC",
+  "top_reply": "[Farcaster] Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up The transfer comes amid a surge in activity from long-dormant Bitcoin wallets, as concerns over advances in artificial intelligence and quantum computing prompt a broader reassessment of the cryptocurrency\u2019s security."
 }
