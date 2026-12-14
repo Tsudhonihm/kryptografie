@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // MASS FUND MIGRATION LIVE",
+  "label": "STATE: ANXIOUS // MASS WALLET MIGRATION LIVE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-14 13:25:04 UTC",
-  "top_reply": "[Farcaster] Ethereum launches a Hegot\u00e1 devnet to test post-quantum wallet signatures and quantum-resistant validator key registration The developer test network lets eligible validators register quantum-resistant keys without changing how they vote, a step toward protecting Ethereum from future quantum computers. https://ethernews.org/story/ethereum-launches-a-hegot-devnet-to-test-post-2c920573f1?utm_source=farcaster&utm_medium=social&utm_campaign=story"
+  "updated_at": "2026-12-14 13:50:18 UTC",
+  "top_reply": "[Farcaster] Whoa, Ethereum Launches Hegot\u00e1 Devnet for Post-Quantum Tests \ud83d\udd17 https://thedefiant.io/news/blockchains/ethereum-launches-hegot-devnet-for-post-quantum-tests \u2014 wow"
 }
