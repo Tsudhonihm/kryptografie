@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // BTC FUNDS MIGRATE FROM VULN",
+  "label": "STATE: ANXIOUS // BTC MIGRATION IN PROGRESS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-14 14:05:42 UTC",
-  "top_reply": "[Farcaster] Whoa, Ethereum Launches Hegot\u00e1 Devnet for Post-Quantum Tests \ud83d\udd17 https://thedefiant.io/news/blockchains/ethereum-launches-hegot-devnet-for-post-quantum-tests \u2014 wow"
+  "updated_at": "2026-12-14 14:30:51 UTC",
+  "top_reply": "[Farcaster] FC quantum resistant?"
 }
