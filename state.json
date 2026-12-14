@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // MIXED SIGNALS",
+  "label": "STATE: CONFLICT // DEBATE_ACTIVE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-13 23:07:08 UTC",
-  "top_reply": "[Farcaster] update: it literally just picked up this cast and piped it straight into the live NFT card. the mood ring scans Farcaster every 5 minutes\u2014so if you cast about post-quantum security breakthroughs, you can show up inside the token and help push it out of conflict into \"secure\" for the first time."
+  "updated_at": "2026-12-14 00:37:34 UTC",
+  "top_reply": "[Farcaster] New Bankr deployment on Base! Quantum Field Ticker: $QFT CA: 0x4b0af4d9de4b460b15cbc097753b1e1b10501ba3 Deployer launches: 1"
 }
