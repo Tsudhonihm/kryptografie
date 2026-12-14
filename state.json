@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // SPLIT_ON_QRISK",
+  "label": "STATE: CONFLICT // SPLIT ON Q-RISK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-14 07:48:55 UTC",
-  "top_reply": "[Farcaster] The appeal is obvious, hash functions are the part of the stack everyone already trusts. The hard sell for Ethereum will be signature size and state management in wallets, since users feel that cost on every transaction long before quantum risk shows up."
+  "updated_at": "2026-12-14 08:54:08 UTC",
+  "top_reply": "[Farcaster] New Bankr deployment on Base! Quantum Shift Ticker: $QSHIFT CA: 0x47df35299556801bcc87f43636f3213aaba83ba3 Deployer launches: 1"
 }
