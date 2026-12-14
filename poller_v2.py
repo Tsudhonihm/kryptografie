@@ -106,10 +106,15 @@ def classify_sentiment(posts):
 
     prompt = (
         "Analyze these combined live posts from Farcaster (crypto community) and Hacker News (security engineers) "
-        "regarding cryptography and quantum computing. Classify the blended sentiment into one of three states: "
-        "'secure' (calm/confident in current encryption), 'conflict' (split debate/mixed opinions), or "
-        "'breach' (high threat/urgent quantum or crypto vulnerability warning). "
-        "Respond ONLY with valid JSON: {\"state\": \"secure|conflict|breach\", \"summary\": \"SHORT_CAPS_STATUS_MAX_15_CHARS\"}\n\n"
+        "regarding cryptography and quantum computing. Classify the blended sentiment into one of these states:\n"
+        "- 'fortified': major post-quantum breakthrough or upgrade shipped\n"
+        "- 'secure': calm/confident in current encryption\n"
+        "- 'vigilant': active security audits or cautious monitoring\n"
+        "- 'neutral': quiet or routine technical discussion\n"
+        "- 'conflict': split debate or mixed opinions\n"
+        "- 'anxious': urgent industry/CEO warnings, vulnerability concern, or active migration talk (e.g. 'ACTIVE MIGRATION TALK')\n"
+        "- 'breach': active exploit, broken encryption, or acute emergency alert\n"
+        "Respond ONLY with valid JSON: {\"state\": \"fortified|secure|vigilant|neutral|conflict|anxious|breach\", \"summary\": \"SHORT_CAPS_STATUS_MAX_22_CHARS\"}\n\n"
         "Live Feed:\n" + "\n- ".join(posts[:14])
     )
     payload = json.dumps({
