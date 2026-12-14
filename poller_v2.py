@@ -112,7 +112,7 @@ def classify_sentiment(posts):
         "- 'vigilant': active security audits or cautious monitoring\n"
         "- 'neutral': quiet or routine technical discussion\n"
         "- 'conflict': split debate or mixed opinions\n"
-        "- 'anxious': urgent industry/CEO warnings, vulnerability concern, or active migration talk (e.g. 'ACTIVE MIGRATION TALK')\n"
+        "- 'anxious': PRIORITY RULE — choose 'anxious' whenever ANY post mentions CEO/industry warnings, funds moving/fleeing vulnerable addresses, wallet migration, or active migration talk (e.g. 'ACTIVE MIGRATION TALK'), even if other posts are neutral or split\n"
         "- 'breach': active exploit, broken encryption, or acute emergency alert\n"
         "Respond ONLY with valid JSON: {\"state\": \"fortified|secure|vigilant|neutral|conflict|anxious|breach\", \"summary\": \"SHORT_CAPS_STATUS_MAX_22_CHARS\"}\n\n"
         "Live Feed:\n" + "\n- ".join(posts[:14])
