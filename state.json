@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // SPLIT ON Q-RISK",
+  "label": "STATE: CONFLICT // PQ DEBATE SPLIT",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-14 02:58:03 UTC",
-  "top_reply": "[Farcaster] Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound #Bitcoin #crypto"
+  "updated_at": "2026-12-14 03:53:15 UTC",
+  "top_reply": "[Farcaster] Hash based signatures sound boring until quantum risk arrives"
 }
