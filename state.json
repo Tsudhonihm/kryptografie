@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // MASS MIGRATION FROM VULN WALLE",
+  "label": "STATE: ANXIOUS // WALLET MIGRATION ACTIVE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-14 12:06:50 UTC",
-  "top_reply": "[Farcaster] How are we building quantum-resistant blockchains when we still can't solve basic auto-sweep bots? A few months ago, I upgraded one of my wallets to EIP-7702 through MetaMask to take advantage of the new smart account features. Fast forward to now, and that very same wallet has been compromised and hooked up to an auto-sweep bot. It is genuinely frustrating to watch the space pour massive resources into post-quantum cryptography to defend against theoretical threats years down the road, while everyday users are still completely defenseless against basic mempool sweepers draining their accounts in real time. If we want true mainstream adoption, fixing active, everyday security nightmares like sweeper bots and malicious delegations needs to be just as high of a priority as future-proofing for quantum computing. I fail to understand the logic in skipping the present to protect the future."
+  "updated_at": "2026-12-14 12:10:01 UTC",
+  "top_reply": "[Farcaster] BREACH ALERT: Bitcoin's quantum vulnerability just triggered $30B in wallet transfers as Coinbase rushes to upgrade cold storage encryption by Jan 19 and Ethereum deploys a 65k-validator post-quantum testnet. Watching the live cryptography mood ring flip in real time on $KRYPT:"
 }
