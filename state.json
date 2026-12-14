@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // BTC FUNDS FLEE PQU ADDRS",
+  "label": "STATE: ANXIOUS // FLEE MODE: $30B EXITING",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-14 09:45:55 UTC",
-  "top_reply": "[Farcaster] Daily Crypto Digest: \u2022 BitGo's CEO warns that Bitcoin's SHRINCS proposal may weaken wallet security. \u2022 Bitcoin holders moved $30B out of quantum-vulnerable addresses, including nearly $1B from long-dormant accounts."
+  "updated_at": "2026-12-14 10:16:10 UTC",
+  "top_reply": "[Farcaster] I\u2019ve read Google\u2019s paper on quantum attacks, and here is a recap of what they wrote: Google currently possesses only 105 qubits (in its \"Willow\" system). The paper proposes a novel technique for distributing Shor\u2019s quantum algorithm across multiple networked quantum computers, accelerating the recovery of private keys based on elliptic curves. The authors divide the attack into two phases: 1) A \"pre-key\" phase, prepared before the victim's public key is known. 2) A \"post-key\" phase, executed once the public key has been identified. The primary innovation lies in parallelizing the workload across multiple machines, reducing the post-key phase to a single \"windowed\" cryptographic operation (WPA). The authors present two architectures: one utilizing a quantum network with entanglement, and another based exclusively on classical communication. For the `secp256k1` curve, used by Bitcoin and various other cryptocurrencies, the authors estimate that a private key could be recovered in approximately 21 seconds (using either 13 quantum-interconnected quantum computers or 37 computers linked via a classical network). Once the initial preparation is complete, the quantum state could be reused to target other private keys, one by one, effectively amortizing the cost. In the case of Bitcoin, the theoretical probability of successfully executing an attack before a transaction is confirmed would rise from 61% to approximately 96%. This scenario also extends to Ethereum, where account public keys generally become visible on-chain following the first outgoing transaction. Furthermore, the authors point out that such quantum attacks could compromise TLS, enabling eavesdropping, session hijacking and Man in the Middle attacks. The technique could also be relevant to IoT devices, drones and communication systems based on ECC digital signatures."
 }
