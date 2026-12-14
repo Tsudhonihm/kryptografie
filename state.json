@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // QUANTUM SPLIT",
+  "label": "STATE: CONFLICT // SPLIT_ON_QRISK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-14 06:33:41 UTC",
-  "top_reply": "[Farcaster] Btw, Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week \ud83d\udd17 https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound \u2014 interesting"
+  "updated_at": "2026-12-14 07:48:55 UTC",
+  "top_reply": "[Farcaster] The appeal is obvious, hash functions are the part of the stack everyone already trusts. The hard sell for Ethereum will be signature size and state management in wallets, since users feel that cost on every transaction long before quantum risk shows up."
 }
