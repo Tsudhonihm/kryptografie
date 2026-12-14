@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // WHALE FUNDS FLEEING QC",
+  "label": "STATE: ANXIOUS // WHALE MOVES $186M PQ",
   "sources": {
     "farcaster_count": 8,
-    "hackernews_count": 0
+    "hackernews_count": 8
   },
-  "updated_at": "2026-12-14 18:02:24 UTC",
+  "updated_at": "2026-12-14 18:07:55 UTC",
   "top_reply": "[Farcaster] Sweeper bots deserve attention before quantum threats"
 }
