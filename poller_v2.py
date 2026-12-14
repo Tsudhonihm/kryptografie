@@ -41,6 +41,61 @@ PRESETS = {
         "emoji": "🧐",
         "mode": "conflict-active"
     },
+    "anxious": {
+        "state": "anxious",
+        "ring_color": "#f97316",
+        "sphere_light": "#fdba74",
+        "sphere_mid": "#ea580c",
+        "sphere_dark": "#7c2d12",
+        "sphere_rim": "#fb923c",
+        "hex_tag": "0x9D_VOLATILE",
+        "emoji": "⚡",
+        "mode": "pulse-fast"
+    },
+    "fortified": {
+        "state": "fortified",
+        "ring_color": "#a855f7",
+        "sphere_light": "#e9d5ff",
+        "sphere_mid": "#7e22ce",
+        "sphere_dark": "#3b0764",
+        "sphere_rim": "#c084fc",
+        "hex_tag": "0x1A_FORTIFIED",
+        "emoji": "🔮",
+        "mode": "none"
+    },
+    "vigilant": {
+        "state": "vigilant",
+        "ring_color": "#06b6d4",
+        "sphere_light": "#a5f3fc",
+        "sphere_mid": "#0891b2",
+        "sphere_dark": "#164e63",
+        "sphere_rim": "#22d3ee",
+        "hex_tag": "0x5B_VIGILANT",
+        "emoji": "🧿",
+        "mode": "none"
+    },
+    "neutral": {
+        "state": "neutral",
+        "ring_color": "#94a3b8",
+        "sphere_light": "#e2e8f0",
+        "sphere_mid": "#64748b",
+        "sphere_dark": "#1e293b",
+        "sphere_rim": "#cbd5e1",
+        "hex_tag": "0x3E_NEUTRAL",
+        "emoji": "🧩",
+        "mode": "none"
+    },
+    "blackout": {
+        "state": "blackout",
+        "ring_color": "#64748b",
+        "sphere_light": "#94a3b8",
+        "sphere_mid": "#334155",
+        "sphere_dark": "#0f172a",
+        "sphere_rim": "#475569",
+        "hex_tag": "0x00_BLACKOUT",
+        "emoji": "🌑",
+        "mode": "none"
+    },
     "breach": {
         "state": "breach",
         "ring_color": "#d946ef",
