@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // $30B FLED VULN WALLETS",
+  "label": "STATE: CONFLICT // CEO WARN+FUNDS FLEEING PQC",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-14 09:41:52 UTC",
+  "updated_at": "2026-12-14 09:43:50 UTC",
   "top_reply": "[Farcaster] Daily Crypto Digest: \u2022 BitGo's CEO warns that Bitcoin's SHRINCS proposal may weaken wallet security. \u2022 Bitcoin holders moved $30B out of quantum-vulnerable addresses, including nearly $1B from long-dormant accounts."
 }
