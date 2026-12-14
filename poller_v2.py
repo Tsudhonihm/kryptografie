@@ -196,7 +196,8 @@ def classify_sentiment(posts):
                 state = parsed.get("state", "conflict")
                 if state not in PRESETS:
                     state = "conflict"
-                summary = parsed.get("summary", "DUAL_FEED_SYNCED")[:30].rstrip("_")
+                raw_sum = parsed.get("summary", "DUAL_FEED_SYNCED").rstrip("_")
+                summary = raw_sum if len(raw_sum) <= 30 else raw_sum[:30].rsplit(" ", 1)[0]
                 return state, f"STATE: {state.upper()} // {summary}"
         except urllib.error.HTTPError as e:
             if e.code == 429 and attempt < 2:
