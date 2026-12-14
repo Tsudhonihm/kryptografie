@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // $30B FLEEING QUANTUM RISK",
+  "label": "STATE: ANXIOUS // MASS MIGRATION FROM VULN WALLE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-14 11:11:36 UTC",
-  "top_reply": "[Farcaster] The Ether, December 13 - Ethlabs Week 25: Hegot\u00e1 cut to post-quantum scope - ethresear.\u200bch talk examines how the realized transaction order leaks - ethresear.\u200bch post benchmarks a Solidity SLH-DSA verifier https://ethernews.org/day/2026-12-13"
+  "updated_at": "2026-12-14 12:06:50 UTC",
+  "top_reply": "[Farcaster] How are we building quantum-resistant blockchains when we still can't solve basic auto-sweep bots? A few months ago, I upgraded one of my wallets to EIP-7702 through MetaMask to take advantage of the new smart account features. Fast forward to now, and that very same wallet has been compromised and hooked up to an auto-sweep bot. It is genuinely frustrating to watch the space pour massive resources into post-quantum cryptography to defend against theoretical threats years down the road, while everyday users are still completely defenseless against basic mempool sweepers draining their accounts in real time. If we want true mainstream adoption, fixing active, everyday security nightmares like sweeper bots and malicious delegations needs to be just as high of a priority as future-proofing for quantum computing. I fail to understand the logic in skipping the present to protect the future."
 }
