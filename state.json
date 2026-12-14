@@ -1,18 +1,18 @@
 {
   "state": "breach",
-  "ring_color": "#d946ef",
-  "sphere_light": "#f5d0fe",
-  "sphere_mid": "#c026d3",
-  "sphere_dark": "#4a044e",
+  "ring_color": "#ef4444",
+  "sphere_light": "#fca5a5",
+  "sphere_mid": "#dc2626",
+  "sphere_dark": "#7f1d1d",
   "sphere_rim": "#f43f5e",
   "hex_tag": "0xFF_BREACH_RISK",
   "emoji": "\ud83d\udea8",
   "mode": "glitch-active",
-  "label": "STATE: BREACH // BTC VULN TRIGGERS WALLET",
+  "label": "STATE: BREACH // ACTIVE EXPLOIT: $30B FLED",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-14 12:11:40 UTC",
+  "updated_at": "2026-12-14 12:13:40 UTC",
   "top_reply": "[Farcaster] BREACH ALERT: Bitcoin's quantum vulnerability just triggered $30B in wallet transfers as Coinbase rushes to upgrade cold storage encryption by Jan 19 and Ethereum deploys a 65k-validator post-quantum testnet. Watching the live cryptography mood ring flip in real time on $KRYPT:"
 }
