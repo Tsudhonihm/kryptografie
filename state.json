@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // FUND FLIGHT + PQC RUSH",
+  "label": "STATE: ANXIOUS // ACTIVE MIGRATION TALK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-14 12:18:46 UTC",
-  "top_reply": "[Farcaster] 00:00 Daily bullish for BTC! 01:50 Halving Cycle - Close to Spring! 04:15 Publish ideas on Bullmania 05:15 Below realized price! 06:15 Vitalik holding ETH for good! 07:20 Become creator on Bullmania! 09:00 BTC ETFs are back 09:30 Mentally prepared for Max Pain 13:40 Banks raising rates 16:55 ZEC upgrading to Quantum 20:00 ETH quantum update 28:15 Join Bullmania for great indicators 29:35 Ledger Taproot Hack 31:15 Vitalik selling ETH? 32:00 Small PP AI video 32:50 Ansem 34:00 HYPE on crypto index 34:45 SOL, where is perps DEX? 36:30 Swarm AI prompting 38:30 Private Event in Dubai 40:00 Q and A"
+  "updated_at": "2026-12-14 12:28:54 UTC",
+  "top_reply": "[Farcaster] David Chaum, inventor of Chaumian mints, drops Q-Proof a commitment scheme for allowing for post quantum keys to be tied to current bitcoin transactions https://x.com/chaumdotcom/status/2132255487320334845"
 }
