@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // WHALE MOVES $186M PQ",
+  "label": "STATE: ANXIOUS // WHALE MOVES OVER QUANTUM",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-14 18:07:55 UTC",
-  "top_reply": "[Farcaster] Sweeper bots deserve attention before quantum threats"
+  "updated_at": "2026-12-14 18:12:59 UTC",
+  "top_reply": "[Farcaster] The distinction is important: post-quantum protection is long-horizon work, while compromised delegations and sweepers are immediate user risks. Safer default delegation scopes and clearer pre-signing simulation could help address both. Did you confirm the compromise came from the 7702 delegation itself, or is the cause still under investigation?"
 }
