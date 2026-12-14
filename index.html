@@ -238,7 +238,7 @@
 
   function buildFallbackAttributes(s) {
     const stateTitle = s.state ? s.state.charAt(0).toUpperCase() + s.state.slice(1) : 'Conflict';
-    const hueName = s.mood_ring ? s.mood_ring.split(' (')[0] : 'Amber Yellow';
+    const hueName = s.mood_ring ? s.mood_ring.split(' (')[0] : 'Solar Orange';
     const modeName = (!s.mode || s.mode === 'none')
       ? 'Static'
       : s.mode.replace('-', ' ').replace(/\b\w/g, c => c.toUpperCase());
