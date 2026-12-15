@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ MIGRATION TALK RAMPING",
+  "label": "STATE: ANXIOUS // PQ MIGRATION DEADLINES SET",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-15 12:23:03 UTC",
+  "updated_at": "2026-12-15 12:24:21 UTC",
   "top_reply": "[Farcaster] \ud83d\udea8 BRAKING NEWS: Circle to make $USDC and its core product keys resistant to quantum computing attacks by March 2027"
 }
