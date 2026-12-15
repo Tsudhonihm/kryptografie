@@ -243,7 +243,7 @@ def update_state_file():
 
     hue_names = {
         "fortified": "Royal Violet",
-        "secure": "Emerald Green",
+        "secure": "Sapphire Blue",
         "vigilant": "Cyan Blue",
         "neutral": "Silver Slate",
         "conflict": "Amber Yellow",

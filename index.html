@@ -156,9 +156,9 @@
   const presets = {
     fortified: {
       state: 'fortified',
-      mood_ring: 'Deep Violet / Royal Purple',
-      ring_color: '#8b5cf6',
-      sphere_light: '#ddd6fe', sphere_mid: '#7c3aed', sphere_dark: '#2e1065', sphere_rim: '#a78bfa',
+      mood_ring: 'Royal Violet',
+      ring_color: '#a855f7',
+      sphere_light: '#e9d5ff', sphere_mid: '#7e22ce', sphere_dark: '#3b0764', sphere_rim: '#c084fc',
       hex_tag: '0x1A_FORTIFIED',
       emoji: '🔮',
       label: 'STATE: FORTIFIED // PQC_BREAKTHROUGH',
@@ -170,13 +170,13 @@
       ring_color: '#0ea5e9',
       sphere_light: '#7dd3fc', sphere_mid: '#0284c7', sphere_dark: '#082f49', sphere_rim: '#38bdf8',
       hex_tag: '0x4F_SECURE',
-      emoji: '🛡️',
+      emoji: '🔐',
       label: 'STATE: CLASSICAL_HOLD // CONVICTION: HIGH',
       mode: 'none'
     },
     vigilant: {
       state: 'vigilant',
-      mood_ring: 'Blue-Green / Turquoise',
+      mood_ring: 'Cyan Blue',
       ring_color: '#06b6d4',
       sphere_light: '#a5f3fc', sphere_mid: '#0891b2', sphere_dark: '#164e63', sphere_rim: '#22d3ee',
       hex_tag: '0x5B_VIGILANT',
@@ -186,19 +186,19 @@
     },
     neutral: {
       state: 'neutral',
-      mood_ring: 'Emerald Green',
-      ring_color: '#10b981',
-      sphere_light: '#a7f3d0', sphere_mid: '#059669', sphere_dark: '#064e3b', sphere_rim: '#34d399',
-      hex_tag: '0x6E_BASELINE',
+      mood_ring: 'Silver Slate',
+      ring_color: '#94a3b8',
+      sphere_light: '#e2e8f0', sphere_mid: '#64748b', sphere_dark: '#1e293b', sphere_rim: '#cbd5e1',
+      hex_tag: '0x3E_NEUTRAL',
       emoji: '🧩',
       label: 'STATE: NEUTRAL // BALANCED_BASELINE',
       mode: 'none'
     },
     conflict: {
       state: 'conflict',
-      mood_ring: 'Amber / Topaz Yellow',
+      mood_ring: 'Amber Yellow',
       ring_color: '#f59e0b',
-      sphere_light: '#fde047', sphere_mid: '#d97706', sphere_dark: '#78350f', sphere_rim: '#fbbf24',
+      sphere_light: '#fde047', sphere_mid: '#d97706', sphere_dark: '#78350f', sphere_rim: '#f59e0b',
       hex_tag: '0x7C_CONFLICT',
       emoji: '🧐',
       label: 'STATE: SPLIT_DEBATE // TIMELINE_DISPUTE',
@@ -206,9 +206,9 @@
     },
     anxious: {
       state: 'anxious',
-      mood_ring: 'Burnt Orange / Rust',
+      mood_ring: 'Solar Orange',
       ring_color: '#f97316',
-      sphere_light: '#fed7aa', sphere_mid: '#ea580c', sphere_dark: '#7c2d12', sphere_rim: '#fb923c',
+      sphere_light: '#fdba74', sphere_mid: '#ea580c', sphere_dark: '#7c2d12', sphere_rim: '#fb923c',
       hex_tag: '0x9D_VOLATILE',
       emoji: '⚡',
       label: 'STATE: ANXIOUS // MIGRATION_SPECULATION',
@@ -216,9 +216,9 @@
     },
     breach: {
       state: 'breach',
-      mood_ring: 'Crimson / Magenta',
-      ring_color: '#d946ef',
-            sphere_light: '#f5d0fe', sphere_mid: '#c026d3', sphere_dark: '#4a044e', sphere_rim: '#f43f5e',
+      mood_ring: 'Crimson Red',
+      ring_color: '#ef4444',
+      sphere_light: '#fca5a5', sphere_mid: '#dc2626', sphere_dark: '#7f1d1d', sphere_rim: '#f43f5e',
       hex_tag: '0xFF_BREACH_RISK',
       emoji: '🚨',
       label: 'STATE: QUANTUM_SPIKE // URGENT_ALERT',
@@ -226,9 +226,9 @@
     },
     blackout: {
       state: 'blackout',
-      mood_ring: 'Obsidian Black / Ash Gray',
+      mood_ring: 'Obsidian Void',
       ring_color: '#64748b',
-      sphere_light: '#cbd5e1', sphere_mid: '#334155', sphere_dark: '#020617', sphere_rim: '#94a3b8',
+      sphere_light: '#94a3b8', sphere_mid: '#334155', sphere_dark: '#0f172a', sphere_rim: '#475569',
       hex_tag: '0x00_BLACKOUT',
       emoji: '🌑',
       label: 'STATE: BLACKOUT // ZERO_SIGNAL_DETECTED',
@@ -238,7 +238,7 @@
 
   function buildFallbackAttributes(s) {
     const stateTitle = s.state ? s.state.charAt(0).toUpperCase() + s.state.slice(1) : 'Conflict';
-    const HUE_NAMES = { fortified: 'Royal Violet', secure: 'Emerald Green', vigilant: 'Cyan Blue', neutral: 'Silver Slate', conflict: 'Amber Yellow', anxious: 'Solar Orange', breach: 'Crimson Red', blackout: 'Obsidian Void' };
+    const HUE_NAMES = { fortified: 'Royal Violet', secure: 'Sapphire Blue', vigilant: 'Cyan Blue', neutral: 'Silver Slate', conflict: 'Amber Yellow', anxious: 'Solar Orange', breach: 'Crimson Red', blackout: 'Obsidian Void' };
     const hueName = s.mood_ring ? s.mood_ring.split(' (')[0] : (HUE_NAMES[s.state] || 'Solar Orange');
     const modeName = (!s.mode || s.mode === 'none')
       ? 'Static'
