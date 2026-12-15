@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE PQ MIGRATION TALK",
+  "label": "STATE: ANXIOUS // PQ MIGRATION ACCELERATES",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-15 15:09:59 UTC",
-  "top_reply": "[Farcaster] Zcash NU8 lands December 17: transparent coins get post quantum addresses, Sapling stops accepting new funds. Even privacy pools get a closing date."
+  "updated_at": "2026-12-15 17:34:42 UTC",
+  "top_reply": "[Farcaster] \ud83d\udd25 UPDATE: Ethereum plans a three-phase validator migration to post-quantum security, per Ethlabs's Barnab\u00e9 Monnot."
 }
