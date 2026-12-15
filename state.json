@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ MIGRATION IN PROGRESS",
+  "label": "STATE: ANXIOUS // ACTIVE WALLET MIGRATION",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-15 20:46:49 UTC",
+  "updated_at": "2026-12-15 20:51:25 UTC",
   "top_reply": "[Farcaster] Zcash Is Preparing to Go Quantum-Resistant: Here's How The Zcash Foundation released Zebra 8.0.0, setting the stage for Thursday's network upgrade, which introduces quantum-resistant signatures for transparent payments and begins retiring the cryptocurrency's older Sapling shielded privacy pool."
 }
