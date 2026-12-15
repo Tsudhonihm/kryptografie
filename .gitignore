@@ -4,3 +4,6 @@ contracts/
 
 *~
 *.bak
+
+*TEMP_MPY*
+*.mp4
