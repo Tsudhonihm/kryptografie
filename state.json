@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ MIGRATION RAMPING NOW",
+  "label": "STATE: ANXIOUS // ACTIVE PQ MIGRATION TALK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-15 15:09:12 UTC",
+  "updated_at": "2026-12-15 15:09:59 UTC",
   "top_reply": "[Farcaster] Zcash NU8 lands December 17: transparent coins get post quantum addresses, Sapling stops accepting new funds. Even privacy pools get a closing date."
 }
