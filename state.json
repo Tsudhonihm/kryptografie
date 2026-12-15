@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // USDC PQ KEY MIGRATION PUSH",
+  "label": "STATE: ANXIOUS // PQ migration urgency rising",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-15 07:28:13 UTC",
+  "updated_at": "2026-12-15 07:31:17 UTC",
   "top_reply": "[Farcaster] Circle Plans to Complete Post-Quantum Security Hardening of Core Keys by March 31, 2027, Driving USDC Migration to Quantum-Resistant Keys https://panews.io/articles/01a27877-8163-7061-82ab-23fcc4798e4f"
 }
