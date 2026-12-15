@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // Funds moving; mass PQ",
+  "label": "STATE: ANXIOUS // PQ MIGRATION UNDERWAY; FUNDS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-15 18:51:22 UTC",
-  "top_reply": "[Farcaster] HEATING UP $AQSolana Anti-Quantum Solana Launched 55 min ago 4cvMPNvQeXJLrsGNXdhu3m99XB3uc5jVVeb1ZPyopump Market cap $30.0K Volume $14.5K Last 5 min 1,001 buys / 553 sells Dev holds 0% \u00b7 first launch Snipers 1.4% \u00b7 Bundles 1.2% Buyers outnumber sellers 1.8 to 1 right now Trade $AQSolana on Obsidian"
+  "updated_at": "2026-12-15 19:01:30 UTC",
+  "top_reply": "[Farcaster] RedStone and Securitize test post-quantum signatures for BUIDL's NAV feed on Ethereum testnet, mainnet waits on Ethereum support An oracle, a service that feeds outside data to blockchains, now signs the value of BlackRock's tokenized fund with quantum-resistant signatures, but mainnet use depends on Ethereum support that is not yet scheduled. https://ethernews.org/story/redstone-and-securitize-test-post-quantum-signatures-for-2ff48e7484?utm_source=farcaster&utm_medium=social&utm_campaign=story"
 }
