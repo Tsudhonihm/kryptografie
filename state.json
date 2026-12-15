@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQ DEADLINES & UPGRADES",
+  "label": "STATE: VIGILANT // PQ PLANNED, NO BREACH YET",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-15 05:45:02 UTC",
+  "updated_at": "2026-12-15 05:50:23 UTC",
   "top_reply": "[Farcaster] JUST IN: Solana developers successfully test quantum-resistant prototype network capable of processing 18,000 transactions per second."
 }
