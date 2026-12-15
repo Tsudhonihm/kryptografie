@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ MIGRATION ACROSS CHAINS",
+  "label": "STATE: ANXIOUS // PQ MIGRATION DEADLINES SET",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-15 08:21:32 UTC",
-  "top_reply": "[Farcaster] Circle Plans to Complete Post-Quantum Security Hardening of Core Keys by March 31, 2027, Driving USDC Migration to Quantum-Resistant Keys https://panews.io/articles/01a27877-8163-7061-82ab-23fcc4798e4f"
+  "updated_at": "2026-12-15 10:02:05 UTC",
+  "top_reply": "[Farcaster] Ethereum's 160-bit proposal is not a quantum fix. It raises the classical security target; post-quantum migration remains a separate upgrade involving new formats, parameters and governance."
 }
