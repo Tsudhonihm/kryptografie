@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ MIGRATION ACCELERATING",
+  "label": "STATE: ANXIOUS // PQ MIGRATION IN PROGRESS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-15 19:06:01 UTC",
-  "top_reply": "[Farcaster] RedStone and Securitize test post-quantum signatures for BUIDL's NAV feed on Ethereum testnet, mainnet waits on Ethereum support An oracle, a service that feeds outside data to blockchains, now signs the value of BlackRock's tokenized fund with quantum-resistant signatures, but mainnet use depends on Ethereum support that is not yet scheduled. https://ethernews.org/story/redstone-and-securitize-test-post-quantum-signatures-for-2ff48e7484?utm_source=farcaster&utm_medium=social&utm_campaign=story"
+  "updated_at": "2026-12-15 20:46:49 UTC",
+  "top_reply": "[Farcaster] Zcash Is Preparing to Go Quantum-Resistant: Here's How The Zcash Foundation released Zebra 8.0.0, setting the stage for Thursday's network upgrade, which introduces quantum-resistant signatures for transparent payments and begins retiring the cryptocurrency's older Sapling shielded privacy pool."
 }
