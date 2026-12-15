@@ -252,7 +252,7 @@ def update_state_file():
         "blackout": "Obsidian Void"
     }
     meta = {
-        "name": "Kryptografie ($KRYPT) — Live Sentiment Barometer",
+        "name": "Quantum Rings ($KRYPT)",
         "description": "A living 3D cryptographic mood ring on Base tracking real-time sentiment around the quantum computing vs. cryptography debate.",
         "image": "https://tsudhonihm.github.io/kryptografie/krypt-coa-token.png",
         "animation_url": "https://tsudhonihm.github.io/kryptografie/index.html",
