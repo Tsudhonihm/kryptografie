@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // PQC DEBATE + UPGRADES",
+  "state": "conflict",
+  "ring_color": "#f59e0b",
+  "sphere_light": "#fde047",
+  "sphere_mid": "#d97706",
+  "sphere_dark": "#78350f",
+  "sphere_rim": "#f59e0b",
+  "hex_tag": "0x7C_CONFLICT",
+  "emoji": "\ud83e\uddd0",
+  "mode": "conflict-active",
+  "label": "STATE: CONFLICT // MIXED QUANTUM READINESS VIEWS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-16 09:44:24 UTC",
-  "top_reply": "[Farcaster] Great to see Zcash taking post-quantum security seriously. Privacy projects that plan ahead tend to be the ones that last. For users looking to access ZEC without creating an account, GhostSwap is one of the services helping keep privacy-focused coins accessible."
+  "updated_at": "2026-12-16 12:09:46 UTC",
+  "top_reply": "[Farcaster] 00:00 FIRESALE ZONE! 00:45 Tax loss harvesting 02:00 Repetition of History 03:15 Time based capitulation 05:15 New year optimism 07:15 Gaussian Channel 09:15 Buy wall at 40k 09:45 Tradfi hacked, not crypto 10:15 Zcash quantum proof 13:30 Crypto narrative for this cycle 14:30 AI Coding 17:15 Quantum solutions for BTC 23:50 Dutch Exit Tax on Unrealized Gains! 28:00 Bear Market Length 31:30 Bullmania AI indicators 37:45 Social profile on Bullmania 38:45 Q and A 46:00 Hand Made Song - BTC Will be Pump 48:20 Q and A continues 56:00 Outro"
 }
