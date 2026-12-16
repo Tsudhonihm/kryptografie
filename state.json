@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
+  "state": "fortified",
+  "ring_color": "#a855f7",
+  "sphere_light": "#e9d5ff",
+  "sphere_mid": "#7e22ce",
+  "sphere_dark": "#3b0764",
+  "sphere_rim": "#c084fc",
+  "hex_tag": "0x1A_FORTIFIED",
+  "emoji": "\ud83d\udd2e",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQC upgrades rolling out",
+  "label": "STATE: FORTIFIED // PQ upgrades shipping live",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-16 03:43:28 UTC",
-  "top_reply": "[Farcaster] lol eth devs are basically saying no need to panic and rush into quantum wallets right now. honestly glad i don't have to stress about that yet."
+  "updated_at": "2026-12-16 08:03:53 UTC",
+  "top_reply": "[Farcaster] \"Quantum Computer Caretaker\" PNG 3584 \u00d7 5376 300 \u00d7 300 dpi #NFT #Tezos #TezosNFT #CuratedNFTs"
 }
