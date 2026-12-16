@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQC MIGRATION PLANNING ACTIVE",
+  "label": "STATE: VIGILANT // PQ UPGRADES IN PROGRESS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-16 17:42:57 UTC",
-  "top_reply": "[Farcaster] \ud83d\udd35 BASE: Building for a Quantum-Ready Future. The next generation of blockchain security must think beyond today's threats. Built on Ethereum, Base benefits from an evolving security ecosystem preparing for the challenges of tomorrow. Quantum computing may change the rules of cryptography. Preparing today is how we build confidence for tomorrow. Base isn't just building for the next block. It's building for the next era. #Base #Ethereum #QuantumSecurity #Web3 @base.base.eth"
+  "updated_at": "2026-12-16 17:48:00 UTC",
+  "top_reply": "[Farcaster] Getting someone working on scaling and quantum-resistance to judge is a strong signal \u2014 builders will have to think past the demo. Curious what kinds of projects show up for this one."
 }
