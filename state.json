@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE WALLET MIGRATION",
+  "label": "STATE: ANXIOUS // ACTIVE MIGRATION TALK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-16 21:49:59 UTC",
+  "updated_at": "2026-12-16 22:24:58 UTC",
   "top_reply": "[Farcaster] Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography\u2014Should Holders Be Worried? A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin."
 }
