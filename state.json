@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // PQ audits & devnet tests",
+  "state": "conflict",
+  "ring_color": "#f59e0b",
+  "sphere_light": "#fde047",
+  "sphere_mid": "#d97706",
+  "sphere_dark": "#78350f",
+  "sphere_rim": "#f59e0b",
+  "hex_tag": "0x7C_CONFLICT",
+  "emoji": "\ud83e\uddd0",
+  "mode": "conflict-active",
+  "label": "STATE: CONFLICT // PQC DEBATE SPLIT WIDE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-16 15:52:15 UTC",
+  "updated_at": "2026-12-16 16:57:31 UTC",
   "top_reply": "[Farcaster] Why does a family argue all winter about the kitchen color while the roof gets older? Paint is easy to have opinions about. Roofs are slow and expensive. I think Bitcoin has been having a paint argument. For over a year, much of our attention went to a fight over how much extra data a transaction can carry. That fight, a proposal called BIP 110 (a BIP is a Bitcoin Improvement Proposal), ended in August with a split chain that made two blocks on its first day, then crawled. The roof is quantum computing: a new kind of machine that could one day work out the private keys guarding some older coins. A proposal for quantum resistant addresses, BIP 360, got its number in December 2024 and is still being tested. Those machines do not exist yet, and rushing rule changes is risky. Changes to Bitcoin also take years, so good roofers start before the leak. What would show me wrong: within 12 months, a quantum resistant address type finishes testing and outside review and gets wallet support plans."
 }
