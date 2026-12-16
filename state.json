@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQ precompiles & devnets",
+  "label": "STATE: VIGILANT // ACTIVE PQC AUDITS & PLANS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-16 18:28:23 UTC",
+  "updated_at": "2026-12-16 18:28:32 UTC",
   "top_reply": "[Farcaster] Ethereum draft EIP-8538 adds three SLH-DSA signature precompiles A draft Ethereum proposal, EIP-8538, adds three precompiles that check SLH-DSA signatures, a hash-based post-quantum scheme, in a single call instead of tens of thousands of hash operations inside a contract. The proposal is at Draft status with no fork block defined, so it is a design step for post-quantum accounts and bridges, not a change any user will see soon. \ud83d\udd39 Three precompiles check FIPS 205 signatures \ud83d\udd39 Input is one concatenated string with no length prefixes \ud83d\udd39 Gas is priced from the worst case, not the average \ud83d\udd39 A hash-based fallback beside the lattice verifier \ud83d\udd39 SLH-DSA assumes only that its hash functions are secure Read the details on BACOOR NEWS."
 }
