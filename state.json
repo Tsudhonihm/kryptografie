@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // ACTIVE PQC AUDITS & PLANS",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // WALLET MIGRATION & PQ PUSH",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-16 18:28:32 UTC",
-  "top_reply": "[Farcaster] Ethereum draft EIP-8538 adds three SLH-DSA signature precompiles A draft Ethereum proposal, EIP-8538, adds three precompiles that check SLH-DSA signatures, a hash-based post-quantum scheme, in a single call instead of tens of thousands of hash operations inside a contract. The proposal is at Draft status with no fork block defined, so it is a design step for post-quantum accounts and bridges, not a change any user will see soon. \ud83d\udd39 Three precompiles check FIPS 205 signatures \ud83d\udd39 Input is one concatenated string with no length prefixes \ud83d\udd39 Gas is priced from the worst case, not the average \ud83d\udd39 A hash-based fallback beside the lattice verifier \ud83d\udd39 SLH-DSA assumes only that its hash functions are secure Read the details on BACOOR NEWS."
+  "updated_at": "2026-12-16 18:33:36 UTC",
+  "top_reply": "[Farcaster] Biggest lesson today: a wallet move is not a sale. Coinbase said its BTC moves are a scheduled rotation toward quantum-resistant custody by ~Jan 19. Verify first, panic later \u2014 headlines move faster than facts."
 }
