@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQ DEBATE RAGES ON",
+  "label": "STATE: CONFLICT // PQ debate split across",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-16 15:21:36 UTC",
+  "updated_at": "2026-12-16 15:21:46 UTC",
   "top_reply": "[Farcaster] Episode 34 of The Chaos Report: @base security & Bankr tools vs. the \"Quantum Panic\" and institutional moves \ud83d\udee1\ufe0f\ud83e\udd16 \u2022 Base broke down its layered security model while Bankr rolled out launchpad, agent wallet, and per-call builder tools on Base. \u2022 Across wider crypto, Coinbase\u2019s quantum security push and Strategy\u2019s STRC preferred buybacks headline the \"Quantum Panic\" debate. Independent building on Base stays the play. \ud83c\udf00 Watch Ep 34 now: https://youtu.be/qGmSwSac26k Trade $ CHAOS: https://trippynikinnit.com/chaos-report.html Clank clank! \ud83e\udd16"
 }
