@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // WALLET MIGRATION & PQ PUSH",
+  "label": "STATE: ANXIOUS // PQMIGRATION_ACTIVE_WARN",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-16 18:33:36 UTC",
+  "updated_at": "2026-12-16 18:38:27 UTC",
   "top_reply": "[Farcaster] Biggest lesson today: a wallet move is not a sale. Coinbase said its BTC moves are a scheduled rotation toward quantum-resistant custody by ~Jan 19. Verify first, panic later \u2014 headlines move faster than facts."
 }
