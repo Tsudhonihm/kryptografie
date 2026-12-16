@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQ UPSHIP VS SKEPTICS",
+  "label": "STATE: CONFLICT // SPLIT ON PQ THREAT LEVELS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-16 09:19:17 UTC",
-  "top_reply": "[Farcaster] Daily Crypto Digest: \u2022 Analyst predicts XRP could rebound to $10 by 2027 before another accumulation phase. \u2022 Crypto insurers are considering quantum resistance in their renewals, influenced by coverage availability."
+  "updated_at": "2026-12-16 09:44:23 UTC",
+  "top_reply": "[Farcaster] Great to see Zcash taking post-quantum security seriously. Privacy projects that plan ahead tend to be the ones that last. For users looking to access ZEC without creating an account, GhostSwap is one of the services helping keep privacy-focused coins accessible."
 }
