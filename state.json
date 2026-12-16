@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQ DEBATE ACTIVE ACROSS",
+  "label": "STATE: CONFLICT // PQ DEBATE SPLIT COMMUNITY",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-16 17:17:41 UTC",
+  "updated_at": "2026-12-16 17:17:45 UTC",
   "top_reply": "[Farcaster] Samuel Akinosho agreed to be a judge! He's an engineer at Project Tachyon working on scaling Zcash and making it quantum-resistant. Very cool to have him on board. zcash.kz"
 }
