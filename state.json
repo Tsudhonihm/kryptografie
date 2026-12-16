@@ -1,0 +1,18 @@
+{
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
+  "mode": "none",
+  "label": "STATE: VIGILANT // PQ AUDITS/MONITORING LIVE",
+  "sources": {
+    "farcaster_count": 8,
+    "hackernews_count": 8
+  },
+  "updated_at": "2026-12-16 14:05:32 UTC",
+  "top_reply": "[Farcaster] P2P Networking #13: PQ devnets show Woof underperforming, erasure coding and Pollinate sync explored next Ethereum engineers are testing new peer-to-peer networking designs needed for post-quantum validator signatures, and early devnet results favor other approaches over the Woof protocol. https://ethernews.org/story/p2p-networking-13-agenda-pq-devnets-update-pollinate-9b0456f9a6?utm_source=farcaster&utm_medium=social&utm_campaign=story"
+}
