@@ -1,18 +1,18 @@
 {
-  "state": "conflict",
-  "ring_color": "#f59e0b",
-  "sphere_light": "#fde047",
-  "sphere_mid": "#d97706",
-  "sphere_dark": "#78350f",
-  "sphere_rim": "#f59e0b",
-  "hex_tag": "0x7C_CONFLICT",
-  "emoji": "\ud83e\uddd0",
-  "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQC UPGRADES VS RESEARCH",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // MIGRATION TALK + NEW ATTACK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-17 15:48:50 UTC",
+  "updated_at": "2026-12-17 15:48:52 UTC",
   "top_reply": "[Farcaster] On a sunny afternoon, a fire drill feels pointless. Its value shows up on the day there is smoke, because nobody has to invent a plan while the building fills up. Bitcoin has no CEO. Rules change only when enough people choose to run new software. That is what makes it trustworthy, and it means nobody's job is to call the fire drill. My worry: a real threat, like quantum computers that could one day break the keys on older coins, forces a fast fix. A small group writes it under pressure and ships it. Many holders feel the decision was made for them. In 2010, a bug let someone create about 184 billion bitcoin, and a small group fixed it within hours. Speed worked then. Today millions of people depend on Bitcoin and deserve to know how an emergency decision gets made before they need one. What would show me wrong: a public quantum emergency plan, openly reviewed and backed by major wallet makers, before any real attack is possible. Ten developers shared a draft this month. I would love to see it finished."
 }
