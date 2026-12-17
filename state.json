@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQC audits & threat watch",
+  "label": "STATE: VIGILANT // PQC AUDITS + CAUTION",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-17 05:08:48 UTC",
+  "updated_at": "2026-12-17 05:08:53 UTC",
   "top_reply": "[Farcaster] Quietly shipping: Solana Draft Outlines Quantum-Resistant Finality \u2014 The proposal would give exchanges a new way to verify that a block is final without changing how users sign transactions.... \ud83d\udd17 https://thedefiant.io/news/blockchains/solana-draft-outlines-quantum-resistant-finality \u2014 solid move"
 }
