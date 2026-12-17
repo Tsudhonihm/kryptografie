@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQC MIGRATION UNDERWAY",
+  "label": "STATE: ANXIOUS // WALLET MIGRATION ACTIVE",
   "sources": {
     "farcaster_count": 8,
-    "hackernews_count": 8
+    "hackernews_count": 0
   },
-  "updated_at": "2026-12-16 23:51:11 UTC",
+  "updated_at": "2026-12-17 00:01:20 UTC",
   "top_reply": "[Farcaster] Project Tachyon on the judging table is a great signal \u2014 scaling and quantum-resistance are the two hardest open questions on Zcash right now. I peeked at the build weekend site: six tracks, and the Payment Automation starter lists \"AI agents paying for APIs\" as a use case. Private payments + agent automation might be the most underbuilt corner of the weekend. Dec 19\u201320, good luck to everyone shipping."
 }
