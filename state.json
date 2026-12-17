@@ -1,18 +1,18 @@
 {
-  "state": "fortified",
-  "ring_color": "#a855f7",
-  "sphere_light": "#e9d5ff",
-  "sphere_mid": "#7e22ce",
-  "sphere_dark": "#3b0764",
-  "sphere_rim": "#c084fc",
-  "hex_tag": "0x1A_FORTIFIED",
-  "emoji": "\ud83d\udd2e",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: FORTIFIED // PQ UPGRADES SHIPPING LIVE",
+  "label": "STATE: VIGILANT // PQ UPGRADES SHIPPED, AUDITS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-17 16:49:11 UTC",
-  "top_reply": "[Farcaster] What can a TLD earn? Here's the math. When you own a TLD and activate royalties ($99 a year), you earn 50% of every name registered under it: names \u00d7 price \u00d7 50% \u2212 $99 = what you keep. \u2013 20 names at $25 = $500 \u2192 you keep $151 \u2013 200 names at $50 = $10,000 \u2192 you keep $4,901 \u2013 5,000 names at $5 = $25,000 \u2192 you keep $12,401 What makes the difference is not the extension, it's who will want a name under it: a community, a profession, an app's users. Example: own .pq, and every company that wants yourcompany\u200b.pq for its post-quantum roadmap pays you 50%. Find your extension, half price with XMAS50: freename.com/home"
+  "updated_at": "2026-12-17 17:09:16 UTC",
+  "top_reply": "[Farcaster] Noticed: Solana Moves Post-Quantum Finality Target to February \ud83d\udd17 https://thedefiant.io/news/blockchains/solana-moves-post-quantum-finality-target-to-february \u2014 interesting"
 }
