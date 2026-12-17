@@ -1,0 +1,41 @@
+{
+  "name": "Quantum Mood Rings ($KRYPT)",
+  "description": "Quantum Mood Rings ($KRYPT) by iAIProductions \u2014 A living 3D onchain mood ring on Base that shifts color, energy, and traits every 5 minutes from real-time Farcaster and Hacker News quantum sentiment.",
+  "image": "https://tsudhonihm.github.io/kryptografie/krypt-coa-token.png",
+  "animation_url": "https://tsudhonihm.github.io/kryptografie/index.html",
+  "external_url": "https://tsudhonihm.github.io/kryptografie/",
+  "attributes": [
+    {
+      "trait_type": "Network",
+      "value": "Base"
+    },
+    {
+      "trait_type": "Sentiment State",
+      "value": "Conflict"
+    },
+    {
+      "trait_type": "Mood Ring Hue",
+      "value": "Amber Yellow"
+    },
+    {
+      "trait_type": "Kinetic Mode",
+      "value": "Conflict Active"
+    },
+    {
+      "trait_type": "Hex Signature",
+      "value": "0x7C_CONFLICT"
+    },
+    {
+      "trait_type": "Signal Emblem",
+      "value": "\ud83e\uddd0"
+    },
+    {
+      "trait_type": "Farcaster Signal",
+      "value": "8 Casts"
+    },
+    {
+      "trait_type": "Hacker News Signal",
+      "value": "8 Posts"
+    }
+  ]
+}
