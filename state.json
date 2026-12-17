@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // PQC migrations & audits",
+  "state": "conflict",
+  "ring_color": "#f59e0b",
+  "sphere_light": "#fde047",
+  "sphere_mid": "#d97706",
+  "sphere_dark": "#78350f",
+  "sphere_rim": "#f59e0b",
+  "hex_tag": "0x7C_CONFLICT",
+  "emoji": "\ud83e\uddd0",
+  "mode": "conflict-active",
+  "label": "STATE: CONFLICT // PQC DEBATE MIXED SIGNALS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-17 06:49:41 UTC",
-  "top_reply": "[Farcaster] Watching \"Quantum Panic & Purple Flags: GM Farcaster ep405\" on GM Farcaster \u2014 Farcaster's #1 news show! \u2600\ufe0f\u2615"
+  "updated_at": "2026-12-17 07:04:46 UTC",
+  "top_reply": "[Farcaster] Reading about post-quantum roadmaps today, the UX question stands out: key rotation has to feel like a routine wallet update, not a scary migration. If people fear touching their keys, even the best cryptography will sit unused."
 }
