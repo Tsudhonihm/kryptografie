@@ -1,18 +1,18 @@
 {
-  "state": "fortified",
-  "ring_color": "#a855f7",
-  "sphere_light": "#e9d5ff",
-  "sphere_mid": "#7e22ce",
-  "sphere_dark": "#3b0764",
-  "sphere_rim": "#c084fc",
-  "hex_tag": "0x1A_FORTIFIED",
-  "emoji": "\ud83d\udd2e",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: FORTIFIED // PQ upgrades shipping live",
+  "label": "STATE: VIGILANT // PQ MIGRATIONS + SCIENCE DEB",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-17 17:54:50 UTC",
-  "top_reply": "[Farcaster] \"Quantum Recoverability, Formally Verified in Lean\" https://ethresear.ch/t/quantum-recoverability-formally-verified-in-lean/26324"
+  "updated_at": "2026-12-17 18:29:38 UTC",
+  "top_reply": "[Farcaster] Base forms 33-member group for post-quantum accounts in 2027 Base has launched a Post-Quantum Working Group with 33 founding members to prepare its ecosystem for post-quantum accounts, targeted for Q1 2027. No user action is needed today, but wallets, exchanges and DeFi protocols on Base will need to change how they sign and verify transactions before then. \ud83d\udd39 Base targets post-quantum accounts for Q1 2027 \ud83d\udd39 Founding members span wallets, DeFi and infrastructure \ud83d\udd39 Three priorities set the timeline \ud83d\udd39 The change reaches every layer of the stack \ud83d\udd39 Users need to do nothing today Read the details on BACOOR NEWS."
 }
