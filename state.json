@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // MIGRATION TALK + PQ ALARM",
+  "label": "STATE: ANXIOUS // ZEC quantum migration live",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-17 16:03:55 UTC",
-  "top_reply": "[Farcaster] Zcash rose about 5% to near $655 during NU8's rollout, yet stayed sharply down for the quarter. Investors rewarded the milestone even though quantum protection covers only part of the network."
+  "updated_at": "2026-12-17 16:13:59 UTC",
+  "top_reply": "[Farcaster] Zcash has gone live with quantum-resistant addresses, but holders must move their ZEC to use them."
 }
