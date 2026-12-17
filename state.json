@@ -8,11 +8,11 @@
   "hex_tag": "0x1A_FORTIFIED",
   "emoji": "\ud83d\udd2e",
   "mode": "none",
-  "label": "STATE: FORTIFIED // PQC ROADMAPS SHIP BIG",
+  "label": "STATE: FORTIFIED // PQC UPGRADES SHIPPING NOW",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-17 08:40:49 UTC",
+  "updated_at": "2026-12-17 09:00:56 UTC",
   "top_reply": "[Farcaster] Solana co-founder: Quantum-resistant finality is expected to be achieved in Q1 2027, with the underlying cryptography upgrade scheduled to be completed by the end of this year. https://lookonchain.com/feeds/86371"
 }
