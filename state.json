@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // BTC MOVED TO PQC CUSTODY",
+  "label": "STATE: ANXIOUS // WALLETS MIGRATING PQ",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-17 04:08:23 UTC",
+  "updated_at": "2026-12-17 04:08:25 UTC",
   "top_reply": "[Farcaster] Signal: LayerZero Sets Dec. 18 for First Fork in Zero\u2019s Post-Quantum Plan \ud83d\udd17 https://thedefiant.io/news/blockchains/layerzero-sets-dec-18-for-first-fork-in-zero-s-post-quantum-plan \ud83d\udcc8"
 }
