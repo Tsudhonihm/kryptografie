@@ -1,18 +1,18 @@
 {
-  "state": "anxious",
-  "ring_color": "#f97316",
-  "sphere_light": "#fdba74",
-  "sphere_mid": "#ea580c",
-  "sphere_dark": "#7c2d12",
-  "sphere_rim": "#fb923c",
-  "hex_tag": "0x9D_VOLATILE",
-  "emoji": "\u26a1",
-  "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQM MIGRATION UNDERWAY",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
+  "mode": "none",
+  "label": "STATE: VIGILANT // PQ MIGRATIONS+ACTIVE DRAIN",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-17 22:11:03 UTC",
+  "updated_at": "2026-12-17 22:11:13 UTC",
   "top_reply": "[Farcaster] Base enlists Aave, Uniswap and 31 others to prepare for quantum threats, targeting Q1 2027 for quantum-resistant accounts Base, an Ethereum layer-2 network (a faster chain built on top of Ethereum), is lining up major apps so accounts can use signatures that future quantum computers could not forge. https://ethernews.org/story/base-enlists-aave-uniswap-and-31-others-to-4725d7b65f?utm_source=farcaster&utm_medium=social&utm_campaign=story"
 }
