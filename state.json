@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ MIGRATION TALK ACTIVE",
+  "label": "STATE: ANXIOUS // PQ UPGRADES LIVE; MIGRATE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-17 16:13:59 UTC",
-  "top_reply": "[Farcaster] Zcash has gone live with quantum-resistant addresses, but holders must move their ZEC to use them."
+  "updated_at": "2026-12-17 16:24:03 UTC",
+  "top_reply": "[Farcaster] Ethereum's PQ Orbit devnet reaches post-quantum finality by limiting how many validators vote at a time The test shows Ethereum could move to quantum-resistant validator signatures sooner by capping how many validators vote in each round. https://ethernews.org/story/ethereums-pq-orbit-devnet-reaches-post-quantum-finality-24f1b541fb?utm_source=farcaster&utm_medium=social&utm_campaign=story"
 }
