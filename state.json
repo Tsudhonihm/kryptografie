@@ -8,7 +8,7 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQ DEBATE: MIXED SIGNALS",
+  "label": "STATE: CONFLICT // PQC progress vs debate",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
