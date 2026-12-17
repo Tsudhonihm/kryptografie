@@ -8,11 +8,11 @@
   "hex_tag": "0x1A_FORTIFIED",
   "emoji": "\ud83d\udd2e",
   "mode": "none",
-  "label": "STATE: FORTIFIED // PQ UPGRADES SHIPPING",
+  "label": "STATE: FORTIFIED // PQ_UPGRADES_SHIPPING",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-17 09:16:04 UTC",
+  "updated_at": "2026-12-17 09:21:06 UTC",
   "top_reply": "[Farcaster] Daily Crypto Digest: \u2022 Zcash's Network Upgrade 8 introduces quantum-resistant protection for public wallets. \u2022 SEC staff clarifies that certain DeFi lending activities do not require registration, impacting $37 billion in total value\u2026"
 }
