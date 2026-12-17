@@ -1,18 +1,18 @@
 {
-  "state": "anxious",
-  "ring_color": "#f97316",
-  "sphere_light": "#fdba74",
-  "sphere_mid": "#ea580c",
-  "sphere_dark": "#7c2d12",
-  "sphere_rim": "#fb923c",
-  "hex_tag": "0x9D_VOLATILE",
-  "emoji": "\u26a1",
-  "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ UPGRADES; MIGRATION TALK",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
+  "mode": "none",
+  "label": "STATE: VIGILANT // PQ upgrades + active audits",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-17 16:24:05 UTC",
-  "top_reply": "[Farcaster] Ethereum's PQ Orbit devnet reaches post-quantum finality by limiting how many validators vote at a time The test shows Ethereum could move to quantum-resistant validator signatures sooner by capping how many validators vote in each round. https://ethernews.org/story/ethereums-pq-orbit-devnet-reaches-post-quantum-finality-24f1b541fb?utm_source=farcaster&utm_medium=social&utm_campaign=story"
+  "updated_at": "2026-12-17 16:49:11 UTC",
+  "top_reply": "[Farcaster] What can a TLD earn? Here's the math. When you own a TLD and activate royalties ($99 a year), you earn 50% of every name registered under it: names \u00d7 price \u00d7 50% \u2212 $99 = what you keep. \u2013 20 names at $25 = $500 \u2192 you keep $151 \u2013 200 names at $50 = $10,000 \u2192 you keep $4,901 \u2013 5,000 names at $5 = $25,000 \u2192 you keep $12,401 What makes the difference is not the extension, it's who will want a name under it: a community, a profession, an app's users. Example: own .pq, and every company that wants yourcompany\u200b.pq for its post-quantum roadmap pays you 50%. Find your extension, half price with XMAS50: freename.com/home"
 }
