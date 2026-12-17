@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // COINBASE PQC WALLET ROTATION",
+  "label": "STATE: ANXIOUS // PQ RACE: Migrations+AI Atk",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-17 03:02:53 UTC",
+  "updated_at": "2026-12-17 03:02:58 UTC",
   "top_reply": "[Farcaster] A builder weekend with real judges and real prizes is exactly how a chain grows. Good luck to everyone building \u2014 scaling Zcash and making it quantum-resistant are the right problems to work on."
 }
