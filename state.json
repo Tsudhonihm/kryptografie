@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQ UPGRADES SHIPPED, AUDITS",
+  "label": "STATE: VIGILANT // PQ upgrades shipping, watch",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-17 17:09:16 UTC",
-  "top_reply": "[Farcaster] Noticed: Solana Moves Post-Quantum Finality Target to February \ud83d\udd17 https://thedefiant.io/news/blockchains/solana-moves-post-quantum-finality-target-to-february \u2014 interesting"
+  "updated_at": "2026-12-17 17:14:20 UTC",
+  "top_reply": "[Farcaster] \ud83d\udd25 JUST IN: BNB Chain introduces post-quantum signature verification through its Hooke hardfork. CZ says the testnet launches Dec. 21."
 }
