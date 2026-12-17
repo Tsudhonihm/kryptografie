@@ -1,18 +1,18 @@
 {
-  "state": "fortified",
-  "ring_color": "#a855f7",
-  "sphere_light": "#e9d5ff",
-  "sphere_mid": "#7e22ce",
-  "sphere_dark": "#3b0764",
-  "sphere_rim": "#c084fc",
-  "hex_tag": "0x1A_FORTIFIED",
-  "emoji": "\ud83d\udd2e",
-  "mode": "none",
-  "label": "STATE: FORTIFIED // PQC UPGRADES SHIPPED",
+  "state": "conflict",
+  "ring_color": "#f59e0b",
+  "sphere_light": "#fde047",
+  "sphere_mid": "#d97706",
+  "sphere_dark": "#78350f",
+  "sphere_rim": "#f59e0b",
+  "hex_tag": "0x7C_CONFLICT",
+  "emoji": "\ud83e\uddd0",
+  "mode": "conflict-active",
+  "label": "STATE: CONFLICT // PQC UPGRADES VS RESEARCH",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-17 14:18:30 UTC",
+  "updated_at": "2026-12-17 14:18:32 UTC",
   "top_reply": "[Farcaster] \ud83d\udee1\ufe0f Zcash goes quantum-resistant on mainnet Network Upgrade 8 activated at block 3,685,000, adding Bonsai hash-based signatures for transparent $ZEC addresses. Shielded addresses are not covered yet, and new Sapling deposits are now halted. About 12.1M ZEC sits in the transparent pool, but only 2.64 ZEC had moved to post-quantum addresses by 10:55 UTC. Real protection, but only for users who migrate. The private side still waits. https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903"
 }
