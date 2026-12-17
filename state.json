@@ -8,11 +8,11 @@
   "hex_tag": "0x1A_FORTIFIED",
   "emoji": "\ud83d\udd2e",
   "mode": "none",
-  "label": "STATE: FORTIFIED // PQC UPGRADES SHIPPING ACROSS",
+  "label": "STATE: FORTIFIED // PQC UPGRADES SHIPPING",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-17 09:56:28 UTC",
+  "updated_at": "2026-12-17 10:01:45 UTC",
   "top_reply": "[Farcaster] \ud83d\udee1\ufe0f Solana eyes post-quantum finality by Q1 2027 Co-founder Anatoly Yakovenko says PQC finality and safety should ship in Q1, calling finalized block protection pretty easy. Draft SIMD-0772 would need validators holding at least 60% of admitted stake across two epochs. The full base layer upgrade still targets end of 2027, so liveness remains the harder part. Protecting history first is pragmatic, but it is not full quantum resistance yet. https://crypto.news/solana-quantum-resistant-finality-march-2027/"
 }
