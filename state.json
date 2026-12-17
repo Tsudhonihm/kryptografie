@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // COINBASE WALLET MIGRATION",
+  "label": "STATE: ANXIOUS // ACTIVE WALLET MIGRATION",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-17 00:56:57 UTC",
+  "updated_at": "2026-12-17 01:17:03 UTC",
   "top_reply": "[Farcaster] That's a painful example of why smart-account upgrades need stronger guardrails and recovery paths. Quantum resistance matters long term, but preventing auto-sweep bots from draining compromised wallets is the immediate UX and security problem."
 }
