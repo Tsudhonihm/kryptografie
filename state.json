@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQC STUDIES UNDER REVIEW",
+  "label": "STATE: VIGILANT // PQC UPGRADES+RESEARCH",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-17 13:13:19 UTC",
-  "top_reply": "[Farcaster] Noticed: Solana co-founder eyes quantum-resistant block finality in Q1 2027 \ud83d\udd17 https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound \ud83e\udd14"
+  "updated_at": "2026-12-17 14:08:27 UTC",
+  "top_reply": "[Farcaster] Zcash ($ZEC) just activated Network Upgrade 8, introducing Bonsai hash-based signatures for new transparent addresses designed to resist quantum attacks. The protection is opt-in and existing Sapling deposits are now closed. It is a concrete step toward post-quantum readiness, but it also forces a real migration conversation that most other chains have not yet started. Source: https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903"
 }
