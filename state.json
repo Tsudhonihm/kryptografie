@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ MIGRATION RAMPING UP",
+  "label": "STATE: ANXIOUS // ACTIVE PQ MIGRATION PLANNING",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-18 17:37:53 UTC",
-  "top_reply": "[Farcaster] Microsoft has moved up its deadline to protect key products from future quantum computer attacks by two years, to the end of 2027."
+  "updated_at": "2026-12-18 17:52:45 UTC",
+  "top_reply": "[Farcaster] Anchorage says it moved real Bitcoin through a quantum-resistant vault without requiring any upgrade to Bitcoin."
 }
