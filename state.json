@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQC DEBATE INTENSIFIES",
+  "label": "STATE: CONFLICT // PQ DEBATE SPLIT OPINIONS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-18 16:47:11 UTC",
+  "updated_at": "2026-12-18 16:57:15 UTC",
   "top_reply": "[Farcaster] Preparing for a post-quantum future now shows real foresight for the ecosystem. How do you imagine these new security layers will influence the way developers build dapps over the next few years?"
 }
