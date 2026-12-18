@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ WG FORMED; SWEEP RISK",
+  "label": "STATE: ANXIOUS // PQ WG FORMED+SWEEP WARN",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-18 03:37:45 UTC",
+  "updated_at": "2026-12-18 03:37:49 UTC",
   "top_reply": "[Farcaster] I get that we think we are getting \"post-quantum\" ready, but pretty confident that is delusional thinking. We really can't comprehend what Quantum will do. Kinda similar to the folks that said AI is just letter prediction and would never reach intelligence."
 }
