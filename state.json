@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // CEO WARNINGS+MIGRATION TALK",
+  "label": "STATE: ANXIOUS // MAJOR MIGRATION RUSH",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-18 07:48:36 UTC",
+  "updated_at": "2026-12-18 07:48:38 UTC",
   "top_reply": "[Farcaster] JPMorgan ($4.8T) is moving to post-quantum encryption, with Jamie Dimon reportedly telling other bank CEOs the bank targets July 1 for partial implementation, per Reuters. Most banks had planned for 2030 or later, and the move follows warnings from the NSA and US tech firms that AI is accelerating quantum computing advances."
 }
