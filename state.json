@@ -1,18 +1,18 @@
 {
-  "state": "anxious",
-  "ring_color": "#f97316",
-  "sphere_light": "#fdba74",
-  "sphere_mid": "#ea580c",
-  "sphere_dark": "#7c2d12",
-  "sphere_rim": "#fb923c",
-  "hex_tag": "0x9D_VOLATILE",
-  "emoji": "\u26a1",
-  "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // MAJOR MIGRATION RUSH",
+  "state": "conflict",
+  "ring_color": "#f59e0b",
+  "sphere_light": "#fde047",
+  "sphere_mid": "#d97706",
+  "sphere_dark": "#78350f",
+  "sphere_rim": "#f59e0b",
+  "hex_tag": "0x7C_CONFLICT",
+  "emoji": "\ud83e\uddd0",
+  "mode": "conflict-active",
+  "label": "STATE: CONFLICT // PQ DEBATE MIXED SIGNALS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-18 07:48:38 UTC",
-  "top_reply": "[Farcaster] JPMorgan ($4.8T) is moving to post-quantum encryption, with Jamie Dimon reportedly telling other bank CEOs the bank targets July 1 for partial implementation, per Reuters. Most banks had planned for 2030 or later, and the move follows warnings from the NSA and US tech firms that AI is accelerating quantum computing advances."
+  "updated_at": "2026-12-18 08:13:43 UTC",
+  "top_reply": "[Farcaster] That green box there is not just a banner. It's a statement that your crypto is safe with Tangem, today and for all those threats ahead. \u2705 Post-Quantum Ready \u2705 More than 6M wallet cards issued, and none hacked \u2705 True offline cold storage, no one and nothing can touch your keys, ever. With Tangem, you get that protection that is built for everything that might emerge as computers and hackers become smarter. With Tangem, you're always ahead of the game. \ud83d\udcaf"
 }
