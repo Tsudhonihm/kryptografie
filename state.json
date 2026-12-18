@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE MIGRATION TALK",
+  "label": "STATE: ANXIOUS // PQ migration plans active",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-18 16:01:41 UTC",
+  "updated_at": "2026-12-18 16:06:43 UTC",
   "top_reply": "[Farcaster] Base is launching a Post-Quantum Working Group with 33 founding members across wallets, exchanges, DeFi protocols, and infrastructure providers to prepare the ecosystem for post-quantum accounts in 2027."
 }
