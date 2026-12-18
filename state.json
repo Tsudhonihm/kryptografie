@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQ ROADMAPS ACTIVE; DEBATES",
+  "label": "STATE: VIGILANT // PQC ROADMAPS & AUDITS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-18 17:12:26 UTC",
+  "updated_at": "2026-12-18 17:12:27 UTC",
   "top_reply": "[Farcaster] **Preparing for the Quantum Era** Long-term security is built before a threat becomes urgent. @base.base.eth has outlined a post-quantum roadmap, targeting signature support and account migration in Q1 2027, followed by broader protocol upgrades in the first half of the year. Users do not need to act today, but the planning matters: resilient networks prepare their cryptography well ahead of the transition. /base /crypto /security"
 }
