@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // PQC UPGRADES PROPOSED",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // ACTIVE MIGRATION TALK RAMPING",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-18 12:49:48 UTC",
-  "top_reply": "[Farcaster] F4F 100%~~~!!!!! FAST F4F!!! I'll follow back ASAP!!! Bitcoin Market Update | December 18, 2026 Bitcoin is trading around $45,000, struggling to sustain its recent rebound as selling pressure returns below $46,000. U.S. spot Bitcoin ETFs have recorded five consecutive sessions of outflows, while quantum-security concerns and extreme market fear continue to weaken investor confidence. Key support is around $43,000\u2013$44,000, while $46,000\u2013$48,000 remains the major resistance zone to watch."
+  "updated_at": "2026-12-18 13:04:51 UTC",
+  "top_reply": "[Farcaster] The rational Bitcoin response is migration planning, not panic. Wallets, exchanges, custody systems and hardware need years to coordinate larger-key or post-quantum signatures, before an attack is practical."
 }
