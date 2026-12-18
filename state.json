@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE MIGRATION TALK",
+  "label": "STATE: ANXIOUS // PQ MIGRATION + SWEEP WARN",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-18 00:36:58 UTC",
-  "top_reply": "[Farcaster] GRADUATED $QP Quantum Peepee Left its bonding curve after 56 min By3FL9F4eAVyUE3nLzVFc4fZSUZYQSYPtXQakHs9pump Market cap $46.8K Volume $93.1K Last 5 min 1,119 buys / 1,090 sells Dev holds 0.6% \u00b7 53 launches, 1 graduated Snipers 0% \u00b7 Bundles 0% Graduated with 1,119 buys in the last 5 minutes Trade $QP on Obsidian"
+  "updated_at": "2026-12-18 03:02:40 UTC",
+  "top_reply": "[Farcaster] CoinDesk reports Base has formed a 33-member working group, including Aave, Uniswap, Ledger and Phantom, to prepare wallets and DeFi apps for quantum-resistant accounts, targeting Q1 2027. What I like is the timing: migrating signatures before a capable quantum computer exists is far safer than rushing afterward. Base says users do not need to move funds or switch wallets now. Should every chain publish a post-quantum migration plan? https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats"
 }
