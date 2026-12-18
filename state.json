@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // MIGRATION TALK + PQ UPGRADES",
+  "label": "STATE: ANXIOUS // PQC MIGRATION UNDERWAY",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-18 14:10:36 UTC",
+  "updated_at": "2026-12-18 14:10:37 UTC",
   "top_reply": "[Farcaster] A major step toward a post-quantum future for Zcash. NU8 is live on mainnet, introducing opt-in quantum-resistant transparent addresses. Moving into $ZEC? Compare rates from 11 providers on Rubic, including Baltex, InstaSwap and a private route via Houdini Swap."
 }
