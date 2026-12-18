@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ FUD / BTC MIG TALK",
+  "label": "STATE: ANXIOUS // PQ MIGRATION TALK ACCELERATING",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-18 14:40:53 UTC",
+  "updated_at": "2026-12-18 14:40:57 UTC",
   "top_reply": "[Farcaster] Circle has asked Ethereum developers to add native support for the NIST-standardized ML-DSA-65 signature scheme in the upcoming quantum-resistant upgrade. Developers have so far favored the non-standardized leanSPHINCS approach. The request highlights the practical tension between institutional compliance needs, gas costs, and the long-term security preferences of the protocol\u2019s core researchers. Source: https://cointelegraph.com/news/what-happened-in-crypto-today"
 }
