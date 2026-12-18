@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQC MIGRATION IN PROGRESS",
+  "label": "STATE: ANXIOUS // ACTIVE PQ MIGRATION RAMP",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-18 18:43:20 UTC",
-  "top_reply": "[Farcaster] bittensor already moved its validators to post-quantum keys and i'm stuck on the emergency switch part \u2014 governance can freeze old-key transfers in under five minutes. who decides when that day has actually come? https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121"
+  "updated_at": "2026-12-18 18:48:18 UTC",
+  "top_reply": "[Farcaster] GRADUATED $MQM Magic Quantum Machine Left its bonding curve after 1 min HS8yeyDrF95LdXhBnN4dqdvnutD6LhWAkDfZM7Sqpump Market cap $30.2K Volume $19.4K Last 5 min 837 buys / 297 sells Dev holds 0% \u00b7 first launch Snipers 6.6% \u00b7 Bundles 2.2% Graduated with 837 buys in the last 5 minutes Trade $MQM on Obsidian"
 }
