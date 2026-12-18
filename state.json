@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // PQ ROADMAPS & MIGRATION",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // PQC MIGRATION IN PROGRESS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-18 18:43:15 UTC",
+  "updated_at": "2026-12-18 18:43:20 UTC",
   "top_reply": "[Farcaster] bittensor already moved its validators to post-quantum keys and i'm stuck on the emergency switch part \u2014 governance can freeze old-key transfers in under five minutes. who decides when that day has actually come? https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121"
 }
