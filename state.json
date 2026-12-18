@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // PQC MIGRATION PLANS SHIP",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // CEO WARNINGS+MIGRATION TALK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-18 07:38:32 UTC",
-  "top_reply": "[Farcaster] Sui co-founder Adeniyi Abiodun plans to launch post-quantum bank accounts for Al agents with FDIC-like insurance in Q1."
+  "updated_at": "2026-12-18 07:48:36 UTC",
+  "top_reply": "[Farcaster] JPMorgan ($4.8T) is moving to post-quantum encryption, with Jamie Dimon reportedly telling other bank CEOs the bank targets July 1 for partial implementation, per Reuters. Most banks had planned for 2030 or later, and the move follows warnings from the NSA and US tech firms that AI is accelerating quantum computing advances."
 }
