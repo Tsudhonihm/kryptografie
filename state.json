@@ -1,18 +1,18 @@
 {
-  "state": "conflict",
-  "ring_color": "#f59e0b",
-  "sphere_light": "#fde047",
-  "sphere_mid": "#d97706",
-  "sphere_dark": "#78350f",
-  "sphere_rim": "#f59e0b",
-  "hex_tag": "0x7C_CONFLICT",
-  "emoji": "\ud83e\uddd0",
-  "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQC DEBATE: SKEPTICISM",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // ACTIVE MIGRATION TALK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-18 19:03:33 UTC",
+  "updated_at": "2026-12-18 19:08:32 UTC",
   "top_reply": "[Farcaster] GRADUATED $QPM Quantum Proof Money\u2060 Left its bonding curve after 4 min G1qp7cxcUhgeckvNGhXuAXo1mkQnR25XjPL4XPM9pump Market cap $33.5K Volume $28.9K Last 5 min 795 buys / 608 sells Dev holds 0% \u00b7 first launch Snipers 14.3% \u00b7 Bundles 0.3% Graduated with 795 buys in the last 5 minutes Trade $QPM on Obsidian"
 }
