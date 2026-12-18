@@ -1,6 +1,6 @@
 {
-  "name": "Kryptografie ($KRYPT) \u2014 Live Sentiment Barometer",
-  "description": "A living 3D cryptographic mood ring on Base tracking real-time sentiment around the quantum computing vs. cryptography debate.",
+  "name": "Quantum Mood Rings ($KRYPT)",
+  "description": "Quantum Mood Rings ($KRYPT) by iAIProductions \u2014 A living 3D onchain mood ring on Base that shifts color, energy, and traits every 5 minutes from real-time Farcaster and Hacker News quantum sentiment.",
   "image": "https://tsudhonihm.github.io/kryptografie/krypt-coa-token.png",
   "animation_url": "https://tsudhonihm.github.io/kryptografie/index.html",
   "external_url": "https://tsudhonihm.github.io/kryptografie/",
@@ -35,10 +35,6 @@
     },
     {
       "trait_type": "Hacker News Signal",
-      "value": "8 Posts"
-    }
-  ]
-}r News Signal",
       "value": "8 Posts"
     }
   ]
