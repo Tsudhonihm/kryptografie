@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ MIGRATION + SWEEP WARN",
+  "label": "STATE: ANXIOUS // PQ WG FORMED; SWEEP RISK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-18 03:02:40 UTC",
-  "top_reply": "[Farcaster] CoinDesk reports Base has formed a 33-member working group, including Aave, Uniswap, Ledger and Phantom, to prepare wallets and DeFi apps for quantum-resistant accounts, targeting Q1 2027. What I like is the timing: migrating signatures before a capable quantum computer exists is far safer than rushing afterward. Base says users do not need to move funds or switch wallets now. Should every chain publish a post-quantum migration plan? https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats"
+  "updated_at": "2026-12-18 03:37:45 UTC",
+  "top_reply": "[Farcaster] I get that we think we are getting \"post-quantum\" ready, but pretty confident that is delusional thinking. We really can't comprehend what Quantum will do. Kinda similar to the folks that said AI is just letter prediction and would never reach intelligence."
 }
