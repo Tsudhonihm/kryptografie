@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // ACTIVE PQ PLANNING PHASE",
+  "label": "STATE: VIGILANT // PQC ROADMAPS & AUDITS RAMP",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-18 18:08:06 UTC",
+  "updated_at": "2026-12-18 18:23:05 UTC",
   "top_reply": "[Farcaster] Anchorage Digital moves real BTC through quantum-resistant vault Anchorage Digital says it moved real BTC through a quantum-resistant vault without any change to the Bitcoin network, with the transaction recorded in Bitcoin block 978,800. The design means holders could get protection against future quantum attacks without waiting for a network-wide upgrade, though the test is still experimental. \ud83d\udd39 The vault needs two breaks, not one \ud83d\udd39 Two methods, 58 minutes and under 6 seconds \ud83d\udd39 The network itself was not changed \ud83d\udd39 Holders could get protection without a fork \ud83d\udd39 Custody is where the key risk sits Read the details on BACOOR NEWS."
 }
