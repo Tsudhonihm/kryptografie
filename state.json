@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // PQ MIGRATION PLANNING ACTIVE",
+  "state": "conflict",
+  "ring_color": "#f59e0b",
+  "sphere_light": "#fde047",
+  "sphere_mid": "#d97706",
+  "sphere_dark": "#78350f",
+  "sphere_rim": "#f59e0b",
+  "hex_tag": "0x7C_CONFLICT",
+  "emoji": "\ud83e\uddd0",
+  "mode": "conflict-active",
+  "label": "STATE: CONFLICT // PQ ROLLout vs. FWDIL",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-18 16:37:03 UTC",
-  "top_reply": "[Farcaster] Arbitrum publishes a 2027 roadmap to make the Arbitrum Platform post-quantum and AI-resistant for users and developers Arbitrum's roadmap, drawn from Offchain's post-quantum working group and Ethereum community work, sets out how the L2 plans to protect users against future quantum and AI-driven attacks. https://ethernews.org/story/arbitrum-publishes-a-2027-roadmap-to-make-the-7c3c83cafd?utm_source=farcaster&utm_medium=social&utm_campaign=story"
+  "updated_at": "2026-12-18 16:42:06 UTC",
+  "top_reply": "[Farcaster] Preparing for a post-quantum future now shows real foresight for the ecosystem. How do you imagine these new security layers will influence the way developers build dapps over the next few years?"
 }
