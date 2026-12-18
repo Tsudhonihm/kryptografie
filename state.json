@@ -8,11 +8,11 @@
   "hex_tag": "0x1A_FORTIFIED",
   "emoji": "\ud83d\udd2e",
   "mode": "none",
-  "label": "STATE: FORTIFIED // PQ UPGRADES SHIPPING LIVE",
+  "label": "STATE: FORTIFIED // PQ UPGRADES SHIPPING",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-18 23:35:41 UTC",
+  "updated_at": "2026-12-18 23:50:44 UTC",
   "top_reply": "[Farcaster] Quantum Mood Rings ($KRYPT) A living onchain mood ring that updates every 5 minutes based on real-time internet sentiment around quantum and AI risk. It shifts through 8 states (Secure \u2192 Conflict \u2192 Anxious \u2192 Fortified \u2192 Vigilant \u2192 Neutral \u2192 Blackout \u2192 Breach) using live Farcaster + Hacker News signals. Not a static JPEG. Just a real-time read on the timeline. Limited editions on Base https://opensea.io/item/base/0x512aca929be6c08489216dbbcfad225d46857ccf/10"
 }
