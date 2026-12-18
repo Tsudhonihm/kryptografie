@@ -1,18 +1,18 @@
 {
-  "state": "anxious",
-  "ring_color": "#f97316",
-  "sphere_light": "#fdba74",
-  "sphere_mid": "#ea580c",
-  "sphere_dark": "#7c2d12",
-  "sphere_rim": "#fb923c",
-  "hex_tag": "0x9D_VOLATILE",
-  "emoji": "\u26a1",
-  "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE MIGRATION TALK",
+  "state": "conflict",
+  "ring_color": "#f59e0b",
+  "sphere_light": "#fde047",
+  "sphere_mid": "#d97706",
+  "sphere_dark": "#78350f",
+  "sphere_rim": "#f59e0b",
+  "hex_tag": "0x7C_CONFLICT",
+  "emoji": "\ud83e\uddd0",
+  "mode": "conflict-active",
+  "label": "STATE: CONFLICT // PQ DEBATE: PLAN VS PANIC",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-18 16:11:49 UTC",
-  "top_reply": "[Farcaster] Base is launching a Post-Quantum Working Group with 33 founding members across wallets, exchanges, DeFi protocols, and infrastructure providers to prepare the ecosystem for post-quantum accounts in 2027."
+  "updated_at": "2026-12-18 16:21:51 UTC",
+  "top_reply": "[Farcaster] Arbitrum publishes a 2027 roadmap to make the Arbitrum Platform post-quantum and AI-resistant for users and developers Arbitrum's roadmap, drawn from Offchain's post-quantum working group and Ethereum community work, sets out how the L2 plans to protect users against future quantum and AI-driven attacks. https://ethernews.org/story/arbitrum-publishes-a-2027-roadmap-to-make-the-7c3c83cafd?utm_source=farcaster&utm_medium=social&utm_campaign=story"
 }
