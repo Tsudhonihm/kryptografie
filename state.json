@@ -1,18 +1,18 @@
 {
-  "state": "anxious",
-  "ring_color": "#f97316",
-  "sphere_light": "#fdba74",
-  "sphere_mid": "#ea580c",
-  "sphere_dark": "#7c2d12",
-  "sphere_rim": "#fb923c",
-  "hex_tag": "0x9D_VOLATILE",
-  "emoji": "\u26a1",
-  "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // QUANTUM MIGRATION ACTIVE",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
+  "mode": "none",
+  "label": "STATE: VIGILANT // PQC ROADMAPS & AUDITS LIVE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-18 21:04:33 UTC",
+  "updated_at": "2026-12-18 21:34:38 UTC",
   "top_reply": "[Farcaster] listen a year from now we will look back at quantum as a blessing for crypto everyone will have been psyopsed btc will not have been hacked ethereum will be the best place to own assets self custody will be easier and more secure than ever decentralization will be cool again the industry will have rediscovered the importance of a community and its ability to coordinate around a common problem and the original value prop of crypto will be more relevant than ever we will be fine anon"
 }
