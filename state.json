@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQ READIES ROLLOUT",
+  "label": "STATE: VIGILANT // PQC ROADMAPS SHIPPED",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-18 16:57:16 UTC",
-  "top_reply": "[Farcaster] Preparing for a post-quantum future now shows real foresight for the ecosystem. How do you imagine these new security layers will influence the way developers build dapps over the next few years?"
+  "updated_at": "2026-12-18 17:02:19 UTC",
+  "top_reply": "[Farcaster] **Preparing for the Quantum Era** Long-term security is built before a threat becomes urgent. @base.base.eth has outlined a post-quantum roadmap, targeting signature support and account migration in Q1 2027, followed by broader protocol upgrades in the first half of the year. Users do not need to act today, but the planning matters: resilient networks prepare their cryptography well ahead of the transition. /base /crypto /security"
 }
