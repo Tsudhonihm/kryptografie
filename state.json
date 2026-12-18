@@ -1,18 +1,18 @@
 {
-  "state": "anxious",
-  "ring_color": "#f97316",
-  "sphere_light": "#fdba74",
-  "sphere_mid": "#ea580c",
-  "sphere_dark": "#7c2d12",
-  "sphere_rim": "#fb923c",
-  "hex_tag": "0x9D_VOLATILE",
-  "emoji": "\u26a1",
-  "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE MIGRATION TALK SWELLING",
+  "state": "conflict",
+  "ring_color": "#f59e0b",
+  "sphere_light": "#fde047",
+  "sphere_mid": "#d97706",
+  "sphere_dark": "#78350f",
+  "sphere_rim": "#f59e0b",
+  "hex_tag": "0x7C_CONFLICT",
+  "emoji": "\ud83e\uddd0",
+  "mode": "conflict-active",
+  "label": "STATE: CONFLICT // PQC DEBATE INTENSIFIES",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-18 15:06:13 UTC",
-  "top_reply": "[Farcaster] Circle has asked Ethereum developers to add native support for the NIST-standardized ML-DSA-65 signature scheme in the upcoming quantum-resistant upgrade. Developers have so far favored the non-standardized leanSPHINCS approach. The request highlights the practical tension between institutional compliance needs, gas costs, and the long-term security preferences of the protocol\u2019s core researchers. Source: https://cointelegraph.com/news/what-happened-in-crypto-today"
+  "updated_at": "2026-12-18 15:11:15 UTC",
+  "top_reply": "[Farcaster] Bitcoin's updated Waystone proposal dropped the mandatory post-quantum fallback. Proposed P2MR addresses would allow P-521 without a required SHRINCS backup. Smaller signatures today, harder emergency migration tomorrow. You don't remove risk \u2014 you just defer it."
 }
