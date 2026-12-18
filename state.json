@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQ ROADMAPS ACTIVE",
+  "label": "STATE: VIGILANT // PQC ROADMAPS SHIPPED",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-18 17:22:34 UTC",
+  "updated_at": "2026-12-18 17:32:38 UTC",
   "top_reply": "[Farcaster] Microsoft has moved up its deadline to protect key products from future quantum computer attacks by two years, to the end of 2027."
 }
