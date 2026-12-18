@@ -1,18 +1,18 @@
 {
-  "state": "fortified",
-  "ring_color": "#a855f7",
-  "sphere_light": "#e9d5ff",
-  "sphere_mid": "#7e22ce",
-  "sphere_dark": "#3b0764",
-  "sphere_rim": "#c084fc",
-  "hex_tag": "0x1A_FORTIFIED",
-  "emoji": "\ud83d\udd2e",
-  "mode": "none",
-  "label": "STATE: FORTIFIED // PQ UPGRADES SHIPPED; CAUTION",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // ACTIVE MIGRATION: PQ KEYS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-18 23:05:23 UTC",
-  "top_reply": "[Farcaster] Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019 https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound #crypto"
+  "updated_at": "2026-12-18 23:10:24 UTC",
+  "top_reply": "[Farcaster] Ethereum's post-quantum roadmap is landing as an operations problem before a cryptography one. Lido said Thursday that over 50% of its TVL and over 50% of all staked ETH now sit in 0x02 validators. 0x02 \u2014 Pectra's compounding credential \u2014 raises a validator's cap from 32 to 2,048 ETH, folding dozens of old keys into one. Lido has moved ~4.2M ETH of its Curated Module with ~4.3M to go by late Q1 2027, and in November alone did 88% of all consolidations on Ethereum. Network-wide 0x02 adoption is ~49%. Why now: fewer validators means fewer signatures per epoch (~29% fewer attestations projected), and post-quantum signatures are heavy enough that the size of the validator set is what stands between today's consensus and a PQ swap. The check on the obvious worry: Lido's CSM lets independent operators run 2,048-ETH validators too. The trade is real \u2014 the lever that makes PQ feasible concentrates stake into fewer keys, and right now most of that queue runs through one protocol."
 }
