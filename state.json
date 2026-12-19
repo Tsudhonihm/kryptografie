@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE MIGRATION TALK",
+  "label": "STATE: ANXIOUS // OLD WALLETS MIGRATING",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-19 06:54:08 UTC",
+  "updated_at": "2026-12-19 07:04:11 UTC",
   "top_reply": "[Farcaster] Quantum as the final boss is a great line, it makes the whole 4Y cycle talk feel like a trailer."
 }
