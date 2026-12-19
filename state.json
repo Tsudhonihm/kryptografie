@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE MIGRATION: PQ VAULTS",
+  "label": "STATE: ANXIOUS // WALLET MIGRATION FROM OLD KEYS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-19 01:52:21 UTC",
+  "updated_at": "2026-12-19 01:52:24 UTC",
   "top_reply": "[Farcaster] Bitcoin will soon be Quantum Proof and AI Proof. You might want to get some in case it catches on."
 }
