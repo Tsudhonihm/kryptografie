@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQC RACE: AI CRYPTANALYSIS",
+  "label": "STATE: CONFLICT // PQC DEBATE MIXED SIGNALS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-19 15:03:05 UTC",
+  "updated_at": "2026-12-19 15:18:09 UTC",
   "top_reply": "[Farcaster] Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027 Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it."
 }
