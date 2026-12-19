@@ -1,18 +1,18 @@
 {
-  "state": "fortified",
-  "ring_color": "#a855f7",
-  "sphere_light": "#e9d5ff",
-  "sphere_mid": "#7e22ce",
-  "sphere_dark": "#3b0764",
-  "sphere_rim": "#c084fc",
-  "hex_tag": "0x1A_FORTIFIED",
-  "emoji": "\ud83d\udd2e",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: FORTIFIED // PQ UPGRADES SHIPPING FAST",
+  "label": "STATE: VIGILANT // PQ MIGRATIONS UNDERWAY",
   "sources": {
     "farcaster_count": 8,
-    "hackernews_count": 0
+    "hackernews_count": 8
   },
-  "updated_at": "2026-12-19 00:01:09 UTC",
-  "top_reply": "[Farcaster] Market in 24h - Dec 19, 2026 - Bitcoin holds near $45,700 as BoJ lifts rates to 1.50% The Bank of Japan raised interest rates to a 31-year high and signaled more hikes ahead, a tightening that can weigh on risk assets. Bitcoin held near $45,700 while Ether rose +3.1% as Ethereum ETFs drew inflows. Bitcoin ETFs lost $235.77 million in a day, and the crypto market has erased more than $1.2 trillion this quarter. \ud83d\udd39 Bank of Japan lifts rates to 1.50% \ud83d\udd39 US stocks rally as options expire \ud83d\udd39 Bitcoin ETFs lose $235.77M in a day \ud83d\udd39 Whale deposits 22,590 ETH into Binance \ud83d\udd39 Anchorage moves BTC through quantum-resistant vault $BTC $45,710 (-0.0%) \u00b7 $ETH $1,520 (+3.1%) \u00b7 $ARB $0.1088 (+2.0%) \u00b7 $PUMP $0.002756 (+7.4%) The day showed a market still under pressure from tightening central banks and heavy ETF outflows, with Bitcoin flat and Ether the exception. The quantum-resistant vault and the Waystone rewrite show infrastructure work continuing even as prices stay subdued."
+  "updated_at": "2026-12-19 00:06:11 UTC",
+  "top_reply": "[Farcaster] \ud83c\udfdb\ufe0f On-Chain Game Theory & Quantum Concurrency True Type I civilization infrastructure cannot rely on fragile human consensus; it demands mathematically ironclad mechanism design. Under hyper-adversarial conditions, classical governance fails, collapsing under selfish extraction and coordination friction. \u2022 Bribe Auctions & ... \ud83d\udd17 https://gosun.bond https://www.7861618.xyz"
 }
