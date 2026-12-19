@@ -1,18 +1,18 @@
 {
-  "state": "anxious",
-  "ring_color": "#f97316",
-  "sphere_light": "#fdba74",
-  "sphere_mid": "#ea580c",
-  "sphere_dark": "#7c2d12",
-  "sphere_rim": "#fb923c",
-  "hex_tag": "0x9D_VOLATILE",
-  "emoji": "\u26a1",
-  "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQC panic, market moves",
+  "state": "conflict",
+  "ring_color": "#f59e0b",
+  "sphere_light": "#fde047",
+  "sphere_mid": "#d97706",
+  "sphere_dark": "#78350f",
+  "sphere_rim": "#f59e0b",
+  "hex_tag": "0x7C_CONFLICT",
+  "emoji": "\ud83e\uddd0",
+  "mode": "conflict-active",
+  "label": "STATE: CONFLICT // PQC DEBATE: NO REAL BREACH",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-19 11:41:33 UTC",
-  "top_reply": "[Farcaster] If AI could prove the Hilbert\u2013P\u00f3lya conjecture by showing that the non-trivial zeros of the Riemann zeta function correspond to the eigenvalues of an actual quantum system operator, then it'll move from \"just\" solving hard math conjectures to giving us a glimpse into the fabric of reality. 2026 was a safe space in the sense that AI was solving distant and abstract math problems, but once it starts solving metaphysics, it'll shift our relationship to it."
+  "updated_at": "2026-12-19 11:46:33 UTC",
+  "top_reply": "[Farcaster] Quantum readiness: Aptos \u2014 Aptos opens the on-chain vote to turn on post-quantum SLH-DSA accounts on mainnet (Dec 18). Data, not a recommendation."
 }
