@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // MASSIVE PQ MIGRATION TALK",
+  "label": "STATE: ANXIOUS // ACTIVE PQC MIGRATION",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-19 16:54:06 UTC",
-  "top_reply": "[Farcaster] \ud83d\udea8 Solana Fast-Tracks Quantum Defense to Secure Exchange Deposits . @anza_xyz has brought forward two key upgrades: 1/ Post-quantum transaction signing: Protects new transactions using quantum-resistant cryptography. 2/ SIMD-0772: Introduces ML-DSA-44 quantum-resistant validator votes to help exchanges verify historical deposits, even if existing consensus signatures are compromised. The second mechanism requires at least 60% of stake to confirm blocks across two consecutive epochs. Meanwhile, Solana's broader Quantumglow consensus overhaul remains targeted for late 2027. The goal is to protect both new transactions and existing exchange deposits against future quantum threats."
+  "updated_at": "2026-12-19 17:09:08 UTC",
+  "top_reply": "[Farcaster] Devs dropped: Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027 \ud83d\udd17 https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027 \u2014 respect to the team"
 }
