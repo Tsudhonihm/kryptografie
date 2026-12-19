@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ MIGRATION ACCELERATING",
+  "label": "STATE: ANXIOUS // OLD WALLETS MIGRATE PQ",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-19 02:02:30 UTC",
-  "top_reply": "[Farcaster] I sincerely hope we can soon migrate all our cryptographic standards to be provably out of reach of both AI and quantum attacks. Not just to end the current anxiety and uncertainty about crypto(currencies), online transactions, privacy, etc. But also because once the threat is lifted, we can remove the SOTA models\u2019 guardrails around fundamental math. Right now it feels reminiscent of the restrictions imposed on PGP back in the day. I don\u2019t want math to be regulated by DC and gatekept by SV any longer than it needs to Context: https://x.com/__alpoge__/status/2134034224642773475"
+  "updated_at": "2026-12-19 02:12:33 UTC",
+  "top_reply": "[Farcaster] The PGP parallel is sharp \u2014 export controls treated math as a weapon then, and guardrails risk doing the same now. Post-quantum migration is slow though: wallets and browsers still lag. Which do you think moves first, the standards or the products people actually use?"
 }
