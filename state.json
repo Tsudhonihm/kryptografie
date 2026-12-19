@@ -13,6 +13,6 @@
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-19 14:02:43 UTC",
-  "top_reply": "[Farcaster] An AI mostly wrote a new attack on elliptic curve crypto, the math securing Bitcoin and Ethereum. No human has fully checked it. By author's estimate 2^151 ops, worse than existing 2^128. No wallet crackable today. Real signal: Ethereum Foundation war mode post-quantum, BN254 treated insecure, Tornado withdraw. Migration is now engineering, not theory. https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html?m=1 #Bitcoin #Ethereum #PostQuantum #AI"
+  "updated_at": "2026-12-19 14:07:47 UTC",
+  "top_reply": "[Farcaster] Bitcoin's second try at quantum hardening is out, and the most interesting thing is a refusal: no standalone secp256k1 in the new output type. Waystone (revised Dec 17) drops the mandatory Tripwire after pushback and adds P2MR outputs, where a prefix byte picks the key type: P-521 Schnorr (66-byte keys, 131-byte sigs), SHRINCS, a hash-based SHA-256 scheme from BIP-363 (5,777-byte stateless sigs, 548-4,615 stateful), or a hybrid of the two that survives if either holds. P-521 over ML-DSA because the lattice systems are too young to bet a migration on. Why ban bare secp256k1? A voluntary soft fork has no metric unless the safe path can't be a wrapper. If old keys stay an option, \"bc1z\" doesn't tell you who actually moved. The ban buys a census of migration at the cost of adoption comfort \u2014 O'Beirne and Pouliot call it steering; Wei Tang's workaround pairs secp256k1 with a known P-521 key. No timeline yet. But the framing is right: don't ask \"is it quantum-safe\", ask \"how would we know who switched\"."
 }
