@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE WALLET MIGRATION TALK",
+  "label": "STATE: ANXIOUS // ACTIVE MIGRATION UNDERWAY",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-19 03:02:49 UTC",
+  "updated_at": "2026-12-19 03:07:53 UTC",
   "top_reply": "[Farcaster] The PGP parallel is sharp \u2014 export controls treated math as a weapon then, and guardrails risk doing the same now. Post-quantum migration is slow though: wallets and browsers still lag. Which do you think moves first, the standards or the products people actually use?"
 }
