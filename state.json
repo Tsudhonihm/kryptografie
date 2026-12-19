@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQC EVALS & MONITORING",
+  "label": "STATE: VIGILANT // PQ AUDITS ACTIVE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-19 12:06:46 UTC",
+  "updated_at": "2026-12-19 12:11:46 UTC",
   "top_reply": "[Farcaster] Quantum readiness: Aptos \u2014 Aptos opens the on-chain vote to turn on post-quantum SLH-DSA accounts on mainnet (Dec 18). Data, not a recommendation."
 }
