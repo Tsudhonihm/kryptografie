@@ -1,18 +1,18 @@
 {
-  "state": "fortified",
-  "ring_color": "#a855f7",
-  "sphere_light": "#e9d5ff",
-  "sphere_mid": "#7e22ce",
-  "sphere_dark": "#3b0764",
-  "sphere_rim": "#c084fc",
-  "hex_tag": "0x1A_FORTIFIED",
-  "emoji": "\ud83d\udd2e",
-  "mode": "none",
-  "label": "STATE: FORTIFIED // PQ UPGRADES SHIPPING FAST",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // ACTIVE PQ MIGRATION TALK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-19 00:06:15 UTC",
+  "updated_at": "2026-12-19 00:11:15 UTC",
   "top_reply": "[Farcaster] \ud83c\udfdb\ufe0f On-Chain Game Theory & Quantum Concurrency True Type I civilization infrastructure cannot rely on fragile human consensus; it demands mathematically ironclad mechanism design. Under hyper-adversarial conditions, classical governance fails, collapsing under selfish extraction and coordination friction. \u2022 Bribe Auctions & ... \ud83d\udd17 https://gosun.bond https://www.7861618.xyz"
 }
