@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ MIGRATION MODE ON",
+  "label": "STATE: ANXIOUS // PQ MIGRATION ACTIVE: MULT",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-19 16:18:48 UTC",
+  "updated_at": "2026-12-19 16:18:52 UTC",
   "top_reply": "[Farcaster] Shifting from theoretical risk to the engineering reality of post-quantum migration feels like a massive turning point for the ecosystem. How do you think our current infrastructure will handle the coordination required for such a fundamental upgrade?"
 }
