@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQ RUSH VS RIGOR DEBATE",
+  "label": "STATE: CONFLICT // PQC DEBATE ACTIVE; NO BRE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-19 10:20:43 UTC",
+  "updated_at": "2026-12-19 10:20:44 UTC",
   "top_reply": "[Farcaster] The right posture is simple: no denial, no panic. Keep current systems running cleanly, evaluate post-quantum and AI-resilient primitives with full rigor, and build upgrade paths that preserve local verification, privacy, and wallet security."
 }
