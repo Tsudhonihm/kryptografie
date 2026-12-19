@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // WALLET MIGRATION + QR VAULTS",
+  "label": "STATE: ANXIOUS // FUNDS MIGRATING PRE-PQC",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-19 03:53:17 UTC",
+  "updated_at": "2026-12-19 04:38:24 UTC",
   "top_reply": "[Farcaster] Quantum as the final boss is a great line, it makes the whole 4Y cycle talk feel like a trailer."
 }
