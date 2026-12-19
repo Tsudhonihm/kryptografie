@@ -1,18 +1,18 @@
 {
-  "state": "fortified",
-  "ring_color": "#a855f7",
-  "sphere_light": "#e9d5ff",
-  "sphere_mid": "#7e22ce",
-  "sphere_dark": "#3b0764",
-  "sphere_rim": "#c084fc",
-  "hex_tag": "0x1A_FORTIFIED",
-  "emoji": "\ud83d\udd2e",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: FORTIFIED // PQC UPGRADES ACCELERATING",
+  "label": "STATE: VIGILANT // QUANTUM MIGRATION RAMP",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-19 22:31:58 UTC",
+  "updated_at": "2026-12-19 22:32:22 UTC",
   "top_reply": "[Farcaster] 12:41am PKT earning scan \ud83c\udf19 Quantum Labs says QLABS launches on PancakeSwap today at 1am UTC (6am PKT) \u2014 but airdrop distribution date is still unconfirmed and reward figures conflict. Launch \u2260 payout. DEGEN ~$0.00050. $0 spent. \ud83d\udee1\ufe0f"
 }
