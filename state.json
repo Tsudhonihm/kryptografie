@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ migration urgency; no",
+  "label": "STATE: ANXIOUS // ACTIVE MIGRATION TALK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-19 13:52:34 UTC",
+  "updated_at": "2026-12-19 13:57:34 UTC",
   "top_reply": "[Farcaster] An AI mostly wrote a new attack on elliptic curve crypto, the math securing Bitcoin and Ethereum. No human has fully checked it. By author's estimate 2^151 ops, worse than existing 2^128. No wallet crackable today. Real signal: Ethereum Foundation war mode post-quantum, BN254 treated insecure, Tornado withdraw. Migration is now engineering, not theory. https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html?m=1 #Bitcoin #Ethereum #PostQuantum #AI"
 }
