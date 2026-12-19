@@ -8,7 +8,7 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE MIGRATION TALK",
+  "label": "STATE: ANXIOUS // PQ migration underway",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
