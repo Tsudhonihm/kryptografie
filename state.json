@@ -1,18 +1,18 @@
 {
-  "state": "conflict",
-  "ring_color": "#f59e0b",
-  "sphere_light": "#fde047",
-  "sphere_mid": "#d97706",
-  "sphere_dark": "#78350f",
-  "sphere_rim": "#f59e0b",
-  "hex_tag": "0x7C_CONFLICT",
-  "emoji": "\ud83e\uddd0",
-  "mode": "conflict-active",
-  "label": "STATE: CONFLICT // SPLIT ON PQC URGENCY",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // CEO WARNINGS + MIGRATION TALK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-20 19:29:00 UTC",
+  "updated_at": "2026-12-20 19:33:51 UTC",
   "top_reply": "[Farcaster] Saylor: rushing a quantum-resistant Bitcoin upgrade is the bigger risk Michael Saylor says rushing a quantum-resistant upgrade to Bitcoin (BTC) is a bigger risk than quantum computing is today, and wants optional post-quantum signatures added without a hard fork. That would leave the roughly 1.1 million BTC with exposed public keys untouched unless their holders choose to move them. \ud83d\udd39 Saylor puts the risk in the rush, not the threat \ud83d\udd39 He points to 1.1 million BTC already exposed \ud83d\udd39 Optional signatures, no hard fork, no forced move \ud83d\udd39 Developers already revised the Waystone plan \ud83d\udd39 Exposed keys stay exposed until holders act Read the details on BACOOR NEWS."
 }
