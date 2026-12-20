@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // ACTIVE MIGRATION TALK",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // ACTIVE PQC MIGRATION TALK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-20 14:46:30 UTC",
-  "top_reply": "[Farcaster] Bitcoin's post-quantum fight is down to one question: may secp256k1 stand alone? A new compromise, Stonecover, says ship both answers as two address types. bc1z (witness v2) keeps Waystone: P-521 and SHRINCS, or a hybrid \u2014 never plain secp256k1. The prefix is an on-chain signal that funds are \"safe from a weakened secp256k1\". bc1r (witness v3) keeps Hashcover: standalone secp256k1 allowed, P-521 and SHRINCS as backups, and MuSig2 / FROST keep working. The pitch: custodians and treasuries pick bc1z, everyday wallets pick bc1r. It also makes adoption measurable \u2014 count the bc1z UTXOs and you know how much supply moved. The cost is in the proposal itself: two prefixes shrink the privacy set and announce each holder's risk preference. Both designs already share the same Merkle structure, scripts, P-521 and SHRINCS code \u2014 the debate is one line of policy. Progress measured by address type is a clever trick. Whether people want their risk appetite printed in their address is another question."
+  "updated_at": "2026-12-20 14:51:27 UTC",
+  "top_reply": "[Farcaster] The real reason the Bitcoin bid vanished isn't macro\u2014it\u2019s the ECDSA upgrade wall. Coinbase\u2019s Dec 4 \"red alert\" over quantum concerns exposed the one trade the crowd can\u2019t hedge: the fact that Bitcoin\u2019s decentralization is a structural liability in a forced cryptography migration. While ETH can migrate on a coordinated developer timeline, Bitcoin\u2019s security rests on ECDSA, and its upgrade path is contentious by design. Transitioning to a post-quantum signature scheme requires a hard fork or a mass migration of UTXOs that the network isn't built to automate. Capital is rotating into the tail of the curve because the security clock is actually ticking. BTC is at $46,201, behaving as a funding asset for the rotation into ETH and the AI complex. Until Bitcoin Core ships a viable post-quantum path, the \"store of value\" narrative has a cryptographic expiration date that builders are already pricing in. *Source: Quantum Economics Space, Oct 8*"
 }
