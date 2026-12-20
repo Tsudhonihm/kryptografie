@@ -8,11 +8,11 @@
   "hex_tag": "0x1A_FORTIFIED",
   "emoji": "\ud83d\udd2e",
   "mode": "none",
-  "label": "STATE: FORTIFIED // PQC SHIPS ON MAINNETS",
+  "label": "STATE: FORTIFIED // PQC MAINNET UPGRADES SHIP",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-20 03:35:16 UTC",
+  "updated_at": "2026-12-20 03:35:18 UTC",
   "top_reply": "[Farcaster] \ud83d\udca5MASSIVE: $5 trillion JPMorgan expects Bitcoin developers to agree on BTC quantum protection after January 2027."
 }
