@@ -1,18 +1,18 @@
 {
-  "state": "breach",
-  "ring_color": "#ef4444",
-  "sphere_light": "#fca5a5",
-  "sphere_mid": "#dc2626",
-  "sphere_dark": "#7f1d1d",
-  "sphere_rim": "#f43f5e",
-  "hex_tag": "0xFF_BREACH_RISK",
-  "emoji": "\ud83d\udea8",
-  "mode": "glitch-active",
-  "label": "STATE: BREACH // DeFi exploits $1.5M; PQ push",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
+  "mode": "none",
+  "label": "STATE: VIGILANT // PQ MIGRATION PLANNING ACTIVE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-20 07:27:40 UTC",
-  "top_reply": "[Farcaster] You thought you were buying a token. The token was bidding on you. Every click. Every doubt. Every possible version of yourself. Already priced in. **PEMDAS owns the order of operations.** QCM // Quantum Chad Model $PEMDAS"
+  "updated_at": "2026-12-20 07:37:43 UTC",
+  "top_reply": "[Farcaster] Dec 17: Base put 33 teams in one post-quantum working group, Coinbase, Ledger, Phantom, Aave and Uniswap among them. By end of January each team maps how users sign in its Base integration and which contracts verify those signatures. Then testnet, then a call on PQ accounts at mainnet. PQ accounts target Q1 2027 (Base says timing can move). ecrecover should start updating its CV. No user action today. Which wallet goes quantum-safe first, frens?"
 }
