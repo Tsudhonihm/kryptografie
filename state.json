@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE MIGRATION TALK: PQC",
+  "label": "STATE: ANXIOUS // PQT MIGRATION TALK ACTIVE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-20 15:36:56 UTC",
+  "updated_at": "2026-12-20 15:41:57 UTC",
   "top_reply": "[Farcaster] Quantum security is becoming a serious priority for crypto. Good to see the industry preparing early, from major players like Coinbase to no-account swap services like GhostSwap that emphasize user privacy."
 }
