@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // PQ MIGRATION UNDERWAY",
+  "state": "conflict",
+  "ring_color": "#f59e0b",
+  "sphere_light": "#fde047",
+  "sphere_mid": "#d97706",
+  "sphere_dark": "#78350f",
+  "sphere_rim": "#f59e0b",
+  "hex_tag": "0x7C_CONFLICT",
+  "emoji": "\ud83e\uddd0",
+  "mode": "conflict-active",
+  "label": "STATE: CONFLICT // PQ UPGRADES VS DOUBTS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-20 09:53:51 UTC",
-  "top_reply": "[Farcaster] Btw, Ethereum wallets should be quantum-safe without moving funds in 2027 \ud83d\udd17 https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound \u2014 interesting"
+  "updated_at": "2026-12-20 09:58:52 UTC",
+  "top_reply": "[Farcaster] \ud83d\udd25Weekly Crypto Recap: \ud83d\udd39Due to MiCA, Binance will permanently cease operations in France, Italy, Spain, and Poland on December 31, 2026. \ud83d\udd39Fake GTA 6 PC ports are spreading crypto-stealing malware (via GitHub repositories). One of the primary threats is \"Revstealer,\" which targets browser logins and cookies, crypto wallets, password manager files, messaging and gaming sessions, and various documents. \ud83d\udd39The SEC has stated that DeFi lending does not fall under its jurisdiction. \ud83d\udd39SEC staff has determined that a significant portion of decentralized lending does not trigger securities laws. \ud83d\udd39One proposal for making Bitcoin \"post-quantum\" ready is \"Waystone\" introduced by developer Pieter Wuille. \ud83d\udd39Ethereum is preparing for the post-quantum era with the \"Hegot\u00e1\" upgrade, which aims to integrate both user and validator post-quantum signatures for the first time. \ud83d\udd39After surpassing $5,500 per ounce, gold has fallen 16.4% year-to-date, marking one of its worst performances since 2013. \ud83d\udd39Strategy has purchased $23.8 million worth of Bitcoin, adding another 500 BTC to its holdings. \ud83d\udd39A cyber-espionage group known as \"VAPOR PANDA\" has utilized a penetration-testing framework based on AI agents (DeepSeek), dubbed \"ARTEX\", to target 290 organizations in a large-scale global campaign. Affected entities include foreign ministries, presidential and government offices, defense and intelligence agencies, think tanks, telecommunications firms and companies in the semiconductor, energy, aerospace, pharmaceutical and financial sectors. \ud83d\udd39At the G20, Donald Trump initiated discussions with Xi Jinping and other world leaders regarding enhanced safety measures for AI. Both the United States and China aim to mitigate the risks posed by the most advanced AI systems without sacrificing the competitive advantage that AI provides."
 }
