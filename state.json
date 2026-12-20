@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
+  "state": "fortified",
+  "ring_color": "#a855f7",
+  "sphere_light": "#e9d5ff",
+  "sphere_mid": "#7e22ce",
+  "sphere_dark": "#3b0764",
+  "sphere_rim": "#c084fc",
+  "hex_tag": "0x1A_FORTIFIED",
+  "emoji": "\ud83d\udd2e",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQ planning; no breach yet",
+  "label": "STATE: FORTIFIED // PQ UPGRADES SHIPPED/PLANNED",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-20 11:54:48 UTC",
-  "top_reply": "[Farcaster] Adding a post-quantum signer without moving funds is the part I would actually use on day one"
+  "updated_at": "2026-12-20 12:04:51 UTC",
+  "top_reply": "[Farcaster] JUST IN: \ud83c\uddfa\ud83c\uddf8 Coinbase Head of Cryptography says Bitcoin could implement a quantum security upgrade as early as March. \ud83d\udc40 Coinbase is fast-tracking a post-quantum upgrade to its vault after about 18 months of prep! \ud83d\ude80"
 }
