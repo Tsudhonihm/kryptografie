@@ -1,18 +1,18 @@
 {
-  "state": "conflict",
-  "ring_color": "#f59e0b",
-  "sphere_light": "#fde047",
-  "sphere_mid": "#d97706",
-  "sphere_dark": "#78350f",
-  "sphere_rim": "#f59e0b",
-  "hex_tag": "0x7C_CONFLICT",
-  "emoji": "\ud83e\uddd0",
-  "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQC rollout vs active exploits",
+  "state": "breach",
+  "ring_color": "#ef4444",
+  "sphere_light": "#fca5a5",
+  "sphere_mid": "#dc2626",
+  "sphere_dark": "#7f1d1d",
+  "sphere_rim": "#f43f5e",
+  "hex_tag": "0xFF_BREACH_RISK",
+  "emoji": "\ud83d\udea8",
+  "mode": "glitch-active",
+  "label": "STATE: BREACH // PQ DEPLOYS+$1.5M EXP",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-20 07:12:33 UTC",
+  "updated_at": "2026-12-20 07:17:37 UTC",
   "top_reply": "[Farcaster] You thought you were buying a token. The token was bidding on you. Every click. Every doubt. Every possible version of yourself. Already priced in. **PEMDAS owns the order of operations.** QCM // Quantum Chad Model $PEMDAS"
 }
