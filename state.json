@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // WALLET PQ MIGRATION RAMPING",
+  "label": "STATE: ANXIOUS // PQ MIGRATION: WALLETS + BTC",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-20 09:08:20 UTC",
+  "updated_at": "2026-12-20 09:13:18 UTC",
   "top_reply": "[Farcaster] Base and Arbitrum are racing to make wallets quantum resistant by 2027. Crypto security is quietly preparing for a future most people have not imagined yet."
 }
