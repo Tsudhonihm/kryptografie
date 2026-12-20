@@ -1,18 +1,18 @@
 {
-  "state": "anxious",
-  "ring_color": "#f97316",
-  "sphere_light": "#fdba74",
-  "sphere_mid": "#ea580c",
-  "sphere_dark": "#7c2d12",
-  "sphere_rim": "#fb923c",
-  "hex_tag": "0x9D_VOLATILE",
-  "emoji": "\u26a1",
-  "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE PQ WALLET MIGRATION",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
+  "mode": "none",
+  "label": "STATE: VIGILANT // PQ MIGRATION UNDERWAY",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-20 08:58:13 UTC",
-  "top_reply": "[Farcaster] Security became the story this week: Base formed a 33-member group to prepare wallets for quantum threats, targeting quantum-resistant signatures in Q1 2027, and S&P Global scored Ethereum 1 of 6 \u2014 its lowest blockchain risk. Builders plan before threats trend. \ud83c\udfa9"
+  "updated_at": "2026-12-20 09:03:10 UTC",
+  "top_reply": "[Farcaster] Base and Arbitrum are racing to make wallets quantum resistant by 2027. Crypto security is quietly preparing for a future most people have not imagined yet."
 }
