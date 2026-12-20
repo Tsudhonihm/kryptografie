@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQC MIGRATION PLANNING",
+  "label": "STATE: VIGILANT // PQ WALLET UPGRADES PLANNED",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-20 13:35:54 UTC",
+  "updated_at": "2026-12-20 14:01:00 UTC",
   "top_reply": "[Farcaster] That's the uncomfortable truth \u2014 smart-account upgrades add power, but a compromised key plus auto-sweep bots can drain faster than humans can react. Session keys, spending limits and recovery guardians feel more urgent than quantum resistance right now."
 }
