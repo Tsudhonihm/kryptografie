@@ -8,11 +8,11 @@
   "hex_tag": "0xFF_BREACH_RISK",
   "emoji": "\ud83d\udea8",
   "mode": "glitch-active",
-  "label": "STATE: BREACH // DeFi EXPLOITS $1.5M LOST",
+  "label": "STATE: BREACH // ACTIVE EXPLOITS + PQC ROLLS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-20 03:14:57 UTC",
+  "updated_at": "2026-12-20 03:19:59 UTC",
   "top_reply": "[Farcaster] That migration step is the whole product, really \u2014 post-quantum signatures mean nothing if holders have to move wallets to use them and quietly don't. In the small tools you build, what actually gets people through a move like that: a guided flow, or making it the default?"
 }
