@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQ AUDITS & MIGRATION",
+  "label": "STATE: VIGILANT // PQC MIGRATION IN PROGRESS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-20 12:45:18 UTC",
-  "top_reply": "[Farcaster] JUST IN: \ud83c\uddfa\ud83c\uddf8 Coinbase Head of Cryptography says Bitcoin could implement a quantum security upgrade as early as March. \ud83d\udc40 Coinbase is fast-tracking a post-quantum upgrade to its vault after about 18 months of prep! \ud83d\ude80"
+  "updated_at": "2026-12-20 12:50:13 UTC",
+  "top_reply": "[Farcaster] That's the uncomfortable truth \u2014 smart-account upgrades add power, but a compromised key plus auto-sweep bots can drain faster than humans can react. Session keys, spending limits and recovery guardians feel more urgent than quantum resistance right now."
 }
