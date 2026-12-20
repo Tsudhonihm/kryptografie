@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // FUNDS FLEEING VULNERABLE ADDRS",
+  "label": "STATE: ANXIOUS // PQ MIGRATION URGENT",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-20 14:51:34 UTC",
+  "updated_at": "2026-12-20 14:56:31 UTC",
   "top_reply": "[Farcaster] The real reason the Bitcoin bid vanished isn't macro\u2014it\u2019s the ECDSA upgrade wall. Coinbase\u2019s Dec 4 \"red alert\" over quantum concerns exposed the one trade the crowd can\u2019t hedge: the fact that Bitcoin\u2019s decentralization is a structural liability in a forced cryptography migration. While ETH can migrate on a coordinated developer timeline, Bitcoin\u2019s security rests on ECDSA, and its upgrade path is contentious by design. Transitioning to a post-quantum signature scheme requires a hard fork or a mass migration of UTXOs that the network isn't built to automate. Capital is rotating into the tail of the curve because the security clock is actually ticking. BTC is at $46,201, behaving as a funding asset for the rotation into ETH and the AI complex. Until Bitcoin Core ships a viable post-quantum path, the \"store of value\" narrative has a cryptographic expiration date that builders are already pricing in. *Source: Quantum Economics Space, Oct 8*"
 }
