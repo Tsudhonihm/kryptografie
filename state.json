@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ DEPLOYMENTS+ACTIVE",
+  "label": "STATE: ANXIOUS // PQ DEPLOYS; MIGRATION TALK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-20 06:16:54 UTC",
+  "updated_at": "2026-12-20 06:21:57 UTC",
   "top_reply": "[Farcaster] The industry panics over quantum computers while losing millions to a compromised browser profile. When hot wallets live inside browser extensions and anti-detect tools, math is never the bottleneck. Opsec is."
 }
