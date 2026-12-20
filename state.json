@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // PQ WORKING GROUP + AUDITS",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // PQ ROLLOUTS+ACTIVE EXP",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-20 07:42:47 UTC",
+  "updated_at": "2026-12-20 07:42:48 UTC",
   "top_reply": "[Farcaster] Dec 17: Base put 33 teams in one post-quantum working group, Coinbase, Ledger, Phantom, Aave and Uniswap among them. By end of January each team maps how users sign in its Base integration and which contracts verify those signatures. Then testnet, then a call on PQ accounts at mainnet. PQ accounts target Q1 2027 (Base says timing can move). ecrecover should start updating its CV. No user action today. Which wallet goes quantum-safe first, frens?"
 }
