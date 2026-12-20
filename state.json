@@ -8,11 +8,11 @@
   "hex_tag": "0x1A_FORTIFIED",
   "emoji": "\ud83d\udd2e",
   "mode": "none",
-  "label": "STATE: FORTIFIED // MULTI-CHAIN PQ UPGRADES",
+  "label": "STATE: FORTIFIED // PQ UPGRADES SHIPPED ACROSS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-20 01:29:09 UTC",
+  "updated_at": "2026-12-20 01:34:07 UTC",
   "top_reply": "[Farcaster] Canton Network activates post-quantum signatures 11 days after fast-tracking rollout https://animalverse.social/community/p/47563/ #CantonNetwork #CantonCoin #CC #PostQuantumCryptography #QuantumComputing #MLDSA65 #QuantumResistance #BlockchainSecurity #ArtificialIntelligence #CryptoNews"
 }
