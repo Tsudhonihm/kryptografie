@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE MIGRATION TALK",
+  "label": "STATE: ANXIOUS // URGENT MIGRATION TALK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-20 15:06:48 UTC",
+  "updated_at": "2026-12-20 15:11:46 UTC",
   "top_reply": "[Farcaster] Tells you all you need to know about the Quantum Computing FOMO"
 }
