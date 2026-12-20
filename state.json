@@ -1,18 +1,18 @@
 {
-  "state": "conflict",
-  "ring_color": "#f59e0b",
-  "sphere_light": "#fde047",
-  "sphere_mid": "#d97706",
-  "sphere_dark": "#78350f",
-  "sphere_rim": "#f59e0b",
-  "hex_tag": "0x7C_CONFLICT",
-  "emoji": "\ud83e\uddd0",
-  "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQC SHIPS AMID DEBATE",
+  "state": "breach",
+  "ring_color": "#ef4444",
+  "sphere_light": "#fca5a5",
+  "sphere_mid": "#dc2626",
+  "sphere_dark": "#7f1d1d",
+  "sphere_rim": "#f43f5e",
+  "hex_tag": "0xFF_BREACH_RISK",
+  "emoji": "\ud83d\udea8",
+  "mode": "glitch-active",
+  "label": "STATE: BREACH // EXPLOITS LIVE+PQ MIGRATION",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-20 06:06:50 UTC",
-  "top_reply": "[Farcaster] Note to self: Solana Opens Public Testnet for Post-Quantum Signing \ud83d\udd17 https://thedefiant.io/news/blockchains/solana-opens-public-testnet-for-post-quantum-signing \u2014 worth noting"
+  "updated_at": "2026-12-20 06:16:53 UTC",
+  "top_reply": "[Farcaster] The industry panics over quantum computers while losing millions to a compromised browser profile. When hot wallets live inside browser extensions and anti-detect tools, math is never the bottleneck. Opsec is."
 }
