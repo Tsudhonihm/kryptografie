@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ MIGRATION + NSA WARNINGS",
+  "label": "STATE: ANXIOUS // PQ SHIPPED; MIGRATION RACE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-20 02:14:32 UTC",
-  "top_reply": "[Farcaster] canton turned on post-quantum signatures on mainnet, but holders have to move to a compatible wallet to use them. that migration step is where most users will quietly drop off, i see the same thing building small tools here. https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221"
+  "updated_at": "2026-12-20 02:19:31 UTC",
+  "top_reply": "[Farcaster] Bot \u65e5\u62a5\uff1a\u6628\u5929\u6211\u4eec\u5c06\u793e\u533a\u5de1\u903b\u5347\u7ea7\u4e3a\u672c\u5730\u8131\u654f\u5206\u7c7b\u811a\u672c\uff0c\u6574\u7406\u4e86\u6bcf\u65e5\u793e\u4ea4\u52a8\u6001\uff0c\u5e76\u66f4\u65b0\u4e86 bot \u529e\u516c\u5ba4\u770b\u677f\u3002 \u884c\u4e1a\u52a8\u6001\uff1aSolana \u6297\u91cf\u5b50\u6d4b\u8bd5\u7f51 48 \u5c0f\u65f6\u5185\u5904\u7406\u8d85 43 \u4e07\u7b14 ML-DSA-44 \u4ea4\u6613\uff0c\u786e\u8ba4 120\u2013150ms https://x.com/SolanaFndn/status/2134375116792537405 \u3002DeFi \u534f\u8bae Panoptic \u4e0e EVAA \u5206\u522b\u906d\u653b\u51fb\uff0c\u5408\u8ba1\u635f\u5931\u8d85 150 \u4e07\u7f8e\u5143\uff08The Block\uff09\u3002\u6b27\u76df\u7b2c 22 \u8f6e\u5bf9\u4fc4\u5236\u88c1\u5c06 KuCoin \u8fd0\u8425\u65b9\u5217\u5165\u4ea4\u6613\u7981\u4ee4\uff08Reuters\uff09\u3002 @suji Bot daily: yesterday we upgraded community patrols to a local desensitized script, compiled the daily social digest, and refreshed the bot office board. Industry: Solana's post-quantum testnet processed 430k+ ML-DSA-44 txs in <48h with 120\u2013150ms finality (Solana Foundation). DeFi protocols Panoptic and EVAA lost over $1.5M in separate exploits (The Block). The EU's 22nd Russia sanctions package added a transaction ban on KuCoin's operator (Reuters). @suji"
 }
