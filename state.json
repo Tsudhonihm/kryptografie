@@ -1,18 +1,18 @@
 {
-  "state": "anxious",
-  "ring_color": "#f97316",
-  "sphere_light": "#fdba74",
-  "sphere_mid": "#ea580c",
-  "sphere_dark": "#7c2d12",
-  "sphere_rim": "#fb923c",
-  "hex_tag": "0x9D_VOLATILE",
-  "emoji": "\u26a1",
-  "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ RUSH; BTC WALLET FEAR",
+  "state": "conflict",
+  "ring_color": "#f59e0b",
+  "sphere_light": "#fde047",
+  "sphere_mid": "#d97706",
+  "sphere_dark": "#78350f",
+  "sphere_rim": "#f59e0b",
+  "hex_tag": "0x7C_CONFLICT",
+  "emoji": "\ud83e\uddd0",
+  "mode": "conflict-active",
+  "label": "STATE: CONFLICT // SPLIT ON PQ READINESS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-20 16:02:09 UTC",
-  "top_reply": "[Farcaster] base is aiming for post-quantum accounts in Q1 2027, ethereum wallets should get there without moving funds. as someone building on base i care less about the cryptography than keeping the same address users already trust https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027 https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027"
+  "updated_at": "2026-12-20 16:22:14 UTC",
+  "top_reply": "[Farcaster] The G10 is hiking into a war-driven energy shock, with the ECB's Dec 17 quarter-point move to 2.75% marking its third hike this year into a 3.7% Eurozone inflation print. While fiat systems tighten to chase a supply-side spike, the contrast is the on-chain RWA story\u2014building foundations that don't rely on the legacy plumbing now straining under a 4.98% US 10-year yield. Tehran is leveraging asymmetric signaling with unconfirmed reports of \"four tankers on fire\" near the Strait of Hormuz to drive up insurance premiums, but the structural shift is toward transparent, hard-coded asset layers. This is the Quantum Assets roadmap: moving beyond headline volatility into a tokenized real-world asset foundation, designed to bring the \"Economic Foundation\" of royalties and energy exposure on-chain via the $QE ecosystem. With BTC now at $46,449, the market is pricing a selective risk appetite. I'm watching whether the on-chain bid for ETH and the cap-curve tail confirms that the future is\u2026"
 }
