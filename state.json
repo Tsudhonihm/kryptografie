@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQ UPGRADES SHIPPED",
+  "label": "STATE: VIGILANT // PQ READIES; RSA DOUBTS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-20 10:34:03 UTC",
+  "updated_at": "2026-12-20 10:44:06 UTC",
   "top_reply": "[Farcaster] Adding a post-quantum signer without moving funds is the part I would actually use on day one"
 }
