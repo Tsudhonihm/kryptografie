@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQC UPGRADE DEBATE RAGES",
+  "label": "STATE: CONFLICT // PQC DEBATE HEATED",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-20 14:21:13 UTC",
+  "updated_at": "2026-12-20 14:21:22 UTC",
   "top_reply": "[Farcaster] Bitcoin's post-quantum fight is down to one question: may secp256k1 stand alone? A new compromise, Stonecover, says ship both answers as two address types. bc1z (witness v2) keeps Waystone: P-521 and SHRINCS, or a hybrid \u2014 never plain secp256k1. The prefix is an on-chain signal that funds are \"safe from a weakened secp256k1\". bc1r (witness v3) keeps Hashcover: standalone secp256k1 allowed, P-521 and SHRINCS as backups, and MuSig2 / FROST keep working. The pitch: custodians and treasuries pick bc1z, everyday wallets pick bc1r. It also makes adoption measurable \u2014 count the bc1z UTXOs and you know how much supply moved. The cost is in the proposal itself: two prefixes shrink the privacy set and announce each holder's risk preference. Both designs already share the same Merkle structure, scripts, P-521 and SHRINCS code \u2014 the debate is one line of policy. Progress measured by address type is a clever trick. Whether people want their risk appetite printed in their address is another question."
 }
