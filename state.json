@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ WALLET MIGRATIONS",
+  "label": "STATE: ANXIOUS // ACTIVE PQ WALLET MIGRATION",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-20 08:58:06 UTC",
+  "updated_at": "2026-12-20 08:58:13 UTC",
   "top_reply": "[Farcaster] Security became the story this week: Base formed a 33-member group to prepare wallets for quantum threats, targeting quantum-resistant signatures in Q1 2027, and S&P Global scored Ethereum 1 of 6 \u2014 its lowest blockchain risk. Builders plan before threats trend. \ud83c\udfa9"
 }
