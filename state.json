@@ -1,18 +1,18 @@
 {
-  "state": "fortified",
-  "ring_color": "#a855f7",
-  "sphere_light": "#e9d5ff",
-  "sphere_mid": "#7e22ce",
-  "sphere_dark": "#3b0764",
-  "sphere_rim": "#c084fc",
-  "hex_tag": "0x1A_FORTIFIED",
-  "emoji": "\ud83d\udd2e",
-  "mode": "none",
-  "label": "STATE: FORTIFIED // PQ_UPGRADES_SHIPPING_FAST",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // PQ DEPLOY + MIGRATION PUSH",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-20 02:09:28 UTC",
-  "top_reply": "[Farcaster] Canton Network activates post-quantum signatures 11 days after fast-tracking rollout https://animalverse.social/community/p/47563/ #CantonNetwork #CantonCoin #CC #PostQuantumCryptography #QuantumComputing #MLDSA65 #QuantumResistance #BlockchainSecurity #ArtificialIntelligence #CryptoNews"
+  "updated_at": "2026-12-20 02:14:25 UTC",
+  "top_reply": "[Farcaster] canton turned on post-quantum signatures on mainnet, but holders have to move to a compatible wallet to use them. that migration step is where most users will quietly drop off, i see the same thing building small tools here. https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221"
 }
