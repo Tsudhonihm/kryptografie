@@ -11,23 +11,23 @@
     },
     {
       "trait_type": "Sentiment State",
-      "value": "Fortified"
+      "value": "Conflict"
     },
     {
       "trait_type": "Mood Ring Hue",
-      "value": "Royal Violet"
+      "value": "Amber Yellow"
     },
     {
       "trait_type": "Kinetic Mode",
-      "value": "None"
+      "value": "Conflict Active"
     },
     {
       "trait_type": "Hex Signature",
-      "value": "0x1A_FORTIFIED"
+      "value": "0x7C_CONFLICT"
     },
     {
       "trait_type": "Signal Emblem",
-      "value": "\ud83d\udd2e"
+      "value": "\ud83e\uddd0"
     },
     {
       "trait_type": "Farcaster Signal",
