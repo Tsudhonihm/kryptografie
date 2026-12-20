@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE PQ MIGRATION RUSH",
+  "label": "STATE: ANXIOUS // MASS PQ MIGRATION IN FULL",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-19 23:53:10 UTC",
-  "top_reply": "[Farcaster] p=h/\u03bb.btc A fundamental equation of quantum mechanics. In 1924, Louis de Broglie proposed the matter-wave theory, revealing the relationship between a particle\u2019s momentum and wavelength\u2014a cornerstone of wave-particle duality and modern quantum mechanics."
+  "updated_at": "2026-12-20 00:03:08 UTC",
+  "top_reply": "[Farcaster] BNB Chain's Hooke upgrade hits BSC testnet Dec 21 at 06:30 UTC. BEP-736 adds ML-DSA-65 at 0x71 for 9,000 gas and SLH-DSA at 0x72 for 30,000 gas. Normal wallets get nothing from this yet. It only helps smart accounts that actually require a post-quantum signature, and that part is easy to oversell. https://docs.bnbchain.org/announce/hooke-bsc/"
 }
