@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQ ROLLOUT VS EXPLOITS",
+  "label": "STATE: CONFLICT // PQC LIVE, EXPLOITS ACTIVE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-20 03:20:02 UTC",
+  "updated_at": "2026-12-20 03:25:04 UTC",
   "top_reply": "[Farcaster] That migration step is the whole product, really \u2014 post-quantum signatures mean nothing if holders have to move wallets to use them and quietly don't. In the small tools you build, what actually gets people through a move like that: a guided flow, or making it the default?"
 }
