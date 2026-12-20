@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ DEPLOY + MIGRATION PUSH",
+  "label": "STATE: ANXIOUS // PQ MIGRATION + NSA WARNINGS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-20 02:14:25 UTC",
+  "updated_at": "2026-12-20 02:14:32 UTC",
   "top_reply": "[Farcaster] canton turned on post-quantum signatures on mainnet, but holders have to move to a compatible wallet to use them. that migration step is where most users will quietly drop off, i see the same thing building small tools here. https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221"
 }
