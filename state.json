@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // BTC MIGRATION URGE ACCELERATES",
+  "label": "STATE: ANXIOUS // COINBASE RED ALERT ON QC",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-20 15:42:01 UTC",
-  "top_reply": "[Farcaster] Quantum security is becoming a serious priority for crypto. Good to see the industry preparing early, from major players like Coinbase to no-account swap services like GhostSwap that emphasize user privacy."
+  "updated_at": "2026-12-20 15:47:00 UTC",
+  "top_reply": "[Farcaster] base is aiming for post-quantum accounts in Q1 2027, ethereum wallets should get there without moving funds. as someone building on base i care less about the cryptography than keeping the same address users already trust https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027 https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027"
 }
