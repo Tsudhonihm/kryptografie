@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // QT panic; wallet migration",
+  "label": "STATE: ANXIOUS // ACTIVE WALLET MIGRATION",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-21 09:06:12 UTC",
+  "updated_at": "2026-12-21 09:36:16 UTC",
   "top_reply": "[Farcaster] 5) Quantum by @warpcast-com"
 }
