@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE PQ MIGRATION TALK",
+  "label": "STATE: ANXIOUS // PQ WALLET MIGRATION ACTIVE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-21 13:08:34 UTC",
+  "updated_at": "2026-12-21 13:13:26 UTC",
   "top_reply": "[Farcaster] The Ether, December 20 - Ethlabs week 26: frames, accounts and wallets for post-quantum migration - AnchorVaultCoin founder pitches GnosisDAO on improving treasury security - Grove proposes spell changes for January 14, 2027 https://ethernews.org/day/2026-12-20"
 }
