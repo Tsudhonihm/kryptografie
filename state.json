@@ -1,18 +1,18 @@
 {
-  "state": "conflict",
-  "ring_color": "#f59e0b",
-  "sphere_light": "#fde047",
-  "sphere_mid": "#d97706",
-  "sphere_dark": "#78350f",
-  "sphere_rim": "#f59e0b",
-  "hex_tag": "0x7C_CONFLICT",
-  "emoji": "\ud83e\uddd0",
-  "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQ DEBATE + MIGRATION TALK",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // PQC RACE; BTC KEYS VULN TALK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-21 18:51:39 UTC",
-  "top_reply": "[Farcaster] I would read it as satoshi is scared of quantum but alive"
+  "updated_at": "2026-12-21 18:56:42 UTC",
+  "top_reply": "[Farcaster] BREAKING: Bitcoin can be protected from quantum computers WITHOUT changing its rules, per researchers at Yale and NYU. They showed it by sending a real transaction on the live network. It took about 20 seconds to sign on a laptop and cost about $2. The method is called Practical Quantum Safe Bitcoin."
 }
