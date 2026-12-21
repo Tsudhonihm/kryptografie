@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // CEOS WARN PQC; MIGRATION",
+  "label": "STATE: ANXIOUS // ACTIVE MIGRATION TALK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-21 01:16:33 UTC",
+  "updated_at": "2026-12-21 01:16:56 UTC",
   "top_reply": "[Farcaster] 2027 is close enough that wallet UX matters as much as the cryptography. If Base and Arbitrum can make quantum-resistant upgrades feel like a routine account migration, users may actually move before it becomes urgent."
 }
