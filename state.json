@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // WALLET MIGRATION RUSH ACTIVE",
+  "label": "STATE: ANXIOUS // WALLETS MIGRATE PRE-2027",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-21 05:28:27 UTC",
+  "updated_at": "2026-12-21 05:28:40 UTC",
   "top_reply": "[Farcaster] Preparing before quantum threats become practical is the right approach. For Base and Arbitrum users, the key will be making the wallet migration path simple enough that people actually complete it well before 2027."
 }
