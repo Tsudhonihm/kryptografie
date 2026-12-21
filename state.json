@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQMIGRATION_TALK+SAYLORWARN",
+  "label": "STATE: ANXIOUS // MIGRATION TALK ACTIVE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-21 01:41:45 UTC",
+  "updated_at": "2026-12-21 01:42:06 UTC",
   "top_reply": "[Farcaster] \ud83d\udca5BREAKING: Adam Back thinks Satoshi is still alive and will eventually move his 1,100,000 BTC to protect them from quantum attacks. Remember December 5th when Bitcoin dropped nearly 8% amid rumours that Satoshi had moved just 50 BTC? Imagine how brutal the crash could be if it actually happens."
 }
