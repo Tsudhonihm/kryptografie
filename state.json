@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQ RACE HEAT; MIG TALK",
+  "label": "STATE: CONFLICT // PQ UPGRADES VS FEAR/SKEPTIC",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-21 18:11:14 UTC",
+  "updated_at": "2026-12-21 18:11:16 UTC",
   "top_reply": "[Farcaster] The odd part: moving would work today. Most of those early coins sit in P2PK outputs, the public key already printed on-chain. Spend them to any hashed address and the key hides again until the next spend. But the move costs more than the fee. It proves the keys still exist, and someone is holding them. If those coins moved tomorrow, would you read it as a quantum warning or a sell?"
 }
