@@ -1,6 +1,6 @@
 {
-  "name": "Kryptografie ($KRYPT) \u2014 Live Sentiment Barometer",
-  "description": "A living 3D cryptographic mood ring on Base tracking real-time sentiment around the quantum computing vs. cryptography debate.",
+  "name": "Quantum Mood Rings ($KRYPT)",
+  "description": "Quantum Mood Rings ($KRYPT) by iAIProductions \u2014 A living 3D onchain mood ring on Base that shifts color, energy, and traits every 5 minutes from real-time Farcaster and Hacker News quantum sentiment.",
   "image": "https://tsudhonihm.github.io/kryptografie/krypt-coa-token.png",
   "animation_url": "https://tsudhonihm.github.io/kryptografie/index.html",
   "external_url": "https://tsudhonihm.github.io/kryptografie/",
@@ -11,23 +11,23 @@
     },
     {
       "trait_type": "Sentiment State",
-      "value": "Anxious"
+      "value": "Vigilant"
     },
     {
       "trait_type": "Mood Ring Hue",
-      "value": "Solar Orange"
+      "value": "Cyan Blue"
     },
     {
       "trait_type": "Kinetic Mode",
-      "value": "Pulse Fast"
+      "value": "None"
     },
     {
       "trait_type": "Hex Signature",
-      "value": "0x9D_VOLATILE"
+      "value": "0x5B_VIGILANT"
     },
     {
       "trait_type": "Signal Emblem",
-      "value": "\u26a1"
+      "value": "\ud83e\uddff"
     },
     {
       "trait_type": "Farcaster Signal",
