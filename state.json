@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
+  "state": "fortified",
+  "ring_color": "#a855f7",
+  "sphere_light": "#e9d5ff",
+  "sphere_mid": "#7e22ce",
+  "sphere_dark": "#3b0764",
+  "sphere_rim": "#c084fc",
+  "hex_tag": "0x1A_FORTIFIED",
+  "emoji": "\ud83d\udd2e",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQC UPGRADES SHIPPED, WATCH",
+  "label": "STATE: FORTIFIED // PQC BREAKTHROUGH SHIPPED",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-21 22:38:03 UTC",
+  "updated_at": "2026-12-21 22:48:04 UTC",
   "top_reply": "[Farcaster] Crypto & AI Weekly - Dec 14\u201321 BTC dropped to $42.4k midweek on quantum-panic headlines, then rebounded to $46.7k. BTC ETFs saw $902M outflows; Friday turned positive (+$12.5M). ETH held $1,540, and ETH ETFs broke an 11-week outflow streak. Japan and ECB hiked rates. AI: Anthropic paused pretraining of the next Opus for at least 6 weeks over self-acceleration risk. DeepSeek V4.1 Flash took 55.9% of OpenRouter traffic; Chinese models -62.5%. Anthropic joins Nasdaq-100 today: shares +12.78%, $2T valuation. Takeaway: institutions aren\u2019t buying the fear, but they aren\u2019t fleeing either. AI traffic keeps moving to China while Anthropic slows itself down."
 }
