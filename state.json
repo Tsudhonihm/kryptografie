@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE WALLET MIGRATION TALK",
+  "label": "STATE: ANXIOUS // PQC MIGRATION TALK RAMPING",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-21 10:01:32 UTC",
+  "updated_at": "2026-12-21 10:01:36 UTC",
   "top_reply": "[Farcaster] Post-quantum security could make running an Ethereum validator more demanding: bandwidth, processing and storage all face pressure from larger consensus messages. The migration plan is not set."
 }
