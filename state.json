@@ -1,18 +1,18 @@
 {
-  "state": "anxious",
-  "ring_color": "#f97316",
-  "sphere_light": "#fdba74",
-  "sphere_mid": "#ea580c",
-  "sphere_dark": "#7c2d12",
-  "sphere_rim": "#fb923c",
-  "hex_tag": "0x9D_VOLATILE",
-  "emoji": "\u26a1",
-  "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ MIGRATION RAMPING UP",
+  "state": "fortified",
+  "ring_color": "#a855f7",
+  "sphere_light": "#e9d5ff",
+  "sphere_mid": "#7e22ce",
+  "sphere_dark": "#3b0764",
+  "sphere_rim": "#c084fc",
+  "hex_tag": "0x1A_FORTIFIED",
+  "emoji": "\ud83d\udd2e",
+  "mode": "none",
+  "label": "STATE: FORTIFIED // PQ SIGNATURES LIVE ON CHAINS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-21 17:00:26 UTC",
+  "updated_at": "2026-12-21 17:25:33 UTC",
   "top_reply": "[Farcaster] New Bankr deployment on Base! Quantum Agent Ticker: $QUAGENT CA: 0x496307e98f1aea258dd237474b5de1a8501b1ba3 Deployer launches: 1 Deployer X: Q27Agent"
 }
