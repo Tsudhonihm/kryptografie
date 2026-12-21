@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE MIGRATION TALK",
+  "label": "STATE: ANXIOUS // AI BREAKS CRYPTO FEARS",
   "sources": {
-    "farcaster_count": 8,
+    "farcaster_count": 0,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-21 10:46:51 UTC",
-  "top_reply": "[Farcaster] Post-quantum security could make running an Ethereum validator more demanding: bandwidth, processing and storage all face pressure from larger consensus messages. The migration plan is not set."
+  "updated_at": "2026-12-21 10:57:11 UTC",
+  "top_reply": "[HackerNews] It is likely that this makes it easy to break RSA encryption&#x2F;factor large numbers using a new technique. What we know: - Alpoge got Claude to solve the Riemann hypothesis; - Alpoge claims to have discovered a ne"
 }
