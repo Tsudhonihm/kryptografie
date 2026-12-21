@@ -1,0 +1,18 @@
+{
+  "state": "breach",
+  "ring_color": "#ef4444",
+  "sphere_light": "#fca5a5",
+  "sphere_mid": "#dc2626",
+  "sphere_dark": "#7f1d1d",
+  "sphere_rim": "#f43f5e",
+  "hex_tag": "0xFF_BREACH_RISK",
+  "emoji": "\ud83d\udea8",
+  "mode": "glitch-active",
+  "label": "STATE: BREACH // LIVE EXPLOIT ON PROTOCOL",
+  "sources": {
+    "farcaster_count": 8,
+    "hackernews_count": 8
+  },
+  "updated_at": "2026-12-21 15:04:28 UTC",
+  "top_reply": "[Farcaster] SUI DAILY ROUNDUP | 21ST DEC \ud83d\udea8 \u2022 $SUI $0.582, down 4.18% in 24h. BTC $46,222, down 1.40%. \u2022 Kai Finance on Sui has been exploited. The protocol is paused. \u2022 Dollars in, price down: stablecoins on Sui up 11.0% in seven days to $573.1M, USDC contributing +$55.7M, while $SUI slipped near $0.584. \u2022 Post-quantum Q&A tonight: Adeniyi Abiodun and cryptographer Aniket Kate, Monday, Dec 21 at 10:15 AM PT on X. ML-DSA65 is live on mainnet; Slush is testing it in dev mode; Aftermath already accepts post-quantum perps orders via API. \u2022 Agent Payments stays in public beta with 50+ services. The Q1 agent bank account plan still has no named bank or insurer. \u2022 Numbers: TVL $351.2M, DEX volume $12.92M, perps volume $8.96M, Fear & Greed 13."
+}
