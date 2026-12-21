@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE WALLET MIG TALK",
+  "label": "STATE: ANXIOUS // MIGRATION TALK + WARNINGS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-21 08:35:38 UTC",
+  "updated_at": "2026-12-21 08:35:42 UTC",
   "top_reply": "[Farcaster] \"Fractal Quantum Blossoming\" GIF 460 \u00d7 460 #NFT #Tezos #TezosNFT #CuratedNFTs"
 }
