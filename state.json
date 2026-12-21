@@ -1,18 +1,18 @@
 {
-  "state": "fortified",
-  "ring_color": "#a855f7",
-  "sphere_light": "#e9d5ff",
-  "sphere_mid": "#7e22ce",
-  "sphere_dark": "#3b0764",
-  "sphere_rim": "#c084fc",
-  "hex_tag": "0x1A_FORTIFIED",
-  "emoji": "\ud83d\udd2e",
-  "mode": "none",
-  "label": "STATE: FORTIFIED // PQ UPGRADES SHIP WIDELY",
+  "state": "conflict",
+  "ring_color": "#f59e0b",
+  "sphere_light": "#fde047",
+  "sphere_mid": "#d97706",
+  "sphere_dark": "#78350f",
+  "sphere_rim": "#f59e0b",
+  "hex_tag": "0x7C_CONFLICT",
+  "emoji": "\ud83e\uddd0",
+  "mode": "conflict-active",
+  "label": "STATE: CONFLICT // PQC DEBATE, MIXED SIGNALS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-21 22:12:49 UTC",
-  "top_reply": "[Farcaster] BitGo says more than 87% of the Bitcoin it holds has no exposed keys that quantum hackers could target, and it aims to reach 100% by Q1 2027."
+  "updated_at": "2026-12-21 22:17:50 UTC",
+  "top_reply": "[Farcaster] HEATING UP $QLEAP Quantum Leap Launched 2 min ago Ac9NfX9LP7epxYiRFXePBR7HbkpkktBx1qaJHQSJpump Market cap $35.1K Volume $2.8K Last 5 min 275 buys / 210 sells Dev holds 0% \u00b7 5194 launches, 41 graduated Snipers 1.1% \u00b7 Bundles 0% 275 buys in the last 5 minutes Trade $QLEAP on Obsidian"
 }
