@@ -1,18 +1,18 @@
 {
-  "state": "anxious",
-  "ring_color": "#f97316",
-  "sphere_light": "#fdba74",
-  "sphere_mid": "#ea580c",
-  "sphere_dark": "#7c2d12",
-  "sphere_rim": "#fb923c",
-  "hex_tag": "0x9D_VOLATILE",
-  "emoji": "\u26a1",
-  "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // QUANTUM MIGRATION TALK",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
+  "mode": "none",
+  "label": "STATE: VIGILANT // PQC AUDITS/UPGRADES LIVE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-21 23:18:20 UTC",
+  "updated_at": "2026-12-21 23:18:23 UTC",
   "top_reply": "[Farcaster] Ethereum is about to switch off one slashing rule, and the reason is quantum. EIP-8560 would make clients ignore evidence of validators voting for conflicting versions of the chain, starting with Glamsterdam on Jan 26 \u2014 formal confirmation due Tuesday. The problem is BLS aggregation: one combined signature can stand for up to 131,072 validators, about one in five of the ~617,000 on the network. An attacker who recovers that group's key \u2014 a future quantum computer is the threat model \u2014 can forge conflicting votes for all of them at once. Forging effort doesn't grow with how many get slashed. Proposing two competing blocks stays penalized: that's checked per validator key. Developers considered capping a slashing report to one validator, but rejected it \u2014 deliberate double-voting would be easy to hide. No replacement penalty or date is agreed. Giving up a deterrent to shrink the blast radius of key recovery: reasonable, or a hole left open until signatures change?"
 }
