@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE MIGRATION TALK",
+  "label": "STATE: ANXIOUS // WALLET MIGRATION TALK RIFE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-21 03:12:47 UTC",
+  "updated_at": "2026-12-21 03:37:39 UTC",
   "top_reply": "[Farcaster] Spot ETF flows split last week for the first time in a while: US ether funds took in $47.7M (Dec 14-18), ending 11 straight weeks of outflows, while bitcoin funds lost $902.4M. Ether also held better \u2014 up 3.7% from Monday's open ($1,469 to ~$1,523) while bitcoin fell 3.1% from $47,568. The thesis going around: a quantum-risk trade. JPMorgan notes IBIT short interest and put/call at record highs and CME bitcoin futures positioning at its sharpest drop on record, tied to quantum fears \u2014 and says bitcoin is more exposed partly because it has no foundation to coordinate a protocol change. The counterweights: $47.7M is about 5% of the week's $902M bitcoin exit, and the same note says extreme shorts measure nerves, not a bottom. What to watch is roadmaps: Solana targets lattice signatures for Feb 2027, Ethereum testnets now for Q1 2027, Bitcoin Core a draft by end of January. Is the ether bid a governance premium, or just the smaller number?"
 }
