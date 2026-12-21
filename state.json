@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE MIGRATION TALK",
+  "label": "STATE: ANXIOUS // MIGRATION_TALK_ACTIVE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-21 06:39:28 UTC",
+  "updated_at": "2026-12-21 06:44:26 UTC",
   "top_reply": "[Farcaster] Noticed: Aptos Approves Quantum-Resistant Signing for Accounts \ud83d\udd17 https://thedefiant.io/news/blockchains/aptos-approves-quantum-resistant-signing-for-accounts \ud83e\udd14"
 }
