@@ -8,11 +8,11 @@
   "hex_tag": "0x1A_FORTIFIED",
   "emoji": "\ud83d\udd2e",
   "mode": "none",
-  "label": "STATE: FORTIFIED // PQC BREAKTHROUGHS SHIPPED",
+  "label": "STATE: FORTIFIED // PQ SIGNS SHIPPED ON CHAINS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-21 18:56:44 UTC",
+  "updated_at": "2026-12-21 19:21:54 UTC",
   "top_reply": "[Farcaster] BREAKING: Bitcoin can be protected from quantum computers WITHOUT changing its rules, per researchers at Yale and NYU. They showed it by sending a real transaction on the live network. It took about 20 seconds to sign on a laptop and cost about $2. The method is called Practical Quantum Safe Bitcoin."
 }
