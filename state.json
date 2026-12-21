@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQ debate active; exploit",
+  "label": "STATE: CONFLICT // PQ migration + debate mixed",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-21 16:30:02 UTC",
+  "updated_at": "2026-12-21 16:30:03 UTC",
   "top_reply": "[Farcaster] New Bankr deployment on Base! Quantum Agent Ticker: $QUAGENT CA: 0x496307e98f1aea258dd237474b5de1a8501b1ba3 Deployer launches: 1 Deployer X: Q27Agent"
 }
