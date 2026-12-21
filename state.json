@@ -1,18 +1,18 @@
 {
-  "state": "anxious",
-  "ring_color": "#f97316",
-  "sphere_light": "#fdba74",
-  "sphere_mid": "#ea580c",
-  "sphere_dark": "#7c2d12",
-  "sphere_rim": "#fb923c",
-  "hex_tag": "0x9D_VOLATILE",
-  "emoji": "\u26a1",
-  "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // WARNINGS+MIGRATION TALK",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
+  "mode": "none",
+  "label": "STATE: VIGILANT // AI CRYPTO THREATS DEBATED",
   "sources": {
-    "farcaster_count": 8,
+    "farcaster_count": 0,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-21 08:45:50 UTC",
-  "top_reply": "[Farcaster] \"Fractal Quantum Blossoming\" GIF 460 \u00d7 460 #NFT #Tezos #TezosNFT #CuratedNFTs"
+  "updated_at": "2026-12-21 08:46:00 UTC",
+  "top_reply": "[HackerNews] It is likely that this makes it easy to break RSA encryption&#x2F;factor large numbers using a new technique. What we know: - Alpoge got Claude to solve the Riemann hypothesis; - Alpoge claims to have discovered a ne"
 }
