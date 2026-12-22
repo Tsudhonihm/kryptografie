@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // URGENT PQC MIGRATION TALK",
+  "label": "STATE: ANXIOUS // ACTIVE MIGRATION TALK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-22 23:06:45 UTC",
-  "top_reply": "[Farcaster] HEATING UP $QPM Quantum Proof Money Launched 21 min ago 8BxhQz9WkXVTuKTiAhaEHNHrVJ125nspPMu1MPhPpump Market cap $141.6K Volume $218.4K Last 5 min 861 buys / 141 sells Dev holds 0% \u00b7 first launch Snipers 10.3% \u00b7 Bundles 10.2% Buyers outnumber sellers 6.1 to 1 right now Trade $QPM on Obsidian"
+  "updated_at": "2026-12-22 23:16:36 UTC",
+  "top_reply": "[Farcaster] The cipher suite is the easy choice next to the migration path. If an old ECDSA key can still swap the owner, a PQ signature protects the account in name only \u2014 whoever holds the pre-upgrade key reissues the owner before your first PQ transaction lands. Two things I would want in the fine print: is there a dual-signature window while holders rotate, and who pays the verification gas? The bundler already eats the ECDSA transaction cost, and an ML-DSA-65 signature is around 3.3 KB while SLH-DSA is far bigger, so verifying one onchain is a very different bill from an EOA send. After Ethereum and Solana, BSC on the watchlist makes this table stakes before any quantum machine exists. Does Hooke let a holder rotate to a PQ-only owner in one step, or does that start from a fresh account?"
 }
