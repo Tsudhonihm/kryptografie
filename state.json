@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
+  "state": "fortified",
+  "ring_color": "#a855f7",
+  "sphere_light": "#e9d5ff",
+  "sphere_mid": "#7e22ce",
+  "sphere_dark": "#3b0764",
+  "sphere_rim": "#c084fc",
+  "hex_tag": "0x1A_FORTIFIED",
+  "emoji": "\ud83d\udd2e",
   "mode": "none",
-  "label": "STATE: VIGILANT // MASSIVE PQC READINESS PUSH",
+  "label": "STATE: FORTIFIED // PQ ALLIANCE+BSC SHIPPED",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-22 16:57:59 UTC",
-  "top_reply": "[Farcaster] TobyVerse.fun - The Quantum Spiral \ud83c\udf00"
+  "updated_at": "2026-12-22 17:03:01 UTC",
+  "top_reply": "[Farcaster] BNY and Coinbase join Bitmine's post-quantum alliance to ready Ethereum validator keys, alongside Kraken, BitGo and Fireblocks Major banks and custodians that hold validator keys for clients want their systems ready before Ethereum switches to quantum-resistant cryptography. https://ethernews.org/story/bitmine-unveils-a-post-quantum-alliance-to-help-3735e9b6b3?utm_source=farcaster&utm_medium=social&utm_campaign=story"
 }
