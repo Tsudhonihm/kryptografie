@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQ UPGRADES SHIP; FEAR MIXED",
+  "label": "STATE: CONFLICT // PQ UPGRADES SHIP, DEBATE RAGES",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-22 10:03:39 UTC",
+  "updated_at": "2026-12-22 10:03:40 UTC",
   "top_reply": "[Farcaster] @aptos governance approves quantum-resistant signatures for mainnet with 100% of votes in favor. Users will be able to switch to SLH-DSA without changing their wallet address or moving funds. Validator security upgrades to follow in Q1 2027."
 }
