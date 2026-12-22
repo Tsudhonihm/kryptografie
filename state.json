@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ MIGRATION ACCELERATING",
+  "label": "STATE: ANXIOUS // ACTIVE PQ MIGRATION TALK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-22 08:58:11 UTC",
-  "top_reply": "[Farcaster] JUST IN: Coinbase says 92% of the Bitcoin on its platform is now quantum-resistant, targeting 100% by January 19, 2027 \ud83d\ude80 CSO Jeff Lunglhofer says \u201c100% of our BTC cold wallets now use single-use keys...\u201d \ud83d\udc4f"
+  "updated_at": "2026-12-22 09:03:13 UTC",
+  "top_reply": "[Farcaster] @aptos governance approves quantum-resistant signatures for mainnet with 100% of votes in favor. Users will be able to switch to SLH-DSA without changing their wallet address or moving funds. Validator security upgrades to follow in Q1 2027."
 }
