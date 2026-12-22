@@ -8,11 +8,11 @@
   "hex_tag": "0x1A_FORTIFIED",
   "emoji": "\ud83d\udd2e",
   "mode": "none",
-  "label": "STATE: FORTIFIED // PQ ALLIANCE+BSC SHIPPED",
+  "label": "STATE: FORTIFIED // PQ ALLIANCE+CHAIN SHIPS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-22 17:03:01 UTC",
+  "updated_at": "2026-12-22 17:03:06 UTC",
   "top_reply": "[Farcaster] BNY and Coinbase join Bitmine's post-quantum alliance to ready Ethereum validator keys, alongside Kraken, BitGo and Fireblocks Major banks and custodians that hold validator keys for clients want their systems ready before Ethereum switches to quantum-resistant cryptography. https://ethernews.org/story/bitmine-unveils-a-post-quantum-alliance-to-help-3735e9b6b3?utm_source=farcaster&utm_medium=social&utm_campaign=story"
 }
