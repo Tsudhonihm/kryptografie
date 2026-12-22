@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ MIGRATION TALK HEAT",
+  "label": "STATE: ANXIOUS // PQ migration urgency rising",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-22 22:41:14 UTC",
+  "updated_at": "2026-12-22 22:41:26 UTC",
   "top_reply": "[Farcaster] Market in 6h - Dec 23, 05:00 - Zcash jumps 20% on Claude cryptography note Zcash (ZEC) jumped more than 20% to $729 after Anthropic's Claude described the chain as running perhaps the most sophisticated cryptography ever deployed. Bitcoin (BTC) and Ether (ETH) each gained about +3.5% over the six hours, and $100 million of short positions were liquidated in 30 minutes. The move came alongside Anthropic's publication of Claude's cryptography research, which included a review of a proposed Bitcoin quantum-resistance upgrade. \ud83d\udd39 Claude's notes lift Zcash more than 20% \ud83d\udd39 S&P cuts Nvidia to AA- with negative outlook $BTC $47,054 (+3.5%) \u00b7 $ETH $1,525 (+3.5%) \u00b7 $HYPE $67.67 (+3.7%) \u00b7 $UNI $4.36 (+3.2%) These six hours were driven by a single piece of research rather than by macro data. Zcash's move shows how quickly a credible technical endorsement can reprice a smaller chain, and the $100 million of short liquidations shows how crowded the positioning had become."
 }
