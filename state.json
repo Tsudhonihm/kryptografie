@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE PQ MIGRATION TALK",
+  "label": "STATE: ANXIOUS // PQ MIGRATION + QUANTUM PANIC",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-22 06:57:03 UTC",
-  "top_reply": "[Farcaster] Ethereum's post-quantum work left the whiteboard: orb-devnet-1 rehearses a live migration of ~75,000 validators to post-quantum keys, up from 24,000 in devnet-0 last week. The cost is in the numbers. Each validator registers a 160-bit leanXMSS key via EIP-8483 for 0.0005 ETH: a 2,394-byte payload with a 2,264-byte proof, 23.6x a 96-byte BLS signature. Max effective balance quadruples from 2,048 to 8,192 ETH. Six large nodes consolidate 12,000 validators into 3,000 holding ~79% of post-Izar stake, while ~50,000 unregistered validators exit at epoch 10. Not a ship date: 5 of 7 consensus clients have branches (not Lighthouse or Teku), EIP-8558 PQ Orbit is just a candidate to headline Izar, and a flaw where late re-registrations overwrite finalized keys has a proposed auto-cancel, not a spec. Today's ACDC call (14:00 UTC) weighs PQ Orbit. Bigger signatures and 4x balance caps push toward consolidation. Is that the price of quantum safety, or should 32 ETH keys stay?"
+  "updated_at": "2026-12-22 07:17:11 UTC",
+  "top_reply": "[Farcaster] Just finished \"One fork, two post-quantum plans: what Snapchain and Hypersnap each chose\" by @kazani on Folio Learn."
 }
