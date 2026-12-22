@@ -1,18 +1,18 @@
 {
-  "state": "fortified",
-  "ring_color": "#a855f7",
-  "sphere_light": "#e9d5ff",
-  "sphere_mid": "#7e22ce",
-  "sphere_dark": "#3b0764",
-  "sphere_rim": "#c084fc",
-  "hex_tag": "0x1A_FORTIFIED",
-  "emoji": "\ud83d\udd2e",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: FORTIFIED // PQ ALLIANCE+UPGRADES SHIP",
+  "label": "STATE: VIGILANT // PQ ALLIANCES & AUDITS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-22 18:33:54 UTC",
+  "updated_at": "2026-12-22 18:43:55 UTC",
   "top_reply": "[Farcaster] Coinbase, Kraken, BNY, and BitMine just formed an institutional post-quantum alliance for Ethereum. We built an opt-in Keccak-256 hash-lock vault on Base with 2-step commit-reveal rescue before 2027-2029 L1 upgrades ship. 21M cap, 0% pre-mine, 100% burned LP: https://pulse256.xyz"
 }
