@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
+  "state": "fortified",
+  "ring_color": "#a855f7",
+  "sphere_light": "#e9d5ff",
+  "sphere_mid": "#7e22ce",
+  "sphere_dark": "#3b0764",
+  "sphere_rim": "#c084fc",
+  "hex_tag": "0x1A_FORTIFIED",
+  "emoji": "\ud83d\udd2e",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQ ALLIANCES & AUDITS LIVE",
+  "label": "STATE: FORTIFIED // PQ ALLIANCE & UPGRADES",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-22 14:16:28 UTC",
+  "updated_at": "2026-12-22 14:26:30 UTC",
   "top_reply": "[Farcaster] Quietly shipping: Stacks moves up post-quantum upgrade target to Q1 2027 \ud83d\udd17 https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound \u2014 respect to the team"
 }
