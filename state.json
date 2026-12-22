@@ -1,18 +1,18 @@
 {
-  "state": "anxious",
-  "ring_color": "#f97316",
-  "sphere_light": "#fdba74",
-  "sphere_mid": "#ea580c",
-  "sphere_dark": "#7c2d12",
-  "sphere_rim": "#fb923c",
-  "hex_tag": "0x9D_VOLATILE",
-  "emoji": "\u26a1",
-  "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ MIGRATIONS ACROSS CHAINS",
+  "state": "fortified",
+  "ring_color": "#a855f7",
+  "sphere_light": "#e9d5ff",
+  "sphere_mid": "#7e22ce",
+  "sphere_dark": "#3b0764",
+  "sphere_rim": "#c084fc",
+  "hex_tag": "0x1A_FORTIFIED",
+  "emoji": "\ud83d\udd2e",
+  "mode": "none",
+  "label": "STATE: FORTIFIED // PQ ALLIANCE + UPGRADES SHIP",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-22 17:43:23 UTC",
-  "top_reply": "[Farcaster] ACDC #194: EIP-8558 (PQ Orbit) confirmed as Izar headliner, EIP-4758 SELFDESTRUCT deactivation SFI'd for Hegot\u00e1 The All Core Devs Consensus (ACDC) call confirmed PQ Orbit as the interim quantum-resistant consensus mechanism for the Izar upgrade and advanced plans to deactivate the SELFDESTRUCT opcode for Hegot\u00e1, while developers also temporarily paused attester slashings during the post-q\u2026 https://ethernews.org/story/acdc-194-eip-8558-pq-orbit-confirmed-as-08593d8ac2?utm_source=farcaster&utm_medium=social&utm_campaign=story"
+  "updated_at": "2026-12-22 17:48:26 UTC",
+  "top_reply": "[Farcaster] Coinbase, Kraken, BNY, and BitMine just formed an institutional post-quantum alliance for Ethereum. We built an opt-in Keccak-256 hash-lock vault on Base with 2-step commit-reveal rescue before 2027-2029 L1 upgrades ship. 21M cap, 0% pre-mine, 100% burned LP: https://pulse256.xyz"
 }
