@@ -8,11 +8,11 @@
   "hex_tag": "0x1A_FORTIFIED",
   "emoji": "\ud83d\udd2e",
   "mode": "none",
-  "label": "STATE: FORTIFIED // PQC UPGRADES SHIPPING ACROSS",
+  "label": "STATE: FORTIFIED // PQ UPGRADES SHIPPING ACROSS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-22 13:50:56 UTC",
+  "updated_at": "2026-12-22 13:51:01 UTC",
   "top_reply": "[Farcaster] Bitmine, Coinbase, BNY and Kraken have formed an alliance to prepare Ethereum for future quantum computer attacks."
 }
