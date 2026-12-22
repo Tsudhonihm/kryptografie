@@ -13,6 +13,6 @@
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-22 23:42:11 UTC",
+  "updated_at": "2026-12-22 23:57:05 UTC",
   "top_reply": "[Farcaster] Anthropic put its model's crypto work on GitHub: 200+ rough notes from Claude, and the market read them as research. ZEC jumped from about $600 to $750 and sits near $800 this morning (+30% in 24h); BTC is above $48,000. Two notes matter here. One walks through a Bitcoin post-quantum proposal by Antoine Poinsot and nine collaborators: a new output type that carries quantum-resistant backup keys while today's signatures keep handling everyday spends. Claude's note finds a loophole letting wallets stay on vulnerable signatures after the phase-out, and suggests fixes plus how to shrink PQ transactions in block space. The other built 12 experimental Zcash ledgers to see what survives a quantum transition \u2014 calling Zcash perhaps the most sophisticated cryptography ever deployed. Nice detail: people on HN asked Claude to summarize the repo and Opus 5.6 blocked the request. Would you trust an AI's crypto review enough to trade on it?"
 }
