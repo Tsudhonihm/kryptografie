@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // PQ upgrades + active audits",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // URGENT MIGRATION TALK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-22 19:19:22 UTC",
-  "top_reply": "[Farcaster] A Solana quantum upgrade can fail without a broken validator: apps may assume old signature formats, while wallets, custodians and bots all race to support new accounts."
+  "updated_at": "2026-12-22 19:29:26 UTC",
+  "top_reply": "[Farcaster] \ud83d\udea8 Bitcoin\u2019s quantum clock is ticking. The NSA wants post-quantum crypto NOW \u2014 while ~6M BTC sit behind exposed public keys. No quantum machine can break BTC today. But waiting is the risk. As @balajis.eth said: \u201cTime to go post-quantum immediately.\u201d Upgrade, or get harvested. \u269b\ufe0f\u20bf"
 }
