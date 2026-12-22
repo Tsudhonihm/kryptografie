@@ -1,18 +1,18 @@
 {
-  "state": "fortified",
-  "ring_color": "#a855f7",
-  "sphere_light": "#e9d5ff",
-  "sphere_mid": "#7e22ce",
-  "sphere_dark": "#3b0764",
-  "sphere_rim": "#c084fc",
-  "hex_tag": "0x1A_FORTIFIED",
-  "emoji": "\ud83d\udd2e",
-  "mode": "none",
-  "label": "STATE: FORTIFIED // PQ UPGRADES SHIPPING ACROSS",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // ACTIVE PQ MIGRATION UNDERWAY",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-22 13:35:48 UTC",
-  "top_reply": "[Farcaster] Agents can already move faster than approval flows. Add post-quantum migration, and the real challenge may be proving who authorized what \u2014 years later."
+  "updated_at": "2026-12-22 13:40:46 UTC",
+  "top_reply": "[Farcaster] Bitmine, Coinbase, BNY and Kraken have formed an alliance to prepare Ethereum for future quantum computer attacks."
 }
