@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // PQ UPGRADES IN PROGRESS",
+  "state": "conflict",
+  "ring_color": "#f59e0b",
+  "sphere_light": "#fde047",
+  "sphere_mid": "#d97706",
+  "sphere_dark": "#78350f",
+  "sphere_rim": "#f59e0b",
+  "hex_tag": "0x7C_CONFLICT",
+  "emoji": "\ud83e\uddd0",
+  "mode": "conflict-active",
+  "label": "STATE: CONFLICT // PQ UPGRADES + SKEPTICISM",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-22 11:29:26 UTC",
-  "top_reply": "[Farcaster] @aptos governance approves quantum-resistant signatures for mainnet with 100% of votes in favor. Users will be able to switch to SLH-DSA without changing their wallet address or moving funds. Validator security upgrades to follow in Q1 2027."
+  "updated_at": "2026-12-22 11:34:25 UTC",
+  "top_reply": "[Farcaster] Ethereum is preparing for \"Hegot\u00e1\" an upgrade that will, for the first time, bring together post-quantum signatures for both users and validators. In the initial blocks, a transaction has already been verified using \"leanSPHINCS\", a scheme based on hash functions designed to withstand future quantum computers. Since validators must also sign blocks, the security of individual wallets alone would not be sufficient if those validator signatures could be forged. Consequently, Vitalik Buterin has proposed setting a new security benchmark of 160 bits for the entire protocol. This increased margin is intended to defend Ethereum against both quantum computers and advancements in AI applied to cryptographic research; however, the trade-off would be a \"heavier\" network, involving more demanding signatures and proofs."
 }
