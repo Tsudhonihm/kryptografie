@@ -8,11 +8,11 @@
   "hex_tag": "0x1A_FORTIFIED",
   "emoji": "\ud83d\udd2e",
   "mode": "none",
-  "label": "STATE: FORTIFIED // PQ MIGRATIONS SHIP",
+  "label": "STATE: FORTIFIED // PQ UPGRADES SHIPPING ACROSS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-22 11:34:30 UTC",
+  "updated_at": "2026-12-22 11:44:30 UTC",
   "top_reply": "[Farcaster] Ethereum is preparing for \"Hegot\u00e1\" an upgrade that will, for the first time, bring together post-quantum signatures for both users and validators. In the initial blocks, a transaction has already been verified using \"leanSPHINCS\", a scheme based on hash functions designed to withstand future quantum computers. Since validators must also sign blocks, the security of individual wallets alone would not be sufficient if those validator signatures could be forged. Consequently, Vitalik Buterin has proposed setting a new security benchmark of 160 bits for the entire protocol. This increased margin is intended to defend Ethereum against both quantum computers and advancements in AI applied to cryptographic research; however, the trade-off would be a \"heavier\" network, involving more demanding signatures and proofs."
 }
