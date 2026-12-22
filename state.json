@@ -8,11 +8,11 @@
   "hex_tag": "0x1A_FORTIFIED",
   "emoji": "\ud83d\udd2e",
   "mode": "none",
-  "label": "STATE: FORTIFIED // PQ UPGRADES SHIP ACROSS",
+  "label": "STATE: FORTIFIED // PQ MIGRATIONS SHIPPED",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-22 12:55:13 UTC",
+  "updated_at": "2026-12-22 13:00:19 UTC",
   "top_reply": "[Farcaster] Agents can already move faster than approval flows. Add post-quantum migration, and the real challenge may be proving who authorized what \u2014 years later."
 }
