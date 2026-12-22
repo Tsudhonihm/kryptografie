@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // URGENT MIGRATION TALK",
+  "label": "STATE: ANXIOUS // ACTIVE PQ MIGRATION TALK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-22 19:29:26 UTC",
+  "updated_at": "2026-12-22 19:29:28 UTC",
   "top_reply": "[Farcaster] \ud83d\udea8 Bitcoin\u2019s quantum clock is ticking. The NSA wants post-quantum crypto NOW \u2014 while ~6M BTC sit behind exposed public keys. No quantum machine can break BTC today. But waiting is the risk. As @balajis.eth said: \u201cTime to go post-quantum immediately.\u201d Upgrade, or get harvested. \u269b\ufe0f\u20bf"
 }
