@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE PQC MIGRATION TALK",
+  "label": "STATE: ANXIOUS // PQ MIGRATION RACE ACCELERATES",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-22 19:09:10 UTC",
+  "updated_at": "2026-12-22 19:09:14 UTC",
   "top_reply": "[Farcaster] A Solana quantum upgrade can fail without a broken validator: apps may assume old signature formats, while wallets, custodians and bots all race to support new accounts."
 }
