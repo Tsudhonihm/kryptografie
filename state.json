@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ MIGRATION ACTIVE; PANIC",
+  "label": "STATE: ANXIOUS // PQ migration active, BTC dip",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-22 07:42:26 UTC",
+  "updated_at": "2026-12-22 07:42:31 UTC",
   "top_reply": "[Farcaster] Just finished \"One fork, two post-quantum plans: what Snapchain and Hypersnap each chose\" by @kazani on Folio Learn."
 }
