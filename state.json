@@ -1,18 +1,18 @@
 {
-  "state": "conflict",
-  "ring_color": "#f59e0b",
-  "sphere_light": "#fde047",
-  "sphere_mid": "#d97706",
-  "sphere_dark": "#78350f",
-  "sphere_rim": "#f59e0b",
-  "hex_tag": "0x7C_CONFLICT",
-  "emoji": "\ud83e\uddd0",
-  "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQ ROLLOUT + FLAW DEBATE",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // ACTIVE PQC MIGRATION TALK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-22 12:35:04 UTC",
+  "updated_at": "2026-12-22 12:45:08 UTC",
   "top_reply": "[Farcaster] Ethereum is preparing for \"Hegot\u00e1\" an upgrade that will, for the first time, bring together post-quantum signatures for both users and validators. In the initial blocks, a transaction has already been verified using \"leanSPHINCS\", a scheme based on hash functions designed to withstand future quantum computers. Since validators must also sign blocks, the security of individual wallets alone would not be sufficient if those validator signatures could be forged. Consequently, Vitalik Buterin has proposed setting a new security benchmark of 160 bits for the entire protocol. This increased margin is intended to defend Ethereum against both quantum computers and advancements in AI applied to cryptographic research; however, the trade-off would be a \"heavier\" network, involving more demanding signatures and proofs."
 }
