@@ -1,18 +1,18 @@
 {
-  "state": "anxious",
-  "ring_color": "#f97316",
-  "sphere_light": "#fdba74",
-  "sphere_mid": "#ea580c",
-  "sphere_dark": "#7c2d12",
-  "sphere_rim": "#fb923c",
-  "hex_tag": "0x9D_VOLATILE",
-  "emoji": "\u26a1",
-  "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ MIGRATION URGENT",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
+  "mode": "none",
+  "label": "STATE: VIGILANT // PQ upgrade race intensifies",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-22 21:45:53 UTC",
-  "top_reply": "[Farcaster] Anthropic has published AI research on cryptography upgrades for Bitcoin and other cryptocurrencies, including possible ways to protect them from quantum attacks."
+  "updated_at": "2026-12-22 21:50:46 UTC",
+  "top_reply": "[Farcaster] Anthropic's Claude publishes 222 crypto notes, including Bitcoin quantum review Anthropic published 222 cryptography research notes marked \"By Claude\" on GitHub, including a 17-chapter review of a proposed Bitcoin quantum upgrade. The review finds the design's backup signatures work for single owners but can freeze funds in shared contracts, and it warns that backup leaves can spend coins from day one. \ud83d\udd39 Anthropic published 222 notes marked \"By Claude\" \ud83d\udd39 The design pairs everyday signatures with a quantum-safe backup \ud83d\udd39 Backup leaves work for one owner, not for shared contracts \ud83d\udd39 A backup leaf can spend coins from the first day \ud83d\udd39 Backups cost block space, and the saving must come first Read the details on BACOOR NEWS."
 }
