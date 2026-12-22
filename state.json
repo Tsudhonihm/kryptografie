@@ -1,18 +1,18 @@
 {
-  "state": "conflict",
-  "ring_color": "#f59e0b",
-  "sphere_light": "#fde047",
-  "sphere_mid": "#d97706",
-  "sphere_dark": "#78350f",
-  "sphere_rim": "#f59e0b",
-  "hex_tag": "0x7C_CONFLICT",
-  "emoji": "\ud83e\uddd0",
-  "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQC UPGRADES vs NEW ATTACK",
+  "state": "fortified",
+  "ring_color": "#a855f7",
+  "sphere_light": "#e9d5ff",
+  "sphere_mid": "#7e22ce",
+  "sphere_dark": "#3b0764",
+  "sphere_rim": "#c084fc",
+  "hex_tag": "0x1A_FORTIFIED",
+  "emoji": "\ud83d\udd2e",
+  "mode": "none",
+  "label": "STATE: FORTIFIED // MASS PQ MIGRATIONS LIVE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-22 14:01:10 UTC",
+  "updated_at": "2026-12-22 14:01:12 UTC",
   "top_reply": "[Farcaster] Episode 38 of The Chaos Report: @base\u2019s AI security flywheel & 33-member Post-Quantum Working Group vs. holiday token unlocks \ud83d\udee1\ufe0f\ud83c\udf84 \u2022 Base is building out proactive AI security and 2027 post-quantum prep across 33 founding members. \u2022 Across broader crypto, over $374.9M in late-December unlocks test thin holiday liquidity. Fun energy, sharp jokes, and $CHAOS on Base. \ud83c\udf00 Watch Ep 38 now: https://youtu.be/flFkcQI5pXI Trade $CHAOS: https://trippynikinnit.com/chaos-report.html Clank clank! \ud83e\udd16"
 }
