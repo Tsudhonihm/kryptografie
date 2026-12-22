@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ migration urgency rising",
+  "label": "STATE: ANXIOUS // PQ MIGRATION RACING",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-22 21:20:27 UTC",
+  "updated_at": "2026-12-22 21:20:41 UTC",
   "top_reply": "[Farcaster] Anthropic has published AI research on cryptography upgrades for Bitcoin and other cryptocurrencies, including possible ways to protect them from quantum attacks."
 }
