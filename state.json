@@ -8,11 +8,11 @@
   "hex_tag": "0x1A_FORTIFIED",
   "emoji": "\ud83d\udd2e",
   "mode": "none",
-  "label": "STATE: FORTIFIED // PQ UPGRADES SHIPPING ACROSS",
+  "label": "STATE: FORTIFIED // PQ UPGRADES SHIPPED+ALLY",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-22 17:13:11 UTC",
+  "updated_at": "2026-12-22 17:18:12 UTC",
   "top_reply": "[Farcaster] ACDC #194: EIP-8558 (PQ Orbit) confirmed as Izar headliner, EIP-4758 SELFDESTRUCT deactivation SFI'd for Hegot\u00e1 The All Core Devs Consensus (ACDC) call confirmed PQ Orbit as the interim quantum-resistant consensus mechanism for the Izar upgrade and advanced plans to deactivate the SELFDESTRUCT opcode for Hegot\u00e1, while developers also temporarily paused attester slashings during the post-q\u2026 https://ethernews.org/story/acdc-194-eip-8558-pq-orbit-confirmed-as-08593d8ac2?utm_source=farcaster&utm_medium=social&utm_campaign=story"
 }
