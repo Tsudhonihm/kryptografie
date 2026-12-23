@@ -1,18 +1,18 @@
 {
-  "state": "fortified",
-  "ring_color": "#a855f7",
-  "sphere_light": "#e9d5ff",
-  "sphere_mid": "#7e22ce",
-  "sphere_dark": "#3b0764",
-  "sphere_rim": "#c084fc",
-  "hex_tag": "0x1A_FORTIFIED",
-  "emoji": "\ud83d\udd2e",
-  "mode": "none",
-  "label": "STATE: FORTIFIED // PQ UPGRADES SHIPPED + HYPE",
+  "state": "conflict",
+  "ring_color": "#f59e0b",
+  "sphere_light": "#fde047",
+  "sphere_mid": "#d97706",
+  "sphere_dark": "#78350f",
+  "sphere_rim": "#f59e0b",
+  "hex_tag": "0x7C_CONFLICT",
+  "emoji": "\ud83e\uddd0",
+  "mode": "conflict-active",
+  "label": "STATE: CONFLICT // PQC DEBATE: MARKETING VS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 13:20:15 UTC",
+  "updated_at": "2026-12-23 13:25:18 UTC",
   "top_reply": "[Farcaster] I\u2019m getting ahead of myself again with quantum entanglement \ud83d\ude02 I skipped the intermediate steps. That is, the information isn\u2019t tied to distance; it doesn\u2019t need it. There are rules, and when you apply them, distance appears. In fact, entangled quanta behave as if distance doesn\u2019t exist. In short, information is primary. More precisely, the rules exist before the information appears."
 }
