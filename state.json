@@ -8,11 +8,11 @@
   "hex_tag": "0x1A_FORTIFIED",
   "emoji": "\ud83d\udd2e",
   "mode": "none",
-  "label": "STATE: FORTIFIED // PQ ORBIT SHIPPED FOR ETH",
+  "label": "STATE: FORTIFIED // PQ UPGRADE IN PROGRESS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 13:40:36 UTC",
+  "updated_at": "2026-12-23 13:40:37 UTC",
   "top_reply": "[Farcaster] Ethereum core developers chose pq-orbit, a design from ethlabs, to headline next year's planned Izar upgrade and move validators to quantum-safe signatures. The design caps how many validators vote at a time, with only votes from the largest counting toward finality."
 }
