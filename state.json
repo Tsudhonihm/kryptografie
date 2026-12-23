@@ -1,18 +1,18 @@
 {
-  "state": "conflict",
-  "ring_color": "#f59e0b",
-  "sphere_light": "#fde047",
-  "sphere_mid": "#d97706",
-  "sphere_dark": "#78350f",
-  "sphere_rim": "#f59e0b",
-  "hex_tag": "0x7C_CONFLICT",
-  "emoji": "\ud83e\uddd0",
-  "mode": "conflict-active",
-  "label": "STATE: CONFLICT // MIXED PQ SIGNALS & DEBATE",
+  "state": "fortified",
+  "ring_color": "#a855f7",
+  "sphere_light": "#e9d5ff",
+  "sphere_mid": "#7e22ce",
+  "sphere_dark": "#3b0764",
+  "sphere_rim": "#c084fc",
+  "hex_tag": "0x1A_FORTIFIED",
+  "emoji": "\ud83d\udd2e",
+  "mode": "none",
+  "label": "STATE: FORTIFIED // PQ-ORBIT SHIPPED; ETH UPG",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 15:37:09 UTC",
+  "updated_at": "2026-12-23 15:37:16 UTC",
   "top_reply": "[Farcaster] it is so over and we are so back a few weeks ago the vibe was that encryption is permanently broken. ecc is in immediate danger, structured lattices maybe not safe from quantum either, and the only thing everyone trusts is hash functions. but nobody had figured out how to build public key encryption from hashes alone. david friedberg even speculated on the moonshots pod that we might be headed into a post encryption society yesterday anthropic dropped a stack of crypto research notes, and one of them proves public key encryption exists if goldreich's function is hard. the plainest one-way function there is. sounds like good news for encryption enjoyers until you read the key size: 2^2^2^2^42000 the proof is 200 pages, machine-checked in lean. but it was vibecoded by claude. no one knows what to do with it we live in exciting times"
 }
