@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQ migration active; Paribu",
+  "label": "STATE: VIGILANT // PQ_TRANSITION_ACTIVE_URGENT",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 20:27:55 UTC",
-  "top_reply": "[Farcaster] Bitcoin\u2019s hardest quantum decision is political: disable P-521 to block attackers, or leave dormant coins spendable and exposed. If the recovery path is missing, a security rule can look exactly like confiscation."
+  "updated_at": "2026-12-23 20:32:25 UTC",
+  "top_reply": "[Farcaster] great support for ai agents too: e.g. i allowed ai access to some vaults so that they can only see some portion of hashed content agents were able to sort everything, deduplicate sections, archive dead or no longer used passwords/credentials, etc and it just works, i install it on a device, login, and boom, all my passwords are there supports team/family plans and management too (with sharing vaults ofc), and whenever i see a feature request, most of the time it's released in under 24 hours so yeah, i call it production ready and battle tested now after using it for so long (and having many, many people use it even before i announced it) go post-quantum today, otherwise whatever data they stole from 1password? will be decrypted as soon as ai labs or quantum labs finally disclose their real findings"
 }
