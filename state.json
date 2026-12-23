@@ -1,18 +1,18 @@
 {
-  "state": "anxious",
-  "ring_color": "#f97316",
-  "sphere_light": "#fdba74",
-  "sphere_mid": "#ea580c",
-  "sphere_dark": "#7c2d12",
-  "sphere_rim": "#fb923c",
-  "hex_tag": "0x9D_VOLATILE",
-  "emoji": "\u26a1",
-  "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQUPE RACE HEAT, MIGR TALK",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
+  "mode": "none",
+  "label": "STATE: VIGILANT // PQ AUDITS & MIGRATION PRESS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 03:39:14 UTC",
-  "top_reply": "[Farcaster] Funny how a video game from 2017 ended up having so much lore and dense knowledge of how modern day agentic swarms would operate, and the eventual quantum computers, machines that create the bleak existence of carrying on despite nothing really \u201cmattering\u201d at all. Love drakken-nier series so much, I wish I could just upload it into everyone\u2019s brain so they wouldn\u2019t have to face the effort of starting it or watching a YouTube overview. Spoiler: watching a 4 hour overview isn\u2019t enough to replace the experience of \u201cearning\u201d the story segments\u2026 a phenomena that only exists in vidya."
+  "updated_at": "2026-12-23 03:59:17 UTC",
+  "top_reply": "[Farcaster] Market in 6h - Dec 23, 11:00 - Bitcoin jumps to $48,792 as Zcash surges 31% Bitcoin climbed to $48,792 before easing to $47,436, a +0.8% gain over six hours, while Ether held near $1,527. Zcash jumped 31% after Anthropic published research notes calling its cryptography 'perhaps the most sophisticated ever deployed'. Chip stocks lost more than $475 billion in market value as President Trump weighs a China AI chip export bill, and House leaders pressed SWIFT, the DTCC and 46 other firms to move to quantum-proof systems. \ud83d\udd39 Bitcoin climbs to $48,792 before easing \ud83d\udd39 Zcash jumps 31% on Anthropic cryptography note \ud83d\udd39 Chip stocks lose $475 billion on export bill \ud83d\udd39 House leaders press SWIFT, DTCC on quantum-proofing \ud83d\udd39 W3C hacked for 32 hours in crypto search $BTC $47,436 (+0.8%) \u00b7 $ETH $1,527 (+0.1%) \u00b7 $HYPE $66.54 (-1.7%) \u00b7 $UNI $4.25 (-2.6%) These six hours showed crypto moving on its own research narrative while traditional markets sold off on chip export politics."
 }
