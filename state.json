@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQ PUSH + RSA CRACK CLAIMS",
+  "label": "STATE: VIGILANT // PQ AUDITS & REGULATORY PUSH",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 08:37:49 UTC",
+  "updated_at": "2026-12-23 08:37:53 UTC",
   "top_reply": "[Farcaster] When Ethereum moves to post-quantum consensus at the Izar fork, every sync-committee light client stops working unless we replace it. We just published our proposal for how light clients can verify Ethereum after Izar \u2014 using the votes the chain already produces."
 }
