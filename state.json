@@ -1,18 +1,18 @@
 {
-  "state": "anxious",
-  "ring_color": "#f97316",
-  "sphere_light": "#fdba74",
-  "sphere_mid": "#ea580c",
-  "sphere_dark": "#7c2d12",
-  "sphere_rim": "#fb923c",
-  "hex_tag": "0x9D_VOLATILE",
-  "emoji": "\u26a1",
-  "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ UPGRADES+EXPLOIT+MIGRATE",
+  "state": "fortified",
+  "ring_color": "#a855f7",
+  "sphere_light": "#e9d5ff",
+  "sphere_mid": "#7e22ce",
+  "sphere_dark": "#3b0764",
+  "sphere_rim": "#c084fc",
+  "hex_tag": "0x1A_FORTIFIED",
+  "emoji": "\ud83d\udd2e",
+  "mode": "none",
+  "label": "STATE: FORTIFIED // PQ UPGRADES SHIPPING FAST",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 16:03:30 UTC",
+  "updated_at": "2026-12-23 16:04:12 UTC",
   "top_reply": "[Farcaster] Builders don't sleep: Ethereum devs back PQ Orbit for post-quantum consensus upgrade \ud83d\udd17 https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound \ud83d\udcaa"
 }
