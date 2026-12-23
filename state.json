@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // PQC SHIPS BUT AUDITS PENDING",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // PQ UPGRADES+EXPLOIT+MIGRATE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 15:59:07 UTC",
-  "top_reply": "[Farcaster] Market in 6h - Dec 23, 23:00 - Core PCE at 3.4% sends Bitcoin to $46,594 US core PCE inflation came in at 3.4% year on year, the highest since November 2023, and Bitcoin slipped -1.5% to $46,594 over these six hours. Ether fell -1.7% to $1,494, and Bitcoin ETFs kept bleeding with a one-day net outflow of 3,241 BTC. The hotter inflation print keeps pressure on the Fed, with traders having priced an 85% chance of a January rate hike ahead of the data. \ud83d\udd39 Core PCE at 3.4% keeps Fed pressure on \ud83d\udd39 Chip and rare earth standoff widens \ud83d\udd39 Paribu hot wallet drained of $13.58 million \ud83d\udd39 Quantum and AI security in focus $BTC $46,594 (-1.5%) \u00b7 $ETH $1,494 (-1.7%) \u00b7 $HYPE $65.66 (-1.7%) \u00b7 $UNI $4.22 (-0.2%) The inflation print is the story of these six hours: core PCE at a three-year high keeps the Fed's January path live and gives sellers a reason to stay active. The Paribu hack adds to a run of exchange losses, and the ETF outflows show institutions are not stepping in yet."
+  "updated_at": "2026-12-23 16:03:30 UTC",
+  "top_reply": "[Farcaster] Builders don't sleep: Ethereum devs back PQ Orbit for post-quantum consensus upgrade \ud83d\udd17 https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound \ud83d\udcaa"
 }
