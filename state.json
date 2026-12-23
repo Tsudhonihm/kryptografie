@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // PQ AUDITS & REGULATORY PUSH",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // PQ MIGRATION PUSH INTENSIFIES",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 08:37:53 UTC",
+  "updated_at": "2026-12-23 08:57:56 UTC",
   "top_reply": "[Farcaster] When Ethereum moves to post-quantum consensus at the Izar fork, every sync-committee light client stops working unless we replace it. We just published our proposal for how light clients can verify Ethereum after Izar \u2014 using the votes the chain already produces."
 }
