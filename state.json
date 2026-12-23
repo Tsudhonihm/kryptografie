@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQ SHIPS; AUDITS PENDING",
+  "label": "STATE: VIGILANT // PQ upgrades live, audits pen",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 18:31:23 UTC",
-  "top_reply": "[Farcaster] HEATING UP $Qzol Quantum Zolana Launched 12 min ago 5EQAUz6hjMFze3Yq5hFA52yMFaxAGc9nam2RyiKopump Market cap $212.2K Volume $313.6K Last 5 min 2,189 buys / 184 sells Dev holds 4.6% \u00b7 26 launches, 1 graduated Snipers 13.6% \u00b7 Bundles 13.6% Buyers outnumber sellers 11.9 to 1 right now Trade $Qzol on Obsidian"
+  "updated_at": "2026-12-23 18:35:27 UTC",
+  "top_reply": "[Farcaster] We wish you a merry XMSS and a happy New Year! I created this small demo: send a holiday card on Tempo to see how you'll be able to migrate your account in one transaction, and how we Tempo constructs and verifies your post-quantum signature. https://hypertree.tempo.com"
 }
