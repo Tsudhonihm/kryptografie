@@ -1,7 +1,7 @@
 {
   "name": "Kryptografie ($KRYPT) \u2014 Live Sentiment Barometer",
   "description": "A living 3D cryptographic mood ring on Base tracking real-time sentiment around the quantum computing vs. cryptography debate.",
-  "image": "https://tsudhonihm.github.io/kryptografie/krypt_coa-token.gif",
+  "image": "https://tsudhonihm.github.io/kryptografie/krypt-coa-token.png",
   "animation_url": "https://tsudhonihm.github.io/kryptografie/index.html",
   "external_url": "https://tsudhonihm.github.io/kryptografie/",
   "attributes": [
@@ -11,23 +11,23 @@
     },
     {
       "trait_type": "Sentiment State",
-      "value": "Conflict"
+      "value": "Vigilant"
     },
     {
       "trait_type": "Mood Ring Hue",
-      "value": "Amber Yellow"
+      "value": "Cyan Blue"
     },
     {
       "trait_type": "Kinetic Mode",
-      "value": "Conflict Active"
+      "value": "None"
     },
     {
       "trait_type": "Hex Signature",
-      "value": "0x7C_CONFLICT"
+      "value": "0x5B_VIGILANT"
     },
     {
       "trait_type": "Signal Emblem",
-      "value": "\ud83e\uddd0"
+      "value": "\ud83e\uddff"
     },
     {
       "trait_type": "Farcaster Signal",
@@ -35,7 +35,7 @@
     },
     {
       "trait_type": "Hacker News Signal",
-      "value": "8 Posts"
+      "value": "0 Posts"
     }
   ]
 }
