@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // MIXED PQC VIEWS + URGE",
+  "label": "STATE: CONFLICT // PQC DEBATE RAGES",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 10:53:49 UTC",
+  "updated_at": "2026-12-23 10:53:55 UTC",
   "top_reply": "[Farcaster] Seeing Anthropic call Zcash the most sophisticated cryptography really makes me wonder how these privacy models might shape future decentralized networks. How do you see these post-quantum efforts changing the way we build secure systems?"
 }
