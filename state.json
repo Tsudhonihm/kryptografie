@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // URGENT PQ MIGRATION TALK",
+  "label": "STATE: ANXIOUS // PQC MIGRATION RUSH LIVE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 23:29:25 UTC",
+  "updated_at": "2026-12-23 23:34:17 UTC",
   "top_reply": "[Farcaster] Self-hostable is the part that sells it for me, curious how the post-quantum side feels in daily use."
 }
