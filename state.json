@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQC DEBATE MIXED SIGNALS",
+  "label": "STATE: CONFLICT // SPLIT ON PQ READINESS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 23:44:35 UTC",
+  "updated_at": "2026-12-23 23:49:26 UTC",
   "top_reply": "[Farcaster] Self-hostable is the part that sells it for me, curious how the post-quantum side feels in daily use."
 }
