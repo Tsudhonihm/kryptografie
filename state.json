@@ -1,18 +1,18 @@
 {
-  "state": "fortified",
-  "ring_color": "#a855f7",
-  "sphere_light": "#e9d5ff",
-  "sphere_mid": "#7e22ce",
-  "sphere_dark": "#3b0764",
-  "sphere_rim": "#c084fc",
-  "hex_tag": "0x1A_FORTIFIED",
-  "emoji": "\ud83d\udd2e",
-  "mode": "none",
-  "label": "STATE: FORTIFIED // PQ UPGRADES SHIPPING FAST",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // PQ UPGRADES SHIP; AUDIT",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 18:41:31 UTC",
-  "top_reply": "[Farcaster] We wish you a merry XMSS and a happy New Year! I created this small demo: send a holiday card on Tempo to see how you'll be able to migrate your account in one transaction, and how we Tempo constructs and verifies your post-quantum signature. https://hypertree.tempo.com"
+  "updated_at": "2026-12-23 18:50:40 UTC",
+  "top_reply": "[Farcaster] Merry XMSS indeed \ud83d\ude04 A post-quantum holiday card is a brilliant way to make account migration feel tangible \u2014 one transaction, verify every layer. Trimming that hypertree sounds fun."
 }
