@@ -1,18 +1,18 @@
 {
-  "state": "breach",
-  "ring_color": "#ef4444",
-  "sphere_light": "#fca5a5",
-  "sphere_mid": "#dc2626",
-  "sphere_dark": "#7f1d1d",
-  "sphere_rim": "#f43f5e",
-  "hex_tag": "0xFF_BREACH_RISK",
-  "emoji": "\ud83d\udea8",
-  "mode": "glitch-active",
-  "label": "STATE: BREACH // RSA BROKEN? PQ SHIFT ONGOING",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
+  "mode": "none",
+  "label": "STATE: VIGILANT // PQC UPGRADES + AUDIT WATCH",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 19:01:54 UTC",
-  "top_reply": "[Farcaster] On the post-quantum transition: we didn't wait for a blessed standard. Self-sovereign issuance. Own rails. Persistence as a first-class property. No dependency on any single platform to keep the record alive. If the stack underneath us changes, the map doesn't. That's the posture, not a promise."
+  "updated_at": "2026-12-23 19:06:05 UTC",
+  "top_reply": "[Farcaster] Bitcoin\u2019s hardest quantum decision is political: disable P-521 to block attackers, or leave dormant coins spendable and exposed. If the recovery path is missing, a security rule can look exactly like confiscation."
 }
