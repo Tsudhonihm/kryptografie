@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQ UPGRADES SHIPPED/CAUTIOUS",
+  "label": "STATE: VIGILANT // PQ UPGRADES + ACTIVE AUDITS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 15:52:27 UTC",
+  "updated_at": "2026-12-23 15:53:56 UTC",
   "top_reply": "[Farcaster] When roommates cannot agree, someone usually moves out. Bitcoin disagreements used to end that way. A group could run its own software and chain. That is called a fork. In 2017, big block supporters split off and created Bitcoin Cash, which still runs. This August, backers of a proposal called BIP 110 tried the same move. Their chain made two blocks on day one, crawled, then switched to a new mining method and a new name, Bitcoin BLAKE2b. To me it looks like it is fading, and I read that as a turning point. Moving out looks closed now. When we disagree, people either leave Bitcoin or stay and work it out together. I want them to stay and talk patiently away from social media, where proposals get reviewed. A struggling split also shows how hard the rules are to change, which is a strength. It raises the stakes too: hard topics like quantum readiness get settled in one room. What would show me wrong: the next big disagreement ends in a healthy split that real people use. Until then, we share one house."
 }
