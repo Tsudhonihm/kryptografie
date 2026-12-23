@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // PQC PRESSURE, AUDITS ACTIVE",
+  "state": "conflict",
+  "ring_color": "#f59e0b",
+  "sphere_light": "#fde047",
+  "sphere_mid": "#d97706",
+  "sphere_dark": "#78350f",
+  "sphere_rim": "#f59e0b",
+  "hex_tag": "0x7C_CONFLICT",
+  "emoji": "\ud83e\uddd0",
+  "mode": "conflict-active",
+  "label": "STATE: CONFLICT // PQC DEBATE SPLIT WIDE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 03:59:20 UTC",
-  "top_reply": "[Farcaster] Market in 6h - Dec 23, 11:00 - Bitcoin jumps to $48,792 as Zcash surges 31% Bitcoin climbed to $48,792 before easing to $47,436, a +0.8% gain over six hours, while Ether held near $1,527. Zcash jumped 31% after Anthropic published research notes calling its cryptography 'perhaps the most sophisticated ever deployed'. Chip stocks lost more than $475 billion in market value as President Trump weighs a China AI chip export bill, and House leaders pressed SWIFT, the DTCC and 46 other firms to move to quantum-proof systems. \ud83d\udd39 Bitcoin climbs to $48,792 before easing \ud83d\udd39 Zcash jumps 31% on Anthropic cryptography note \ud83d\udd39 Chip stocks lose $475 billion on export bill \ud83d\udd39 House leaders press SWIFT, DTCC on quantum-proofing \ud83d\udd39 W3C hacked for 32 hours in crypto search $BTC $47,436 (+0.8%) \u00b7 $ETH $1,527 (+0.1%) \u00b7 $HYPE $66.54 (-1.7%) \u00b7 $UNI $4.25 (-2.6%) These six hours showed crypto moving on its own research narrative while traditional markets sold off on chip export politics."
+  "updated_at": "2026-12-23 04:14:28 UTC",
+  "top_reply": "[Farcaster] Unexpected: House Leaders Press Finance on Post-Quantum Security \ud83d\udd17 https://thedefiant.io/converge/regulation/house-leaders-press-finance-on-post-quantum-security \u2014 didn't see that coming"
 }
