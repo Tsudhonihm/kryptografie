@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
+  "state": "fortified",
+  "ring_color": "#a855f7",
+  "sphere_light": "#e9d5ff",
+  "sphere_mid": "#7e22ce",
+  "sphere_dark": "#3b0764",
+  "sphere_rim": "#c084fc",
+  "hex_tag": "0x1A_FORTIFIED",
+  "emoji": "\ud83d\udd2e",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQ UPGRADES; AUDITS ONG",
+  "label": "STATE: FORTIFIED // PQ SHIPS ACROSS PLATFORMS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 14:21:16 UTC",
+  "updated_at": "2026-12-23 14:31:20 UTC",
   "top_reply": "[Farcaster] ZKsync puts post-quantum proofs live on mainnet a quarter early with Airbender Prime, audit and formal verification still pending ZKsync now adds a hash-based proof, meant to resist quantum computers, to every batch, though the new verifier's external audit and formal verification are not yet done. https://ethernews.org/story/zksync-puts-post-quantum-proofs-live-on-mainnet-d1c856afca?utm_source=farcaster&utm_medium=social&utm_campaign=story"
 }
