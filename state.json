@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQC UPGRADES VS DEBATE",
+  "label": "STATE: CONFLICT // PQ UPGRADE VS SKEPTICISM",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 13:55:53 UTC",
+  "updated_at": "2026-12-23 14:01:04 UTC",
   "top_reply": "[Farcaster] Ethereum core developers chose pq-orbit, a design from ethlabs, to headline next year's planned Izar upgrade and move validators to quantum-safe signatures. The design caps how many validators vote at a time, with only votes from the largest counting toward finality."
 }
