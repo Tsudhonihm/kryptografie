@@ -1,18 +1,18 @@
 {
-  "state": "conflict",
-  "ring_color": "#f59e0b",
-  "sphere_light": "#fde047",
-  "sphere_mid": "#d97706",
-  "sphere_dark": "#78350f",
-  "sphere_rim": "#f59e0b",
-  "hex_tag": "0x7C_CONFLICT",
-  "emoji": "\ud83e\uddd0",
-  "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQ DEBATE SHIP VS SKEPTICISM",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // PQ MIGRATION TALK ACCELERATING",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 20:48:10 UTC",
-  "top_reply": "[Farcaster] great support for ai agents too: e.g. i allowed ai access to some vaults so that they can only see some portion of hashed content agents were able to sort everything, deduplicate sections, archive dead or no longer used passwords/credentials, etc and it just works, i install it on a device, login, and boom, all my passwords are there supports team/family plans and management too (with sharing vaults ofc), and whenever i see a feature request, most of the time it's released in under 24 hours so yeah, i call it production ready and battle tested now after using it for so long (and having many, many people use it even before i announced it) go post-quantum today, otherwise whatever data they stole from 1password? will be decrypted as soon as ai labs or quantum labs finally disclose their real findings"
+  "updated_at": "2026-12-23 21:02:51 UTC",
+  "top_reply": "[Farcaster] The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list."
 }
