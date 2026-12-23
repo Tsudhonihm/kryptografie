@@ -254,7 +254,7 @@ def update_state_file():
     meta = {
         "name": "Quantum Mood Rings ($KRYPT)",
         "description": "Quantum Mood Rings ($KRYPT) by iAIProductions — A living 3D onchain mood ring on Base that shifts color, energy, and traits every 5 minutes from real-time Farcaster and Hacker News quantum sentiment.",
-        "image": "https://tsudhonihm.github.io/kryptografie/krypt-coa-token.png",
+        "image": "https://tsudhonihm.github.io/kryptografie/krypt_coa-token.gif",
         "animation_url": "https://tsudhonihm.github.io/kryptografie/index.html",
         "external_url": "https://tsudhonihm.github.io/kryptografie/",
         "attributes": [
