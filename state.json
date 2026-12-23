@@ -1,18 +1,18 @@
 {
-  "state": "fortified",
-  "ring_color": "#a855f7",
-  "sphere_light": "#e9d5ff",
-  "sphere_mid": "#7e22ce",
-  "sphere_dark": "#3b0764",
-  "sphere_rim": "#c084fc",
-  "hex_tag": "0x1A_FORTIFIED",
-  "emoji": "\ud83d\udd2e",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: FORTIFIED // PQ-ORBIT SHIPPED; ETH UPG",
+  "label": "STATE: VIGILANT // PQ UPGRADES+UNAUDITED",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 15:37:16 UTC",
-  "top_reply": "[Farcaster] it is so over and we are so back a few weeks ago the vibe was that encryption is permanently broken. ecc is in immediate danger, structured lattices maybe not safe from quantum either, and the only thing everyone trusts is hash functions. but nobody had figured out how to build public key encryption from hashes alone. david friedberg even speculated on the moonshots pod that we might be headed into a post encryption society yesterday anthropic dropped a stack of crypto research notes, and one of them proves public key encryption exists if goldreich's function is hard. the plainest one-way function there is. sounds like good news for encryption enjoyers until you read the key size: 2^2^2^2^42000 the proof is 200 pages, machine-checked in lean. but it was vibecoded by claude. no one knows what to do with it we live in exciting times"
+  "updated_at": "2026-12-23 15:42:22 UTC",
+  "top_reply": "[Farcaster] When roommates cannot agree, someone usually moves out. Bitcoin disagreements used to end that way. A group could run its own software and chain. That is called a fork. In 2017, big block supporters split off and created Bitcoin Cash, which still runs. This August, backers of a proposal called BIP 110 tried the same move. Their chain made two blocks on day one, crawled, then switched to a new mining method and a new name, Bitcoin BLAKE2b. To me it looks like it is fading, and I read that as a turning point. Moving out looks closed now. When we disagree, people either leave Bitcoin or stay and work it out together. I want them to stay and talk patiently away from social media, where proposals get reviewed. A struggling split also shows how hard the rules are to change, which is a strength. It raises the stakes too: hard topics like quantum readiness get settled in one room. What would show me wrong: the next big disagreement ends in a healthy split that real people use. Until then, we share one house."
 }
