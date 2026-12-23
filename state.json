@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE MIGRATION TALK",
+  "label": "STATE: ANXIOUS // PQ MIGRATION + BREAK TALK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 21:18:30 UTC",
-  "top_reply": "[Farcaster] The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list."
+  "updated_at": "2026-12-23 21:28:35 UTC",
+  "top_reply": "[Farcaster] A post-quantum holiday card is a very on-brand way to make the XMSS migration feel tangible."
 }
