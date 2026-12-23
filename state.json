@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // PQC WATCH\u2014SPLIT RESPONSE",
+  "state": "conflict",
+  "ring_color": "#f59e0b",
+  "sphere_light": "#fde047",
+  "sphere_mid": "#d97706",
+  "sphere_dark": "#78350f",
+  "sphere_rim": "#f59e0b",
+  "hex_tag": "0x7C_CONFLICT",
+  "emoji": "\ud83e\uddd0",
+  "mode": "conflict-active",
+  "label": "STATE: CONFLICT // PQ DEBATE INTENSIFYING",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 13:00:00 UTC",
-  "top_reply": "[Farcaster] Ethereum devs back PQ Orbit for post-quantum consensus upgrade https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound #Ethereum #crypto"
+  "updated_at": "2026-12-23 13:15:09 UTC",
+  "top_reply": "[Farcaster] The fact is that, in my opinion, our world is also generated; reality is not copied, but reproduced. Well, to some extent this can be seen in the example of quantum entanglement, but this is a philosophical question, not a literal one) I want to say that the quality will be higher, but we need to move towards creating structural rules and then adding data if there is no suitable technology. And you don't need to generate a beautiful video, start with something imperfect, but within your ecosystem, using the engine. Then connect this engine, for example, to a large language model and refine it \u2014 it\u2019s simple, and you don\u2019t need to train your own models."
 }
