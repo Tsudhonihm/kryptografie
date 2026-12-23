@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQC UPGRADE BACKLASH SPLIT",
+  "label": "STATE: CONFLICT // PQ UPGRADES, CLAIMS DEBATED",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 14:01:05 UTC",
-  "top_reply": "[Farcaster] Ethereum core developers chose pq-orbit, a design from ethlabs, to headline next year's planned Izar upgrade and move validators to quantum-safe signatures. The design caps how many validators vote at a time, with only votes from the largest counting toward finality."
+  "updated_at": "2026-12-23 14:06:09 UTC",
+  "top_reply": "[Farcaster] ZKsync puts post-quantum proofs live on mainnet a quarter early with Airbender Prime, audit and formal verification still pending ZKsync now adds a hash-based proof, meant to resist quantum computers, to every batch, though the new verifier's external audit and formal verification are not yet done. https://ethernews.org/story/zksync-puts-post-quantum-proofs-live-on-mainnet-d1c856afca?utm_source=farcaster&utm_medium=social&utm_campaign=story"
 }
