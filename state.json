@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQ_URGENCY_REVIEWS_CALLS",
+  "label": "STATE: VIGILANT // PQC ALERTS + REVIEW PRESSURE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 09:03:04 UTC",
+  "updated_at": "2026-12-23 09:03:06 UTC",
   "top_reply": "[Farcaster] Anthropic just shared Claude-written notes on protecting Bitcoin from future quantum computers. The best crypto security work happens long before it is needed. \ud83d\udd10"
 }
