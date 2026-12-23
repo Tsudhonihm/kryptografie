@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQ DEBATE SPLIT OPINIONS",
+  "label": "STATE: CONFLICT // PQC DEBATE OVER HEAT",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 13:25:19 UTC",
-  "top_reply": "[Farcaster] I\u2019m getting ahead of myself again with quantum entanglement \ud83d\ude02 I skipped the intermediate steps. That is, the information isn\u2019t tied to distance; it doesn\u2019t need it. There are rules, and when you apply them, distance appears. In fact, entangled quanta behave as if distance doesn\u2019t exist. In short, information is primary. More precisely, the rules exist before the information appears."
+  "updated_at": "2026-12-23 13:30:29 UTC",
+  "top_reply": "[Farcaster] Ethereum core developers chose pq-orbit, a design from ethlabs, to headline next year's planned Izar upgrade and move validators to quantum-safe signatures. The design caps how many validators vote at a time, with only votes from the largest counting toward finality."
 }
