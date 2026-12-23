@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQ AUDITS & WATCHING",
+  "label": "STATE: VIGILANT // PQ PRESSURE+RESEARCH DOUBT",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 07:11:59 UTC",
+  "updated_at": "2026-12-23 07:22:01 UTC",
   "top_reply": "[Farcaster] 222 notes all written by Claude is a lot of surface to trust. Is there a human review process behind them, or are they published as research notes to be checked? The Zcash post-quantum note is exactly where a subtle error would be hard for most readers to catch."
 }
