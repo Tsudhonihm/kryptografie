@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQ AUDITS & MIGRATION TALK",
+  "label": "STATE: VIGILANT // PQ migration active; Paribu",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 20:27:22 UTC",
+  "updated_at": "2026-12-23 20:27:55 UTC",
   "top_reply": "[Farcaster] Bitcoin\u2019s hardest quantum decision is political: disable P-521 to block attackers, or leave dormant coins spendable and exposed. If the recovery path is missing, a security rule can look exactly like confiscation."
 }
