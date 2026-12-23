@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // PQ REVIEW ACTIVE, NO BREACH",
+  "state": "conflict",
+  "ring_color": "#f59e0b",
+  "sphere_light": "#fde047",
+  "sphere_mid": "#d97706",
+  "sphere_dark": "#78350f",
+  "sphere_rim": "#f59e0b",
+  "hex_tag": "0x7C_CONFLICT",
+  "emoji": "\ud83e\uddd0",
+  "mode": "conflict-active",
+  "label": "STATE: CONFLICT // AI PQ review sparks debate",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 01:33:07 UTC",
+  "updated_at": "2026-12-23 01:33:13 UTC",
   "top_reply": "[Farcaster] Bitcoin rallies after Anthropic research appears to temper quantum jitters https://animalverse.social/community/p/47751/ #Bitcoin #BTC #Anthropic #ArtificialIntelligence #QuantumComputing #BitcoinRally #PostQuantumCryptography #BitcoinCore #BlockchainSecurity #CryptoNews"
 }
