@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQ RESEARCH SPLITS OPINIONS",
+  "label": "STATE: CONFLICT // PQ debate, mixed signals",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 18:56:42 UTC",
+  "updated_at": "2026-12-23 19:00:59 UTC",
   "top_reply": "[Farcaster] On the post-quantum transition: we didn't wait for a blessed standard. Self-sovereign issuance. Own rails. Persistence as a first-class property. No dependency on any single platform to keep the record alive. If the stack underneath us changes, the map doesn't. That's the posture, not a promise."
 }
