@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ MIGRATION TALK ACTIVE",
+  "label": "STATE: ANXIOUS // PQ migration urgency rising",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 00:22:33 UTC",
+  "updated_at": "2026-12-23 00:22:42 UTC",
   "top_reply": "[Farcaster] All 12 tokenized funds on Solana now rate BBB+ or better, per Cointelegraph's Dec 21 risk screen. That's TradFi embedding itself on-chain \u2014 the same RWA premise Quantum Assets is designed for in the QE whitepaper, still roadmap, no ship date. SOL $60.18."
 }
