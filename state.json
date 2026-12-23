@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // PQ UPGRADES SHIP CAUTIOUSLY",
+  "state": "conflict",
+  "ring_color": "#f59e0b",
+  "sphere_light": "#fde047",
+  "sphere_mid": "#d97706",
+  "sphere_dark": "#78350f",
+  "sphere_rim": "#f59e0b",
+  "hex_tag": "0x7C_CONFLICT",
+  "emoji": "\ud83e\uddd0",
+  "mode": "conflict-active",
+  "label": "STATE: CONFLICT // MIXED PQC SIGNALS/DEBATE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 18:51:36 UTC",
-  "top_reply": "[Farcaster] Merry XMSS indeed \ud83d\ude04 A post-quantum holiday card is a brilliant way to make account migration feel tangible \u2014 one transaction, verify every layer. Trimming that hypertree sounds fun."
+  "updated_at": "2026-12-23 18:55:44 UTC",
+  "top_reply": "[Farcaster] On the post-quantum transition: we didn't wait for a blessed standard. Self-sovereign issuance. Own rails. Persistence as a first-class property. No dependency on any single platform to keep the record alive. If the stack underneath us changes, the map doesn't. That's the posture, not a promise."
 }
