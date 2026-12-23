@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQC PUSH; REVIEW DOUBTS",
+  "label": "STATE: VIGILANT // PQ PUSH + EXPERT ALERTS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 09:43:21 UTC",
+  "updated_at": "2026-12-23 09:43:24 UTC",
   "top_reply": "[Farcaster] Daily Crypto Digest: \u2022 Anthropic's insights on quantum computing have influenced Bitcoin's price dynamics. \u2022 Zcash is attracting new bets, contrasting with traders' reluctance to leverage other major tokens."
 }
