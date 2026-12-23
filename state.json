@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // PQC REVIEW AUDIT MODE",
+  "state": "conflict",
+  "ring_color": "#f59e0b",
+  "sphere_light": "#fde047",
+  "sphere_mid": "#d97706",
+  "sphere_dark": "#78350f",
+  "sphere_rim": "#f59e0b",
+  "hex_tag": "0x7C_CONFLICT",
+  "emoji": "\ud83e\uddd0",
+  "mode": "conflict-active",
+  "label": "STATE: CONFLICT // PQC DEBATE MIXED SIGNALS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 12:14:36 UTC",
+  "updated_at": "2026-12-23 12:14:39 UTC",
   "top_reply": "[Farcaster] Ethereum Foundation launches EthBench to test AI coding agents The Ethereum Foundation has released EthBench, a benchmark that measures how well AI coding agents can implement new Ethereum protocol specifications in real clients. The first results cover 17 models on 195 custom tasks across five clients, and the foundation says the suite will expand into formal verification, security and post-quantum cryptography. \ud83d\udd39 EthBench scores agents on writing protocol code \ud83d\udd39 17 models ran 195 tasks on five clients \ud83d\udd39 Custom specs replace past forks as test material \ud83d\udd39 Hidden checks keep the answers out of training data \ud83d\udd39 Ethereum clients need more contributors than they have Read the details on BACOOR NEWS."
 }
