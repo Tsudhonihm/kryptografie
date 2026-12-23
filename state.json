@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQ PRESSURE, MIXED VIEWS",
+  "label": "STATE: VIGILANT // PQ PUSH + RSA CRACK CLAIMS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-23 08:32:48 UTC",
-  "top_reply": "[Farcaster] 222 notes all written by Claude is a lot of surface to trust. Is there a human review process behind them, or are they published as research notes to be checked? The Zcash post-quantum note is exactly where a subtle error would be hard for most readers to catch."
+  "updated_at": "2026-12-23 08:37:49 UTC",
+  "top_reply": "[Farcaster] When Ethereum moves to post-quantum consensus at the Izar fork, every sync-committee light client stops working unless we replace it. We just published our proposal for how light clients can verify Ethereum after Izar \u2014 using the votes the chain already produces."
 }
