@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQ CRYPTO DEBATE SPLIT",
+  "label": "STATE: CONFLICT // PQC DEBATE SPLIT WIDE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-24 20:15:46 UTC",
+  "updated_at": "2026-12-24 20:24:58 UTC",
   "top_reply": "[Farcaster] Before you switch, from Lighter's docs: - Use an empty slot. Reusing one replaces the key in it. - Restrictions don't carry over. - The new key has its own nonce. And it won't be the last time: Lighter calls the new keys an interim step before post-quantum ones."
 }
