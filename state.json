@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQ UPGRADES + WALLET MIG",
+  "label": "STATE: VIGILANT // PQ UPGRADES SHIPPED, AUDITS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-24 01:16:14 UTC",
+  "updated_at": "2026-12-24 01:26:05 UTC",
   "top_reply": "[Farcaster] The focus on security checks for every release makes the infrastructure feel much more intentional. How do you see those post-quantum accounts changing the way we think about user ownership?"
 }
