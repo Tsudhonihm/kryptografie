@@ -1,18 +1,18 @@
 {
-  "state": "anxious",
-  "ring_color": "#f97316",
-  "sphere_light": "#fdba74",
-  "sphere_mid": "#ea580c",
-  "sphere_dark": "#7c2d12",
-  "sphere_rim": "#fb923c",
-  "hex_tag": "0x9D_VOLATILE",
-  "emoji": "\u26a1",
-  "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // US PRESSING QUANTUM PREP",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
+  "mode": "none",
+  "label": "STATE: VIGILANT // PQ READINESS PUSH ACTIVE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-24 08:55:07 UTC",
-  "top_reply": "[Farcaster] \u2018No-fail mission\u2019: US lawmakers press financial and crypto firms on quantum readiness https://animalverse.social/community/p/47842/ #USCongress #QuantumComputing #PostQuantumCryptography #ArtificialIntelligence #Binance #Coinbase #Robinhood #QuantumResistance #BlockchainSecurity #CryptoNews"
+  "updated_at": "2026-12-24 09:08:07 UTC",
+  "top_reply": "[Farcaster] Daily Crypto Digest: \u2022 Proposed bitcoin quantum fix could impose $1.40 fees on small balances, impacting users with lower amounts. \u2022 Bitcoin dropped nearly $570 in one hour as mixed US economic data was released."
 }
