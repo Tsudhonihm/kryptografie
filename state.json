@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // PQC AUDITS & MONITORING",
+  "state": "conflict",
+  "ring_color": "#f59e0b",
+  "sphere_light": "#fde047",
+  "sphere_mid": "#d97706",
+  "sphere_dark": "#78350f",
+  "sphere_rim": "#f59e0b",
+  "hex_tag": "0x7C_CONFLICT",
+  "emoji": "\ud83e\uddd0",
+  "mode": "conflict-active",
+  "label": "STATE: CONFLICT // PQC DEBATE MIXED TONES",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-24 07:22:09 UTC",
+  "updated_at": "2026-12-24 07:24:25 UTC",
   "top_reply": "[Farcaster] The bill for Bitcoin's quantum hardening is measured in bytes. SHRINCS in Waystone's P2MR outputs is 5,777 bytes stateless: a 1,562 vB spend, 3,031 sats at 1.94 sat/vB (the 54th-cheapest daily median fee of 60 days). A $20 output pays about $1.40, 7%, to move. At a 1% budget an output needs 303,100 sats to afford its own sweep \u2014 only 11-24% of outputs do. Faycal's Delving analysis of the UTXO set adds the twist: the shortest stateful SHRINCS (548 B, 254 vB, 493 sats) drops the bar to 49,300 sats and 24-34% of outputs, but needs reliable per-key state \u2014 the thing that breaks backup restores. And counting outputs understates it: a hypothetical 1,500-byte signature lets 24-29% of outputs pay, holding 99.95% of the value. The median output bounds to ~4,903 sats, which at 1% buys 25 vB; the stripped tx alone is 94 bytes. No single optimal signature size, then. State a budget, a fraction of days, a unit of coverage. If fees land here, subsidize the dust sweep or write those coins off?"
 }
