@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE MIGRATION TALK",
+  "label": "STATE: ANXIOUS // BTC MIGRATION TO PQ ACTIVE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-24 14:37:10 UTC",
+  "updated_at": "2026-12-24 14:45:05 UTC",
   "top_reply": "[Farcaster] Institutions have 2028 committees, while everyday wallets on Base still lack opt-in protection against key leaks or quantum breaks. To close that gap, $PULSE fair-launch Genesis opens Dec 28 (15:00 UTC). <1% Day-1 supply, 0% pre-mine, 0.01-0.10 ETH cap, 100% burned LP: https://pulse256.xyz"
 }
