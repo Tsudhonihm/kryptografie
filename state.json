@@ -1,18 +1,18 @@
 {
-  "state": "anxious",
-  "ring_color": "#f97316",
-  "sphere_light": "#fdba74",
-  "sphere_mid": "#ea580c",
-  "sphere_dark": "#7c2d12",
-  "sphere_rim": "#fb923c",
-  "hex_tag": "0x9D_VOLATILE",
-  "emoji": "\u26a1",
-  "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // CEO WARNINGS + MIGRATION TALK",
+  "state": "conflict",
+  "ring_color": "#f59e0b",
+  "sphere_light": "#fde047",
+  "sphere_mid": "#d97706",
+  "sphere_dark": "#78350f",
+  "sphere_rim": "#f59e0b",
+  "hex_tag": "0x7C_CONFLICT",
+  "emoji": "\ud83e\uddd0",
+  "mode": "conflict-active",
+  "label": "STATE: CONFLICT // QTIMULUS_SPLIT_OPINION",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-24 06:06:23 UTC",
-  "top_reply": "[Farcaster] Devs dropped: The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats \ud83d\udd17 https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats \ud83d\udcaa"
+  "updated_at": "2026-12-24 06:08:46 UTC",
+  "top_reply": "[Farcaster] HEATING UP $QSOLC Quantum Solana Classic Launched 2 h ago ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump Market cap $457.5K Volume $483.6K Last 5 min 1,037 buys / 671 sells Dev holds 2.9% \u00b7 55 launches, 9 graduated Snipers 14.5% \u00b7 Bundles 0% Buyers outnumber sellers 1.5 to 1 right now Trade $QSOLC on Obsidian"
 }
