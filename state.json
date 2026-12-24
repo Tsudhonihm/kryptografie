@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // URGENT PQ MIGRATION RUSH",
+  "label": "STATE: ANXIOUS // URGENT PQC MIGRATION PUSH",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-24 22:22:17 UTC",
-  "top_reply": "[Farcaster] With the help of AI, I can\u2019t say this without stumbling, but with its help, it\u2019s possible to create a new language, a new type of mathematics \u2014 I don\u2019t know whether it will be ordinary or quantum. I don't know. I can\u2019t understand it because understanding comes gradually, step by step."
+  "updated_at": "2026-12-24 22:26:37 UTC",
+  "top_reply": "[Farcaster] A lot of crypto quantum threads treat \"post-quantum\" like one upgrade. There is actually a split. NIST pushed structured lattices, and Anthropic just released Lean-4 math probing those exact structures. Meanwhile Bitcoin Core and Ethereum both converged on boring, unstructured hashes."
 }
