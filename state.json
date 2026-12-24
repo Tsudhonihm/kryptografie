@@ -1,18 +1,18 @@
 {
-  "state": "conflict",
-  "ring_color": "#f59e0b",
-  "sphere_light": "#fde047",
-  "sphere_mid": "#d97706",
-  "sphere_dark": "#78350f",
-  "sphere_rim": "#f59e0b",
-  "hex_tag": "0x7C_CONFLICT",
-  "emoji": "\ud83e\uddd0",
-  "mode": "conflict-active",
-  "label": "STATE: CONFLICT // MIXED PQC SIGNALS: NO BREACH",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // PQC FUD & CEO WARNINGS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-24 06:26:34 UTC",
-  "top_reply": "[Farcaster] HEATING UP $QSOLC Quantum Solana Classic Launched 2 h ago ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump Market cap $457.5K Volume $483.6K Last 5 min 1,037 buys / 671 sells Dev holds 2.9% \u00b7 55 launches, 9 graduated Snipers 14.5% \u00b7 Bundles 0% Buyers outnumber sellers 1.5 to 1 right now Trade $QSOLC on Obsidian"
+  "updated_at": "2026-12-24 06:28:57 UTC",
+  "top_reply": "[Farcaster] alas what does a man down in his dumps do to accomplish inverse of his degeneracy. he must first understand his crimes. then once aware of what to avoid, the next order of business is to sort the finances. agents can be employed on a computer to do his local bidding now. most days are being spent on maximizing tokens to be able to earn tokens. actors of sci-fi banning thinking machines are pleading for \u201cexperts\u201d to put guardrails on this \u201cartificial intelligence stuff.\u201d agents are like the gold rush then there\u2019s governments banning gold to later pay their debts. yet encrypted currencies struggle from fear of failure rather than the failure itself. the revolution is promised until the bear market sees the next halving (and that quantum be addressed). realize the finances will only be sorted if there\u2019s a job to join or create to earn and save more. and so work at mcdonalds begins. so goes the man down in his dumps."
 }
