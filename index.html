@@ -82,6 +82,63 @@
   .conflict-active { animation: conflictWobble 2.8s ease-in-out infinite; }
   .glitch-active { animation: glitchPulse 0.25s infinite; }
   .static-noise { animation: staticDim 1.8s ease-in-out infinite; }
+
+  .share-trait-btn {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 40px;
+    padding: 2px 6px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    background: linear-gradient(125deg, #ff007f, #ff8c00, #ffd700, #00e5ff, #8a2be2, #ff007f);
+    background-size: 300% 300%;
+    animation: auroraShift 3.5s ease infinite, pulseGlow 2s ease-in-out infinite;
+    color: #ffffff;
+    font-family: inherit;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    cursor: pointer;
+    box-shadow: 0 0 14px rgba(255, 140, 0, 0.55), inset 0 0 10px rgba(255, 255, 255, 0.45);
+    transition: transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s ease;
+  }
+  .share-trait-btn:hover {
+    transform: scale(1.05) rotate(-1deg);
+    color: #ffffff;
+    border-color: #ffffff;
+    box-shadow: 0 0 22px rgba(0, 229, 255, 0.9), 0 0 34px rgba(255, 0, 127, 0.7);
+  }
+  .share-trait-btn:active { transform: scale(0.95); }
+  .share-trait-label {
+    position: relative; z-index: 2; font-size: 10px; line-height: 1.1;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.65);
+    display: flex; align-items: center; gap: 4px;
+  }
+  .share-trait-sub {
+    position: relative; z-index: 2; font-size: 7.5px; line-height: 1.1;
+    opacity: 0.95; font-weight: 700; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.65);
+  }
+  .fx-bubble, .fx-sparkle { position: absolute; pointer-events: none; z-index: 1; }
+  .fx-bubble {
+    bottom: -10px; border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.95), rgba(255,255,255,0.2));
+    border: 1px solid rgba(255, 255, 255, 0.75);
+    animation: floatBubble linear forwards;
+  }
+  .fx-sparkle {
+    color: #ffffff; font-size: 11px;
+    text-shadow: 0 0 6px #ffffff, 0 0 12px #ffd700;
+    animation: twinkleSparkle 1.3s ease-in-out forwards;
+  }
+  @keyframes auroraShift { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+  @keyframes pulseGlow { 0%, 100% { filter: brightness(1); } 50% { filter: brightness(1.22); } }
+  @keyframes floatBubble { 0% { transform: translateY(0) scale(0.5); opacity: 0.95; } 100% { transform: translateY(-55px) scale(1.35); opacity: 0; } }
+  @keyframes twinkleSparkle { 0% { transform: scale(0) rotate(0deg); opacity: 0; } 50% { transform: scale(1.35) rotate(180deg); opacity: 1; } 100% { transform: scale(0) rotate(360deg); opacity: 0; } }
 </style>
 </head>
 <body>
@@ -279,7 +336,62 @@
         <div class="trait-type" style="color: ${s.ring_color};">${attr.trait_type}</div>
         <div class="trait-value">${attr.value}</div>
       </div>
-    `).join('');
+    `).join('') + `
+      <button id="shareTraitBtn" class="share-trait-btn" type="button" onclick="shareMoodRing()">
+        <span class="share-trait-label">✨ SHARE ✨</span>
+        <span id="shareTraitSub" class="share-trait-sub">Quantum Mood Rings</span>
+      </button>
+    `;
+  }
+
+  function spawnFX(burst = false) {
+    const shareBtn = document.getElementById('shareTraitBtn');
+    if (!shareBtn) return;
+    const count = burst ? 14 : 1;
+    for (let i = 0; i < count; i++) {
+      const b = document.createElement('span');
+      b.className = 'fx-bubble';
+      const size = Math.random() * 8 + 4;
+      b.style.width = size + 'px';
+      b.style.height = size + 'px';
+      b.style.left = Math.random() * 90 + '%';
+      b.style.animationDuration = (Math.random() * 1.2 + 0.9) + 's';
+      shareBtn.appendChild(b);
+      setTimeout(() => b.remove(), 2200);
+
+      if (burst || Math.random() > 0.4) {
+        const sp = document.createElement('span');
+        sp.className = 'fx-sparkle';
+        sp.textContent = ['✦', '✨', '★', '✺'][Math.floor(Math.random() * 4)];
+        sp.style.left = Math.random() * 88 + '%';
+        sp.style.top = Math.random() * 70 + '%';
+        shareBtn.appendChild(sp);
+        setTimeout(() => sp.remove(), 1300);
+      }
+    }
+  }
+
+  setInterval(() => spawnFX(false), 360);
+
+  async function shareMoodRing() {
+    spawnFX(true);
+    const shareSub = document.getElementById('shareTraitSub');
+    const shareData = {
+      title: 'Quantum Mood Rings',
+      text: 'Check out the live Quantum Mood Rings kinetic sentiment barometer on Base:',
+      url: 'https://tsudhonihm.github.io/kryptografie/'
+    };
+    if (navigator.share) {
+      try { await navigator.share(shareData); } catch (e) {}
+    } else {
+      try {
+        await navigator.clipboard.writeText(shareData.url);
+        if (shareSub) {
+          shareSub.textContent = 'LINK COPIED! 🫧';
+          setTimeout(() => { shareSub.textContent = 'Quantum Mood Rings'; }, 2200);
+        }
+      } catch (e) {}
+    }
   }
 
   function applyState(s) {
