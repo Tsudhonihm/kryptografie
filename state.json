@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // BTC MIGRATION TO PQ ADDR",
+  "label": "STATE: ANXIOUS // PQ MIGRATION UNDERWAY",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-24 10:36:40 UTC",
+  "updated_at": "2026-12-24 10:41:45 UTC",
   "top_reply": "[Farcaster] About 1.8 million Bitcoin moved to quantum-safer addresses in a month, while the share of Bitcoin exposed to a quantum attack fell to a record low, according to CryptoQuant data."
 }
