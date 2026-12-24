@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ_URGENCY_ACROSS_FEEDS",
+  "label": "STATE: ANXIOUS // PQC URGENT; CEO WARNS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-24 09:59:00 UTC",
-  "top_reply": "[Farcaster] Market in 6h - Dec 24, 17:00 - Bitcoin rises to $48,076 as Binance flags 8 tokens Bitcoin rose +2.0% to $48,076 and Ether gained +2.1% to $1,567 over the six hours. About $12 billion in Bitcoin options expire on Christmas Day, with a max pain price of $60K while the market trades near $48K. \ud83d\udd39 Binance flags eight tokens for delisting risk \ud83d\udd39 Bybit to delist two spot pairs \ud83d\udd39 Sberbank launches crypto trading in its app \ud83d\udd39 Ripple moves XRP Ledger quantum target to 2027 \ud83d\udd39 Paribu CEO puts wallet theft at about $13.6 million $BTC $48,076 (+2.0%) \u00b7 $ETH $1,567 (+2.1%) \u00b7 $HYPE $69.65 (+2.3%) \u00b7 $UNI $4.53 (+3.5%) For BounceBit, MANTRA and Ravencoin, the Monitoring Tag changes the risk profile more than the business. We think the tag matters most for tokens whose liquidity depends on Binance, because a delisting would remove the deepest order book. The projects still have time to meet the criteria, but holders should treat the tag as a live risk."
+  "updated_at": "2026-12-24 10:01:17 UTC",
+  "top_reply": "[Farcaster] Here is a recap of some post-quantum proposals, including \"Waystone\" (which adopts the BIP-360 format), for a Bitcoin upgrade: - BIP-360: introduces a new \"P2MR\" address type (they do not expose the public key). - Waystone: enables signing using P-521, SHRINCS (a post-quantum scheme), or a combination of both. - BIP-361: proposes a 3-year sunset period for payments to vulnerable addresses, and a 5-year sunset period for the use of legacy signatures."
 }
