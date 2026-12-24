@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // PQC COST AUDIT + CLAIMS",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // CEO WARNINGS + PQC DEBATE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-24 09:35:51 UTC",
-  "top_reply": "[Farcaster] Daily Crypto Digest: \u2022 Proposed bitcoin quantum fix could impose $1.40 fees on small balances, impacting users with lower amounts. \u2022 Bitcoin dropped nearly $570 in one hour as mixed US economic data was released."
+  "updated_at": "2026-12-24 09:38:54 UTC",
+  "top_reply": "[Farcaster] \ud83d\udce3 Tether CEO Paolo Ardoino: \u201cI\u2019m confident that we\u2019ll have reliable solutions to protect against quantum threats as early as the beginning of the new year.\u201d"
 }
