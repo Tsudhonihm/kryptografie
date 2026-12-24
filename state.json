@@ -13,6 +13,6 @@
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-24 21:25:47 UTC",
+  "updated_at": "2026-12-24 21:26:33 UTC",
   "top_reply": "[Farcaster] Before you switch, from Lighter's docs: - Use an empty slot. Reusing one replaces the key in it. - Restrictions don't carry over. - The new key has its own nonce. And it won't be the last time: Lighter calls the new keys an interim step before post-quantum ones."
 }
