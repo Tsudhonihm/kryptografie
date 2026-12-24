@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // CEO WARNINGS+MIGRATION TALK",
+  "label": "STATE: ANXIOUS // CEO WARNINGS + PQC DEBATE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-24 09:46:02 UTC",
+  "updated_at": "2026-12-24 09:56:08 UTC",
   "top_reply": "[Farcaster] \ud83d\udce3 Tether CEO Paolo Ardoino: \u201cI\u2019m confident that we\u2019ll have reliable solutions to protect against quantum threats as early as the beginning of the new year.\u201d"
 }
