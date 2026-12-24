@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // QUANTUM CRITVS SUPPORT SPLIT",
+  "label": "STATE: CONFLICT // PQC debate active; no breach",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-24 08:04:46 UTC",
+  "updated_at": "2026-12-24 08:07:36 UTC",
   "top_reply": "[Farcaster] post quantum christmas cards were not on my 2026 bingo card the holiday demo might be the best onboarding trick we have"
 }
