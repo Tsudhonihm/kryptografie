@@ -1,18 +1,18 @@
 {
-  "state": "anxious",
-  "ring_color": "#f97316",
-  "sphere_light": "#fdba74",
-  "sphere_mid": "#ea580c",
-  "sphere_dark": "#7c2d12",
-  "sphere_rim": "#fb923c",
-  "hex_tag": "0x9D_VOLATILE",
-  "emoji": "\u26a1",
-  "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQC PRESSURE + FEE FEARS",
+  "state": "neutral",
+  "ring_color": "#94a3b8",
+  "sphere_light": "#e2e8f0",
+  "sphere_mid": "#64748b",
+  "sphere_dark": "#1e293b",
+  "sphere_rim": "#cbd5e1",
+  "hex_tag": "0x3E_NEUTRAL",
+  "emoji": "\ud83e\udde9",
+  "mode": "none",
+  "label": "STATE: NEUTRAL // PQC THEORY DEBATE ONGOING",
   "sources": {
-    "farcaster_count": 8,
+    "farcaster_count": 0,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-24 09:25:26 UTC",
-  "top_reply": "[Farcaster] Daily Crypto Digest: \u2022 Proposed bitcoin quantum fix could impose $1.40 fees on small balances, impacting users with lower amounts. \u2022 Bitcoin dropped nearly $570 in one hour as mixed US economic data was released."
+  "updated_at": "2026-12-24 09:28:44 UTC",
+  "top_reply": "[HackerNews] PSA for the uninitiated: don&#x27;t fall for marketing tricks like that. Every e2ee scheme is \u201cpost-quantum\u201d already, as they rely on symmetric encryption, which, to the best of our knowledge, is not meaningfully threa"
 }
