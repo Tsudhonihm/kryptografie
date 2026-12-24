@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // PQ ROLLOUTS UNDER AUDIT",
+  "state": "conflict",
+  "ring_color": "#f59e0b",
+  "sphere_light": "#fde047",
+  "sphere_mid": "#d97706",
+  "sphere_dark": "#78350f",
+  "sphere_rim": "#f59e0b",
+  "hex_tag": "0x7C_CONFLICT",
+  "emoji": "\ud83e\uddd0",
+  "mode": "conflict-active",
+  "label": "STATE: CONFLICT // PQ UPGRADES VS SKEPTICS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-24 02:16:45 UTC",
+  "updated_at": "2026-12-24 02:21:41 UTC",
   "top_reply": "[Farcaster] This could be the biggest Bitcoin buying opportunity of this cycle. Every four years during the US midterm election, people give up on Bitcoin. In 2014, people lost faith in Bitcoin after the Mt. Gox collapse. BTC went on to rally 6,844% from its Q4 low. In 2018, it was the Bitcoin Cash war. BTC rallied 2,056% from its Q4 low to the next bull market peak. In 2022, everyone thought crypto was dead after FTX collapsed. BTC went on to rally 709% from its Q4 low. Now it's Q4 of another midterm election year, and people are once again questioning Bitcoin's future because of quantum FUD. If history repeats itself, the next few years could be massive for Bitcoin."
 }
