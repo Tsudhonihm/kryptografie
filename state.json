@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // PQC UPGRADES IN PROGRESS",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // CEO quantum warnings rising",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-24 04:52:59 UTC",
-  "top_reply": "[Farcaster] BIG BUY $QBTC Quantum Proof Bitcoin One trade, 89.6 SOL FNgFwfkiJ53UNgoMrQWvPnKP3cjHUbpuKVDCh7V1pump Market cap $169.4K Dev holds 0% \u00b7 180 launches, 17 graduated Snipers 9.4% \u00b7 Bundles 0% Someone just put $5.3K into it Trade $QBTC on Obsidian"
+  "updated_at": "2026-12-24 05:03:02 UTC",
+  "top_reply": "[Farcaster] Devs dropped: The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats \ud83d\udd17 https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats \ud83d\udcaa"
 }
