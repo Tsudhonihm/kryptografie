@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE MIGRATION TALK",
+  "label": "STATE: ANXIOUS // ACTIVE MIGRATION RAMPING",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-24 00:04:47 UTC",
+  "updated_at": "2026-12-24 00:04:59 UTC",
   "top_reply": "[Farcaster] X Layer turned on post-quantum signature checks on mainnet yesterday, ML-DSA-65 and SLH-DSA. Existing wallets do not get protected by that alone, they still sign the old way until they move. The hard part was never verifying the new signature. It is migrating accounts without making people abandon their address. https://onchainbeat.com/news/2026/12/x-layer-turns-on-post-quantum-signature-checks-on-mainnet/"
 }
