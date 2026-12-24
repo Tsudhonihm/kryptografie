@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // PQ AUDITS & CAUTIOUS WATCH",
+  "state": "conflict",
+  "ring_color": "#f59e0b",
+  "sphere_light": "#fde047",
+  "sphere_mid": "#d97706",
+  "sphere_dark": "#78350f",
+  "sphere_rim": "#f59e0b",
+  "hex_tag": "0x7C_CONFLICT",
+  "emoji": "\ud83e\uddd0",
+  "mode": "conflict-active",
+  "label": "STATE: CONFLICT // PQC DEBATE SPLIT WIDE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-24 15:58:20 UTC",
+  "updated_at": "2026-12-24 16:11:21 UTC",
   "top_reply": "[Farcaster] BIG BUY $QSOLC Quantum Solana Classic One trade, 89.1 SOL ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump Market cap $781.4K Dev holds 0% \u00b7 55 launches, 9 graduated Snipers 14.5% \u00b7 Bundles 0% Someone just put $5.5K into it Trade $QSOLC on Obsidian"
 }
