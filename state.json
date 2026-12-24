@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE BTC MIGRATION TALK",
+  "label": "STATE: ANXIOUS // BTC WALLET MIGRATION ACTIVE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-24 14:27:03 UTC",
-  "top_reply": "[Farcaster] Post-quantum signature sizes normally kill rollup economics via L1 calldata costs. LeanSPHINCS aggregation makes PQ OP Stack batches viable, but the real bottleneck shifts to sequencer verification latency under peak load."
+  "updated_at": "2026-12-24 14:34:57 UTC",
+  "top_reply": "[Farcaster] Institutions have 2028 committees, while everyday wallets on Base still lack opt-in protection against key leaks or quantum breaks. To close that gap, $PULSE fair-launch Genesis opens Dec 28 (15:00 UTC). <1% Day-1 supply, 0% pre-mine, 0.01-0.10 ETH cap, 100% burned LP: https://pulse256.xyz"
 }
