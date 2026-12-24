@@ -1,18 +1,18 @@
 {
-  "state": "neutral",
-  "ring_color": "#94a3b8",
-  "sphere_light": "#e2e8f0",
-  "sphere_mid": "#64748b",
-  "sphere_dark": "#1e293b",
-  "sphere_rim": "#cbd5e1",
-  "hex_tag": "0x3E_NEUTRAL",
-  "emoji": "\ud83e\udde9",
-  "mode": "none",
-  "label": "STATE: NEUTRAL // PQC THEORY DEBATE ONGOING",
+  "state": "conflict",
+  "ring_color": "#f59e0b",
+  "sphere_light": "#fde047",
+  "sphere_mid": "#d97706",
+  "sphere_dark": "#78350f",
+  "sphere_rim": "#f59e0b",
+  "hex_tag": "0x7C_CONFLICT",
+  "emoji": "\ud83e\uddd0",
+  "mode": "conflict-active",
+  "label": "STATE: CONFLICT // SPLIT ON PQC THREAT LEVEL",
   "sources": {
     "farcaster_count": 0,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-24 09:28:44 UTC",
+  "updated_at": "2026-12-24 09:30:47 UTC",
   "top_reply": "[HackerNews] PSA for the uninitiated: don&#x27;t fall for marketing tricks like that. Every e2ee scheme is \u201cpost-quantum\u201d already, as they rely on symmetric encryption, which, to the best of our knowledge, is not meaningfully threa"
 }
