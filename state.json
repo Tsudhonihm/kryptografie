@@ -1,18 +1,18 @@
 {
-  "state": "conflict",
-  "ring_color": "#f59e0b",
-  "sphere_light": "#fde047",
-  "sphere_mid": "#d97706",
-  "sphere_dark": "#78350f",
-  "sphere_rim": "#f59e0b",
-  "hex_tag": "0x7C_CONFLICT",
-  "emoji": "\ud83e\uddd0",
-  "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQC TALK MIXED W/ DOUBT",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // PQC MIGRATION PRESSURE RISING",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-24 08:27:48 UTC",
-  "top_reply": "[Farcaster] post quantum christmas cards were not on my 2026 bingo card the holiday demo might be the best onboarding trick we have"
+  "updated_at": "2026-12-24 08:29:57 UTC",
+  "top_reply": "[Farcaster] \u2018No-fail mission\u2019: US lawmakers press financial and crypto firms on quantum readiness https://animalverse.social/community/p/47842/ #USCongress #QuantumComputing #PostQuantumCryptography #ArtificialIntelligence #Binance #Coinbase #Robinhood #QuantumResistance #BlockchainSecurity #CryptoNews"
 }
