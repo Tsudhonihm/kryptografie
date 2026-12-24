@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // QUANTUM MIGRATION TALK HEAT",
+  "label": "STATE: ANXIOUS // CEO warns quantum threat",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-24 10:09:09 UTC",
+  "updated_at": "2026-12-24 10:11:26 UTC",
   "top_reply": "[Farcaster] Here is a recap of some post-quantum proposals, including \"Waystone\" (which adopts the BIP-360 format), for a Bitcoin upgrade: - BIP-360: introduces a new \"P2MR\" address type (they do not expose the public key). - Waystone: enables signing using P-521, SHRINCS (a post-quantum scheme), or a combination of both. - BIP-361: proposes a 3-year sunset period for payments to vulnerable addresses, and a 5-year sunset period for the use of legacy signatures."
 }
