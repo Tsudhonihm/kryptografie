@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ migration talk, CEO alerts",
+  "label": "STATE: ANXIOUS // QUANTUM MIGRATION TALK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-24 03:52:35 UTC",
+  "updated_at": "2026-12-24 03:57:34 UTC",
   "top_reply": "[Farcaster] Tether's CEO says a reliable defense against quantum computer attacks will exist by early next year."
 }
