@@ -1,18 +1,18 @@
 {
-  "state": "conflict",
-  "ring_color": "#f59e0b",
-  "sphere_light": "#fde047",
-  "sphere_mid": "#d97706",
-  "sphere_dark": "#78350f",
-  "sphere_rim": "#f59e0b",
-  "hex_tag": "0x7C_CONFLICT",
-  "emoji": "\ud83e\uddd0",
-  "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQ ROLLOUT DIVIDES VIEW",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // PQ MIGRATION ACTIVE, WALLET",
   "sources": {
     "farcaster_count": 8,
-    "hackernews_count": 8
+    "hackernews_count": 0
   },
-  "updated_at": "2026-12-24 00:55:42 UTC",
-  "top_reply": "[Farcaster] \u269b\ufe0f Strategy CEO Phong Le says Bitcoin could become \"perhaps more secure than any other financial asset in the world for the next century\" once its quantum upgrade process matures, telling RE:Bitcoin this is \"extremely bullish.\""
+  "updated_at": "2026-12-24 01:00:48 UTC",
+  "top_reply": "[Farcaster] MORGAN STANLEY: QUANTUM RISK DOESN'T INVALIDATE BITCOIN \u2022 Decentralization slows down upgrades \u2022 Market is already pricing in the delay"
 }
