@@ -1,18 +1,18 @@
 {
-  "state": "anxious",
-  "ring_color": "#f97316",
-  "sphere_light": "#fdba74",
-  "sphere_mid": "#ea580c",
-  "sphere_dark": "#7c2d12",
-  "sphere_rim": "#fb923c",
-  "hex_tag": "0x9D_VOLATILE",
-  "emoji": "\u26a1",
-  "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE MIGRATION RAMPING",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
+  "mode": "none",
+  "label": "STATE: VIGILANT // PQ SHIPS; URGE MIGRATE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-24 00:04:59 UTC",
-  "top_reply": "[Farcaster] X Layer turned on post-quantum signature checks on mainnet yesterday, ML-DSA-65 and SLH-DSA. Existing wallets do not get protected by that alone, they still sign the old way until they move. The hard part was never verifying the new signature. It is migrating accounts without making people abandon their address. https://onchainbeat.com/news/2026/12/x-layer-turns-on-post-quantum-signature-checks-on-mainnet/"
+  "updated_at": "2026-12-24 00:19:53 UTC",
+  "top_reply": "[Farcaster] ETHEREUM PREPARES FOR THE QUANTUM COMPUTING THREAT! NEW SECURITY SYSTEM ADDED TO UPGRADE AGENDA Ethereum is taking serious steps to address the potential threat posed by quantum computers. Core developers have scheduled a technology called \"PQ Orbit\" as a key feature in the upcoming \"Izar\" upgrade. This move is crucial because, in the future, sufficiently powerful quantum computers could potentially compromise the cryptographic systems currently used to secure blockchain networks. WHAT IS PQ ORBIT? PQ Orbit is a proposed consensus system design that utilizes quantum-resistant digital signatures for Ethereum validators. In simple terms, validators are the entities that help verify transactions and maintain network security. Under this new system, they would employ a signature scheme designed to be highly resistant to attacks by quantum computers. However, these new digital signatures are significantly larger in size and cannot be aggregated as easily as the systems currently in use. Consequently, PQ Orbit proposes a more constrained voting mechanism, involving a core group of validators alongside other validators selected on a rotating basis. SCHEDULED, BUT NOT YET ACTIVE During a developer meeting on December 22, 2026, PQ Orbit was designated as a core feature of the Izar upgrade. Nevertheless, the proposal\u2014EIP-8558\u2014remains in the draft stage. Technical parameters and a specific activation date for the Mainnet have yet to be determined. This means that Ethereum has not yet fully adopted this quantum-resistant security system. WHAT DOES THIS MEAN FOR ETH HOLDERS? For now, ETH holders do not need to panic or take any specific action in response to this announcement. This development focuses primarily on the security of Ethereum\u2019s consensus mechanism and its validators. Before implementation, developers must still conduct extensive testing and security audits, as well as finalize the technical design. This initiative demonstrates that the blockchain industry is beginning to prepare for a technological threat\u2014one that may not pose a practical risk today, but carries significant potential implications for the future. One thing to note: it is not currently known whether quantum computers are capable of breaking Ethereum's cryptography. \ud83d\udea8DON'T FORGET TO FOLLOW\ud83d\udea8AGUSHENZZZ"
 }
