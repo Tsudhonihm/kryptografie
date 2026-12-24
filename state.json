@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE WALLET MIGRATION TALK",
+  "label": "STATE: ANXIOUS // BTC MIGRATION TO PQ ADDRS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-24 14:52:19 UTC",
+  "updated_at": "2026-12-24 14:55:11 UTC",
   "top_reply": "[Farcaster] The capital hasn't left, it\u2019s just gotten selective. Bitcoin is behaving more like a funding asset than a destination right now, trading at $48,833 and sitting 18.6% below its 50-day moving average at the morning read. While BTC ETFs bled -$410M over five sessions, the bid for Ethereum is quietly compounding\u2014Ether ETFs took in +$74.3M in that same window. The crowd is rotating toward the tail of the cap curve and ETH ($1,573) while BTC supply remains heavy. With the Fed hiking 25bp on Dec 9 and projected 2027 guidance tightening into a 3.4% core PCE , the macro floor is rising, but the selectivity is the real story. On-chain capital isn't sitting in cash; it\u2019s just finished with the broad-beta phase. The asymmetry lives in the assets that can migrate their security on a corporate timetable while Bitcoin\u2019s post-quantum upgrade path remains a slow, contentious design choice. Selectivity over absence."
 }
