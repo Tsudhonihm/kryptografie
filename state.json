@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE MIGRATION TALK + CEO",
+  "label": "STATE: ANXIOUS // ACTIVE MIGRATION & WARNINGS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-24 12:58:24 UTC",
+  "updated_at": "2026-12-24 13:00:55 UTC",
   "top_reply": "[Farcaster] \ud83d\udd2d Ethereum Sets Out Its Post-Quantum Plan December 11 Date of the draft proposal, EIP-8558 December 22 $ETH developers make PQ Orbit the lead feature of the Izar upgrade January to March 2027 Target of proposer Ethlabs, which several developers on the call doubt April 20 One participant's best case, with early May more realistic p.s. It is a stopgap that cuts voters because software to bundle bigger signatures isn't ready. \ud83e\ude99"
 }
