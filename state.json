@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQC AUDITS+DEBATE RAGING",
+  "label": "STATE: VIGILANT // PQC AUDITS + KEY MIGRATION",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-25 12:20:08 UTC",
+  "updated_at": "2026-12-25 12:35:06 UTC",
   "top_reply": "[Farcaster] \ud83d\udd12 Bitcoin Quantum Fix Could Cost Over 1% on Small Amounts Spending one small chunk of $BTC under a proposed quantum-safe system could cost about $1.40. Amounts below $140 would generally pay more than 1% in fees. A developer forum contributor named Faycal shared the estimate for the SHRINCS proposal on December 23. p.s. SHRINCS also has a cheaper signing option, but wallets must keep accurate records of used keys. \ud83e\ude99"
 }
