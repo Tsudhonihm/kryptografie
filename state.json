@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // PQC AUDITS & AI MATH PROBE",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // PQ RUSH ON; RSA FEAR",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-25 10:43:56 UTC",
+  "updated_at": "2026-12-25 10:44:16 UTC",
   "top_reply": "[Farcaster] Bitcoin tapped $50,000 on Christmas Day, peaking at $50,200 on Bitstamp \u2014 its highest since Dec 10 \u2014 with CoinGecko showing roughly $50.5K, up 4.6% over 24 hours. Thin tape, though: US, European, Hong Kong and South Korean markets were closed, and CoinGlass counted about $260M of short liquidations across crypto in a day. US spot bitcoin ETFs took in $281.7M on Christmas Eve, their best day since Dec 8, after nearly $2B left the funds this month. Price moved; structure didn't. At $50K, bitcoin is still well below its 200-week moving average near $68,707, and a weekly death cross could print in January. Bloomberg flags order-book depth that fell to $41M on Dec 5 \u2014 one headline from a thin market. The week-long bid started with Anthropic's quantum-review notes on a bitcoin upgrade, and Zcash is up 25% in seven days on the same theme. A $50K close in closed markets is a liquidity print, not a verdict. What do you check Monday first: ETF flows, the 200-week line, or depth?"
 }
