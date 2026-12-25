@@ -1,18 +1,18 @@
 {
-  "state": "conflict",
-  "ring_color": "#f59e0b",
-  "sphere_light": "#fde047",
-  "sphere_mid": "#d97706",
-  "sphere_dark": "#78350f",
-  "sphere_rim": "#f59e0b",
-  "hex_tag": "0x7C_CONFLICT",
-  "emoji": "\ud83e\uddd0",
-  "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQC UPGRADES, DEBATE SPLIT",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
+  "mode": "none",
+  "label": "STATE: VIGILANT // PQ READINESS ACTIVE REVIEW",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-25 16:42:48 UTC",
+  "updated_at": "2026-12-25 16:47:46 UTC",
   "top_reply": "[Farcaster] When the music stops at a wedding, every head turns toward whoever picks up the microphone. In a crypto winter, when prices stay low for months, attention leaves the riskier projects and gathers around Bitcoin, the store of value for the whole space. Bitcoin holds the microphone. In past winters, I believe our community used that attention to move forward. Lately, a large share of it went to one fight over how much extra data a transaction can carry, a fight that ended with a split chain that made two blocks on its first day, then crawled. Bigger questions are waiting: quantum readiness, reviewing the code inside our wallets, and teaching new people to hold coins safely. Builders build no matter who is talking, and I am grateful for them. Attention still shapes what gets funded and reviewed. What would show me wrong: the public conversation keeps circling old fights for six months, and quantum and security work speeds up anyway. The microphone is in our hands. Let's use it for the hard questions."
 }
