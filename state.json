@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQC DEBATE + FIX PROPOSALS",
+  "label": "STATE: CONFLICT // PQC DEBATE RAGES SPLIT",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-25 14:46:51 UTC",
+  "updated_at": "2026-12-25 14:51:53 UTC",
   "top_reply": "[Farcaster] Everyone repeats \"just never reuse addresses\" as the default quantum defense. That hides your public key while coins sit still, not while they move. Once an attack fits inside a block window (Google and KTH modeled 21s inside a 10m block), moving out becomes a race in the public mempool."
 }
