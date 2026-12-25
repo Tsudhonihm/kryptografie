@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQC AUDITS & READINESS WORK",
+  "label": "STATE: VIGILANT // PQ AUDITS & READINESS TALK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-25 21:14:52 UTC",
+  "updated_at": "2026-12-25 21:29:55 UTC",
   "top_reply": "[Farcaster] AES-256 already survives Grover's algorithm; the real quantum risk in a password manager is stored public-key vault sharing. I wrote up how Plaintext pairs X25519 + ML-KEM-768 and Ed25519 + ML-DSA-65, and which parts stay classical. https://bdut.ch/vhniu"
 }
