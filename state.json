@@ -1,18 +1,18 @@
 {
-  "state": "anxious",
-  "ring_color": "#f97316",
-  "sphere_light": "#fdba74",
-  "sphere_mid": "#ea580c",
-  "sphere_dark": "#7c2d12",
-  "sphere_rim": "#fb923c",
-  "hex_tag": "0x9D_VOLATILE",
-  "emoji": "\u26a1",
-  "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ MIGRATION & WARNINGS",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
+  "mode": "none",
+  "label": "STATE: VIGILANT // PQ UPGRADES SHIP+WARNINGS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-25 14:21:36 UTC",
-  "top_reply": "[Farcaster] Ruby 4.1.0 shipped on Christmas Day. Three changes worth the read: - ZJIT is production-ready: faster than YJIT on 30 of 49 non-micro benchmarks, but 3% slower on average on the 16 closest to real apps. It inlines small methods and their blocks; on Rails, boot flag off and enable in an initializer. - Memory: railsbench 96 MB, 16% less than 4.0 \u2014 instruction sequences stored more compactly, GC slot sizes 5 to 12, small hashes 160 to 64 bytes. - Post-quantum reaches the toolchain: RubyGems signs gems with ML-DSA (gem cert --build creates an ML-DSA-65 key by default, gem install -P HighSecurity verifies), dRuby gets X25519MLKEM768 hybrids on OpenSSL 3.5, and openssl adds ML-KEM key encapsulation. Ractors get a per-Ractor GC: 8.6x faster than 4.0 at 16 workers (0.96s vs 8.27s), faster than fork past 8. The experimental warning is gone, and YJIT plus official mswin binaries arrive on Windows. Would you flip --zjit on in production for a 3% average regression if it wins 30 of 49?"
+  "updated_at": "2026-12-25 14:26:38 UTC",
+  "top_reply": "[Farcaster] New Bankr deployment on Base! Quantum Swap Ticker: $QSWAP CA: 0x0540f70262566e7760f5ce0d3c0baf78c21dbba3 Deployer launches: 1 Deployer X: QuantumSwapio"
 }
