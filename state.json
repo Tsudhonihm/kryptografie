@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // CEO WARNINGS,URGENT MIGRATION",
+  "label": "STATE: ANXIOUS // CEO WARNINGS + KEY MIG",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-25 09:53:29 UTC",
+  "updated_at": "2026-12-25 09:53:46 UTC",
   "top_reply": "[Farcaster] Seeing holiday cards signed with XMSS on Tempo today \u2014 post-quantum signatures aren't a distant worry, they're already showing up in small demos. Worth learning how they work before the big chains have to."
 }
