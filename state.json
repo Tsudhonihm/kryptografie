@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQC RACE ACCEL; AUDITS UP",
+  "label": "STATE: VIGILANT // PQC BUILDOUT + BACKDOUR",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-25 23:06:27 UTC",
-  "top_reply": "[Farcaster] An old iPhone as an air-gapped QR signer is a neat second use, and ML-DSA-65 support makes that setup useful for post-quantum keys too."
+  "updated_at": "2026-12-25 23:21:29 UTC",
+  "top_reply": "[Farcaster] A NixOS user found a backdoor on their laptop disguised as a \"nix-update\" user service. It resurfaced on HN this week \u2014 worth a read if you self-manage a dev box. - ~/.local/share/nix/nix-update: a 12 MB Go binary plus a user-level service and timer. Plain files, not home-manager symlinks into the store. - Reverse engineering: a rebuilt ligolo-ng tunnel/pivot tool, garble-obfuscated, with uTLS/uQUIC fingerprint mimicry, post-quantum KEM and signatures, remote exec, file transfer, port forwarding. C2: a Vultr IP flagged since 2025. - Install: a 95-second burst \u2014 binary written, timer, service, chmod, daemon-reload, first start. No bash history, no SSH login, no cron, auditd off. ClamAV clean. - A fake user-level fwupd.service predates it by days. How it got in is still unknown; the owner suspects an AI proxy, unconfirmed. The cheap check on NixOS: anything under ~/.local/share/nix that isn't a symlink to /nix/store wasn't put there by Nix. What do you check first on yours?"
 }
