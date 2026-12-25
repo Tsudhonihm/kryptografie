@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQ AUDITS & READINESS",
+  "label": "STATE: VIGILANT // PQC UPGRADES SHIP BUT WATCH",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-25 22:15:39 UTC",
+  "updated_at": "2026-12-25 22:15:42 UTC",
   "top_reply": "[Farcaster] An old iPhone as an air-gapped QR signer is a neat second use, and ML-DSA-65 support makes that setup useful for post-quantum keys too."
 }
