@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // CEO PQ WARNINGS+MIGRATION",
+  "label": "STATE: ANXIOUS // URGENT PQ MIGRATION TALK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-25 00:38:24 UTC",
+  "updated_at": "2026-12-25 00:53:00 UTC",
   "top_reply": "[Farcaster] A lot of crypto quantum threads treat \"post-quantum\" like one upgrade. There is actually a split. NIST pushed structured lattices, and Anthropic just released Lean-4 math probing those exact structures. Meanwhile Bitcoin Core and Ethereum both converged on boring, unstructured hashes."
 }
