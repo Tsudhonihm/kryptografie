@@ -8,11 +8,11 @@
   "hex_tag": "0xFF_BREACH_RISK",
   "emoji": "\ud83d\udea8",
   "mode": "glitch-active",
-  "label": "STATE: BREACH // PQ TOOLS COMPROMISED, $400M",
+  "label": "STATE: BREACH // ACTIVE BACKDOOR FOUND, PQC",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-26 19:17:37 UTC",
+  "updated_at": "2026-12-26 19:32:41 UTC",
   "top_reply": "[Farcaster] USENIX 2026 broke Bitwarden and Vaultwarden twelve ways without cracking AES. I wrote up how Plaintext, our post-quantum password manager, blocks them with pinned Argon2id, signed manifests, and no server-hosted web app. https://bdut.ch/qqfke"
 }
