@@ -1,18 +1,18 @@
 {
-  "state": "conflict",
-  "ring_color": "#f59e0b",
-  "sphere_light": "#fde047",
-  "sphere_mid": "#d97706",
-  "sphere_dark": "#78350f",
-  "sphere_rim": "#f59e0b",
-  "hex_tag": "0x7C_CONFLICT",
-  "emoji": "\ud83e\uddd0",
-  "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQC DEBATE + BACKDOOR FND",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
+  "mode": "none",
+  "label": "STATE: VIGILANT // PQC RACE + BACKDOOR FOUND",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-26 17:46:29 UTC",
+  "updated_at": "2026-12-26 17:46:31 UTC",
   "top_reply": "[Farcaster] Market in 6h - Dec 26, 23:00 - Bitcoin edges up to $49,316 as AI cyberattacks mount Bitcoin rose +0.4% to $49,316 and Ether gained +0.5% to $1,576 over six hours, with the Fear & Greed Index at 15. The main stories were security and AI: major banks are preparing near-unlimited cyber budgets, and the FBI detailed a $400 million AI-run crypto theft campaign. Aave's governance vote on onboarding USAT is due on 26 December, and Bitcoin's difficulty adjustment is estimated at -6.8% on 27 December. \ud83d\udd39 Banks open near-unlimited cyber budgets \ud83d\udd39 FBI details $400 million AI-run crypto theft campaign \ud83d\udd39 AI hackers hit 50 Chinese payment firms \ud83d\udd39 CZ says Bitcoin would upgrade before quantum threat \ud83d\udd39 JPMorgan raises Strategy stake by 50% $BTC $49,316 (+0.4%) \u00b7 $ETH $1,576 (+0.5%) \u00b7 $HYPE $69.86 (+0.9%) \u00b7 $UNI $4.42 (+0.6%) JPMorgan's \"essentially unlimited\" cyber budget and Bank of America's 1,000 contractors show that large banks are treating AI attacks as a permanent cost."
 }
