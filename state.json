@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // ACTIVE PQC AUDITS + MONITORING",
+  "state": "breach",
+  "ring_color": "#ef4444",
+  "sphere_light": "#fca5a5",
+  "sphere_mid": "#dc2626",
+  "sphere_dark": "#7f1d1d",
+  "sphere_rim": "#f43f5e",
+  "hex_tag": "0xFF_BREACH_RISK",
+  "emoji": "\ud83d\udea8",
+  "mode": "glitch-active",
+  "label": "STATE: BREACH // ACTIVE THEFT + PQ FLAWS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-26 20:02:55 UTC",
+  "updated_at": "2026-12-26 20:02:57 UTC",
   "top_reply": "[Farcaster] The risk is not just quantum hardware years from now. Better AI models compress the time it takes to find subtle bugs in parsers, smart contracts, and cryptographic assumptions that looked solid only because no human had the patience to break them."
 }
