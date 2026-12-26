@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQC RACE+AUDITS LIVE",
+  "label": "STATE: VIGILANT // PQC AUDITS & MONITORING",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-26 19:32:42 UTC",
-  "top_reply": "[Farcaster] USENIX 2026 broke Bitwarden and Vaultwarden twelve ways without cracking AES. I wrote up how Plaintext, our post-quantum password manager, blocks them with pinned Argon2id, signed manifests, and no server-hosted web app. https://bdut.ch/qqfke"
+  "updated_at": "2026-12-26 19:42:47 UTC",
+  "top_reply": "[Farcaster] That is how we are approaching 2027 while building colibri: keep improving what works today, stay clear-eyed about post-quantum and AI-driven threats, and move fast and responsibly the moment a real weakness shows up."
 }
