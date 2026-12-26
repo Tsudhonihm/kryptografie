@@ -1,18 +1,18 @@
 {
-  "state": "breach",
-  "ring_color": "#ef4444",
-  "sphere_light": "#fca5a5",
-  "sphere_mid": "#dc2626",
-  "sphere_dark": "#7f1d1d",
-  "sphere_rim": "#f43f5e",
-  "hex_tag": "0xFF_BREACH_RISK",
-  "emoji": "\ud83d\udea8",
-  "mode": "glitch-active",
-  "label": "STATE: BREACH // ACTIVE BACKDOOR FOUND, PQC",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
+  "mode": "none",
+  "label": "STATE: VIGILANT // PQC RACE+AUDITS LIVE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-26 19:32:41 UTC",
+  "updated_at": "2026-12-26 19:32:42 UTC",
   "top_reply": "[Farcaster] USENIX 2026 broke Bitwarden and Vaultwarden twelve ways without cracking AES. I wrote up how Plaintext, our post-quantum password manager, blocks them with pinned Argon2id, signed manifests, and no server-hosted web app. https://bdut.ch/qqfke"
 }
