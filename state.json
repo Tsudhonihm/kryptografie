@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQC DEBATE ACTIVE, AUDITS",
+  "label": "STATE: VIGILANT // PQC research + RSA threat",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-27 12:48:41 UTC",
-  "top_reply": "[Farcaster] HEATING UP $$BTQ Buy this quantum Launched 10 min ago 6NPV6wbDYZYCwUU6G6Rt5co74maDXzzZuAFd95n3y555 Market cap $134.7K Volume $69.8K Last 5 min 161 buys / 119 sells Dev holds 0% \u00b7 first launch Snipers 5.7% \u00b7 Bundles 5% 161 buys in the last 5 minutes Trade $$BTQ on Obsidian"
+  "updated_at": "2026-12-27 13:03:49 UTC",
+  "top_reply": "[Farcaster] Anyone with your public key can wrap a fake vault key to you. Plaintext, our post-quantum password manager, stops that by signing HMAC(vault_key, \"plaintext/v1/key-check\" || vault_id || epoch) inside each vault's owner-signed roster. https://bdut.ch/nbn9d"
 }
