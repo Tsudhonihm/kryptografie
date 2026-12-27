@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQC RACES HEAT; AI THREATS",
+  "label": "STATE: VIGILANT // PQC AUDITS ACTIVE. ALERTS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-27 07:30:11 UTC",
-  "top_reply": "[Farcaster] Ethereum's next deadline isn't Glamsterdam but Jan 7: EIP-8560 pauses attester slashings at epoch 501248 (06:27:35 UTC). Nodes reject blocks carrying one and ignore slashing proofs on gossip; proposer slashings stay. Why: since EIP-7549 one attestation spans all 64 committees, so a slashing proof can name up to 131,072 validators against one aggregate BLS key. Recover that key (cryptanalysis or quantum) and the whole set is slashable \u2014 effort doesn't scale with set size. Ready: Lighthouse 9.0.0, Lodestar 2.1.0, Teku 26.12.1. Prysm, Nimbus, Erigon, Grandine had no final release at Dec 26 noon UTC. By proposer share the three ready clients are ~57% \u2014 a majority on paper only if operators update. Slashed validators exit, burn 1/4096 of effective balance and wait 8,192 epochs to withdraw. The pause ends at Izar, and conflicting votes signed now aren't punished later \u2014 keep slashing protection on. Is switching the alarm off a fair price for a 131k-validator blast radius?"
+  "updated_at": "2026-12-27 07:35:15 UTC",
+  "top_reply": "[Farcaster] 60 Stock Calls by Jim Cramer: Crypto Trader's Alpha Breakdown \ud83e\uddf5\ud83d\udc47 Looking at TradFi signals to front-run Web3 liquidity: \ud83d\udfe2 1\u201320 (Bullish): Heavy AI/Semis ($TSM, $ARM, $AVGO), FinTech ($HOOD), & Big Tech. Huge macro tailwind for AI & DePIN tokens. \ud83d\udfe1 21\u201340 (Middle): Quantum ($QBTS) & Cybersecurity ($CRWD). Speculative tech is stable. \ud83d\udd34 41\u201360 (Get Out): $NVDA, $MU, $NIO, $SOUN. Caution on AI hardware & small-cap AI speculation! \ud83d\udca1 Play: Stay core on BTC & AI infrastructure. Avoid overhyped micro-cap AI altcoins. And remember the Inverse Cramer\u2014extreme bearishness here often marks local bottoms. \ud83d\udcc8 #Crypto #Bitcoin"
 }
