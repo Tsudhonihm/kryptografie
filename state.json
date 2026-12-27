@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // MASS BTC PQ WALLET MIG",
+  "label": "STATE: ANXIOUS // ACTIVE WALLET MIGRATION RAMP",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-27 20:53:21 UTC",
+  "updated_at": "2026-12-27 20:58:25 UTC",
   "top_reply": "[Farcaster] Deleting your login from a shared vault isn't enough when server backups keep old ciphertext. I wrote up how Plaintext, our post-quantum password manager, seals an Account vault mark and rotates Personal's key before anyone new joins. https://bdut.ch/59xw3"
 }
