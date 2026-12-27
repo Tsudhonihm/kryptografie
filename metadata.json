@@ -11,23 +11,23 @@
     },
     {
       "trait_type": "Sentiment State",
-      "value": "Anxious"
+      "value": "Breach"
     },
     {
       "trait_type": "Mood Ring Hue",
-      "value": "Solar Orange"
+      "value": "Crimson Red"
     },
     {
       "trait_type": "Kinetic Mode",
-      "value": "Pulse Fast"
+      "value": "Glitch Active"
     },
     {
       "trait_type": "Hex Signature",
-      "value": "0x9D_VOLATILE"
+      "value": "0xFF_BREACH_RISK"
     },
     {
       "trait_type": "Signal Emblem",
-      "value": "\u26a1"
+      "value": "\ud83d\udea8"
     },
     {
       "trait_type": "Farcaster Signal",
@@ -35,7 +35,7 @@
     },
     {
       "trait_type": "Hacker News Signal",
-      "value": "8 Posts"
+      "value": "0 Posts"
     }
   ]
 }
