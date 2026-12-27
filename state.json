@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQ RESEARCH/MKTG SPLIT",
+  "label": "STATE: CONFLICT // PQ CRYPTO: MIXED SIGNALS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-27 13:59:10 UTC",
+  "updated_at": "2026-12-27 14:04:15 UTC",
   "top_reply": "[Farcaster] Anyone with your public key can wrap a fake vault key to you. Plaintext, our post-quantum password manager, stops that by signing HMAC(vault_key, \"plaintext/v1/key-check\" || vault_id || epoch) inside each vault's owner-signed roster. https://bdut.ch/nbn9d"
 }
