@@ -1,18 +1,18 @@
 {
-  "state": "breach",
-  "ring_color": "#ef4444",
-  "sphere_light": "#fca5a5",
-  "sphere_mid": "#dc2626",
-  "sphere_dark": "#7f1d1d",
-  "sphere_rim": "#f43f5e",
-  "hex_tag": "0xFF_BREACH_RISK",
-  "emoji": "\ud83d\udea8",
-  "mode": "glitch-active",
-  "label": "STATE: BREACH // ACTIVE_EXPLOIT_AI_CAMPAIGN",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
+  "mode": "none",
+  "label": "STATE: VIGILANT // PQC AUDITS & THREATS LIVE",
   "sources": {
     "farcaster_count": 8,
-    "hackernews_count": 0
+    "hackernews_count": 8
   },
-  "updated_at": "2026-12-27 11:02:30 UTC",
-  "top_reply": "[Farcaster] Starknet is voting on leaving Ethereum for its own proof-of-work chain. The Snapshot poll on Starknet L1's consensus and finality is 91% For: 576M of 632M STRK from 105 wallets, closing in two days. But two wallets cast 230M of that, 36%. The design: PoW secured by merged mining with Bitcoin. Every hash counts for both chains; Starknet L1 sets its own difficulty and pays miners STRK on top of BTC block rewards. Finality comes about an hour later: if no heavier chain appears in a short window, the block is final. An attacker can pause finality, never undo it \u2014 proven in Lean. Starknet is an L2 today, settling on Ethereum. Moving settlement to a quantum-resistant base layer in Q1 2027 drops the security it inherits from Ethereum; L2BEAT voted against that in October, and a node operator asks how much Bitcoin hashrate would have to commit. STRK is up 25% in a week, 100% in a month. Does an L2 that settles on its own chain stay an L2 at all, or is Ethereum only the bootstrap now?"
+  "updated_at": "2026-12-27 11:07:34 UTC",
+  "top_reply": "[Farcaster] PPS Can we add multiple reasons why someone helped not just select one? Plus on the button options can we have an option for people who are not just Sharing Knowledge but come up with original ideas that move the whole conversation/protocol forward a quantum leap? Say for example @dylanb.eth b.eth 3D app really moved how we communicate on, and potentially is more inclusive and accessible for people who get more involved online \ud83d\udc9c\ud83e\udd1e"
 }
