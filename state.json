@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQC AUDITS & THREAT WATCH",
+  "label": "STATE: VIGILANT // PQ AUDITS+THREAT WATCH",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-27 11:37:50 UTC",
+  "updated_at": "2026-12-27 11:42:53 UTC",
   "top_reply": "[Farcaster] ethresear.ch post builds post-quantum stealth accounts on EIP-8141 frame transactions with Groth16 privacy pool innocence proofs It is a research proposal, with reference code posted, for receiving payments at one-time addresses that resist quantum attacks while users can still prove their funds are not tainted. https://ethernews.org/story/ethresearch-post-builds-post-quantum-stealth-accounts-on-6567231cce?utm_source=farcaster&utm_medium=social&utm_campaign=story"
 }
