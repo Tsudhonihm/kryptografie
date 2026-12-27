@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // AI THREATS + PQC RACE",
+  "label": "STATE: ANXIOUS // $400M AI THEFT; PQC RUSH",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-27 02:16:02 UTC",
+  "updated_at": "2026-12-27 02:16:04 UTC",
   "top_reply": "[Farcaster] The risk is not just quantum hardware years from now. Better AI models compress the time it takes to find subtle bugs in parsers, smart contracts, and cryptographic assumptions that looked solid only because no human had the patience to break them."
 }
