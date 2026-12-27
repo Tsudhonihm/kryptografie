@@ -1,18 +1,18 @@
 {
-  "state": "anxious",
-  "ring_color": "#f97316",
-  "sphere_light": "#fdba74",
-  "sphere_mid": "#ea580c",
-  "sphere_dark": "#7c2d12",
-  "sphere_rim": "#fb923c",
-  "hex_tag": "0x9D_VOLATILE",
-  "emoji": "\u26a1",
-  "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // AI HACKS + PQC MIGRATION TALK",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
+  "mode": "none",
+  "label": "STATE: VIGILANT // AUDITING PQ & AI THREATS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-27 08:51:12 UTC",
+  "updated_at": "2026-12-27 08:56:15 UTC",
   "top_reply": "[Farcaster] 60 Stock Calls by Jim Cramer: Crypto Trader's Alpha Breakdown \ud83e\uddf5\ud83d\udc47 Looking at TradFi signals to front-run Web3 liquidity: \ud83d\udfe2 1\u201320 (Bullish): Heavy AI/Semis ($TSM, $ARM, $AVGO), FinTech ($HOOD), & Big Tech. Huge macro tailwind for AI & DePIN tokens. \ud83d\udfe1 21\u201340 (Middle): Quantum ($QBTS) & Cybersecurity ($CRWD). Speculative tech is stable. \ud83d\udd34 41\u201360 (Get Out): $NVDA, $MU, $NIO, $SOUN. Caution on AI hardware & small-cap AI speculation! \ud83d\udca1 Play: Stay core on BTC & AI infrastructure. Avoid overhyped micro-cap AI altcoins. And remember the Inverse Cramer\u2014extreme bearishness here often marks local bottoms. \ud83d\udcc8 #Crypto #Bitcoin"
 }
