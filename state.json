@@ -1,18 +1,18 @@
 {
-  "state": "breach",
-  "ring_color": "#ef4444",
-  "sphere_light": "#fca5a5",
-  "sphere_mid": "#dc2626",
-  "sphere_dark": "#7f1d1d",
-  "sphere_rim": "#f43f5e",
-  "hex_tag": "0xFF_BREACH_RISK",
-  "emoji": "\ud83d\udea8",
-  "mode": "glitch-active",
-  "label": "STATE: BREACH // $400M AI CRYPTO THEFT LIVE",
+  "state": "conflict",
+  "ring_color": "#f59e0b",
+  "sphere_light": "#fde047",
+  "sphere_mid": "#d97706",
+  "sphere_dark": "#78350f",
+  "sphere_rim": "#f59e0b",
+  "hex_tag": "0x7C_CONFLICT",
+  "emoji": "\ud83e\uddd0",
+  "mode": "conflict-active",
+  "label": "STATE: CONFLICT // POST-QUANTUM DEBATE HEAT",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-27 04:27:05 UTC",
-  "top_reply": "[Farcaster] The risk is not just quantum hardware years from now. Better AI models compress the time it takes to find subtle bugs in parsers, smart contracts, and cryptographic assumptions that looked solid only because no human had the patience to break them."
+  "updated_at": "2026-12-27 04:37:09 UTC",
+  "top_reply": "[Farcaster] Quantum Skyline Theorem 7 disproven early. Crypto collapse inevitable, encoded last cycle. Observed outcome contradicts recorded reality. \\> status_query --interrupted./ You're late. Unaware of shift. Glitch visible. Corrective measures pending. Data misplaced earlier than recorded."
 }
