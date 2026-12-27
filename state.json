@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // RECORD PQ WALLET MIGRATION",
+  "label": "STATE: ANXIOUS // RECORD $88B BTC MIGRATION",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-27 16:50:30 UTC",
+  "updated_at": "2026-12-27 17:00:42 UTC",
   "top_reply": "[Farcaster] Bitcoin holders moved a record $88 billion, or 1.77 million Bitcoin, into wallets safer from quantum computers in 30 days, according to Glassnode. About 73% of all Bitcoin is now in these wallets, up from 66% a year ago."
 }
