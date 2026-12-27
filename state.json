@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // QUANTUM+AI THREATS ESCALATE",
+  "label": "STATE: ANXIOUS // PQ THREATS+ACTIVE MIGRATION",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-27 10:37:04 UTC",
-  "top_reply": "[Farcaster] 60 Stock Calls by Jim Cramer: Crypto Trader's Alpha Breakdown \ud83e\uddf5\ud83d\udc47 Looking at TradFi signals to front-run Web3 liquidity: \ud83d\udfe2 1\u201320 (Bullish): Heavy AI/Semis ($TSM, $ARM, $AVGO), FinTech ($HOOD), & Big Tech. Huge macro tailwind for AI & DePIN tokens. \ud83d\udfe1 21\u201340 (Middle): Quantum ($QBTS) & Cybersecurity ($CRWD). Speculative tech is stable. \ud83d\udd34 41\u201360 (Get Out): $NVDA, $MU, $NIO, $SOUN. Caution on AI hardware & small-cap AI speculation! \ud83d\udca1 Play: Stay core on BTC & AI infrastructure. Avoid overhyped micro-cap AI altcoins. And remember the Inverse Cramer\u2014extreme bearishness here often marks local bottoms. \ud83d\udcc8 #Crypto #Bitcoin"
+  "updated_at": "2026-12-27 10:52:09 UTC",
+  "top_reply": "[Farcaster] Starknet is voting on leaving Ethereum for its own proof-of-work chain. The Snapshot poll on Starknet L1's consensus and finality is 91% For: 576M of 632M STRK from 105 wallets, closing in two days. But two wallets cast 230M of that, 36%. The design: PoW secured by merged mining with Bitcoin. Every hash counts for both chains; Starknet L1 sets its own difficulty and pays miners STRK on top of BTC block rewards. Finality comes about an hour later: if no heavier chain appears in a short window, the block is final. An attacker can pause finality, never undo it \u2014 proven in Lean. Starknet is an L2 today, settling on Ethereum. Moving settlement to a quantum-resistant base layer in Q1 2027 drops the security it inherits from Ethereum; L2BEAT voted against that in October, and a node operator asks how much Bitcoin hashrate would have to commit. STRK is up 25% in a week, 100% in a month. Does an L2 that settles on its own chain stay an L2 at all, or is Ethereum only the bootstrap now?"
 }
