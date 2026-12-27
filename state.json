@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // BTC FLEEING PQ-SAFE WALLETS",
+  "label": "STATE: ANXIOUS // BTC FLEES VULNERABLE ADDRS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-27 21:08:33 UTC",
+  "updated_at": "2026-12-27 21:13:38 UTC",
   "top_reply": "[Farcaster] Open System Categorical Quantum Semantics in Natural Language Processing https://arxiv.org/pdf/1502.00831"
 }
