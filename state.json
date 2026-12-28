@@ -8,11 +8,11 @@
   "hex_tag": "0xFF_BREACH_RISK",
   "emoji": "\ud83d\udea8",
   "mode": "glitch-active",
-  "label": "STATE: BREACH // MAJOR HACKS+PQ MIGRATION",
+  "label": "STATE: BREACH // MASS HACKS + PQC RUSH",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-28 06:26:20 UTC",
+  "updated_at": "2026-12-28 06:36:28 UTC",
   "top_reply": "[Farcaster] The shift toward quantum-resistant signatures in the Glamsterdam upgrade feels like a major milestone for long-term security. How do you think the new governance structure at Kleros will influence how we handle AI-driven disputes?"
 }
