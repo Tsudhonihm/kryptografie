@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // MASS WALLET MIGRATION ALERT",
+  "label": "STATE: ANXIOUS // $1B MOVED, MIGRATION TALK",
   "sources": {
     "farcaster_count": 8,
-    "hackernews_count": 0
+    "hackernews_count": 8
   },
-  "updated_at": "2026-12-28 13:01:48 UTC",
-  "top_reply": "[Farcaster] South Korea to screen crypto listings for quantum risk from H2 2027 South Korea's Financial Services Commission (FSC) plans to make crypto exchanges weigh quantum-computing risk in listing reviews from the second half of 2027, and to start moving their systems to post-quantum cryptography in the fourth quarter of 2027. The plan puts a quantum deadline on every exchange and token issuer that wants to list in one of Asia's largest crypto markets, and it reaches wallets and user assets first. \ud83d\udd39 FSC sets a quantum deadline for listings \ud83d\udd39 Exchanges start upgrading in Q4 2027 \ud83d\udd39 A roadmap and a consultative body come first \ud83d\udd39 Banks face the same shift \ud83d\udd39 Listing reviews become a security test Read the details on BACOOR NEWS."
+  "updated_at": "2026-12-28 13:06:55 UTC",
+  "top_reply": "[Farcaster] Plaintext, our post-quantum password manager, never queries Have I Been Pwned for your account's own password during breach checks. Not even 5 characters of its hash leave your device, for your own login or any item sharing that password. https://bdut.ch/s7cwm"
 }
