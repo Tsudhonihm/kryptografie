@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQC SPLIT: SHIPS VS DELAYS",
+  "label": "STATE: CONFLICT // PQ_DEBATE_ACTIVE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-28 16:04:39 UTC",
+  "updated_at": "2026-12-28 16:09:45 UTC",
   "top_reply": "[Farcaster] Quietly shipping: Lido Contributors Propose Post-Quantum Validator Keys \ud83d\udd17 https://thedefiant.io/news/defi/lido-contributors-propose-post-quantum-validator-keys \ud83d\udd25"
 }
