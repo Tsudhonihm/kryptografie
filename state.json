@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQC UPGRADES SHIPPED",
+  "label": "STATE: VIGILANT // PQ migration actively underway",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-28 16:14:48 UTC",
+  "updated_at": "2026-12-28 16:19:53 UTC",
   "top_reply": "[Farcaster] Lido contributors propose post-quantum validator keys for Core Staking, freezing operator onboarding and key uploads, needing a DAO vote Lido contributors say the plan would pause new operators and key uploads in both community staking modules while stETH holders would not need to act. https://ethernews.org/story/lido-contributors-propose-a-post-quantum-plan-for-9e40bf3579?utm_source=farcaster&utm_medium=social&utm_campaign=story"
 }
