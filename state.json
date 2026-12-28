@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // MASS WALLET MIGRATION LIVE",
+  "label": "STATE: ANXIOUS // ACTIVE QUANTUM WALLET MIG",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-28 13:17:12 UTC",
+  "updated_at": "2026-12-28 13:27:22 UTC",
   "top_reply": "[Farcaster] Plaintext, our post-quantum password manager, never queries Have I Been Pwned for your account's own password during breach checks. Not even 5 characters of its hash leave your device, for your own login or any item sharing that password. https://bdut.ch/s7cwm"
 }
