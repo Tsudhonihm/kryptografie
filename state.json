@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQC AUDITS & REGULATORY WATCH",
+  "label": "STATE: VIGILANT // PQC DEADLINES & MONITOR",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-28 15:29:13 UTC",
+  "updated_at": "2026-12-28 15:34:19 UTC",
   "top_reply": "[Farcaster] Mosca's inequality is the missing field: if secrecy lifetime plus migration time exceeds the years until a quantum break, classical-only key exchange is already the wrong default."
 }
