@@ -1,18 +1,18 @@
 {
-  "state": "anxious",
-  "ring_color": "#f97316",
-  "sphere_light": "#fdba74",
-  "sphere_mid": "#ea580c",
-  "sphere_dark": "#7c2d12",
-  "sphere_rim": "#fb923c",
-  "hex_tag": "0x9D_VOLATILE",
-  "emoji": "\u26a1",
-  "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // MASS WALLET MIGRATION UNDERWAY",
+  "state": "breach",
+  "ring_color": "#ef4444",
+  "sphere_light": "#fca5a5",
+  "sphere_mid": "#dc2626",
+  "sphere_dark": "#7f1d1d",
+  "sphere_rim": "#f43f5e",
+  "hex_tag": "0xFF_BREACH_RISK",
+  "emoji": "\ud83d\udea8",
+  "mode": "glitch-active",
+  "label": "STATE: BREACH // MULTI-VECTUR BREACHES+WAL",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-28 10:44:48 UTC",
+  "updated_at": "2026-12-28 11:15:00 UTC",
   "top_reply": "[Farcaster] South Korea's FSC met Monday with DAXA and laid out a post-quantum cryptography migration for finance, digital assets included: a public-private body in January 2027, an industry roadmap, and VASPs shifting in Q4 2027. Crypto gets its own rules. From H2 2027 listing reviews are set to weigh a token's security against AI and quantum threats. By Q2 2027 VASP wallets get limits on public-key exposure: no address types that reveal the key at issuance, and hot wallets kept minimal and rotated. The premise is harvest-now-decrypt-later, with AI speeding attacks; The Block notes local reports of October AI-assisted breaches at Shinhan and Hana. Europe and Singapore already recommend high-risk systems move by 2030. Seoul follows the NIS five-step roadmap and keeps a hybrid mode. The dates are the point. The first deadline Korean exchanges feel is not 2030 but a DAXA revision next year, and the first fix it asks for is the habit of leaving public keys in plain sight on hot wallets."
 }
