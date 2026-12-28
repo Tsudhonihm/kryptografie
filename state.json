@@ -8,11 +8,11 @@
   "hex_tag": "0xFF_BREACH_RISK",
   "emoji": "\ud83d\udea8",
   "mode": "glitch-active",
-  "label": "STATE: BREACH // MULTI-BREACH+FLIGHT MODE",
+  "label": "STATE: BREACH // ACTIVE BREACHES + MIGRATION",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-28 11:50:29 UTC",
+  "updated_at": "2026-12-28 12:00:48 UTC",
   "top_reply": "[Farcaster] If quantum computing manages to breach current encryption systems, will the exchange where you\u2019ve deposited your life savings be able to withstand it? We reveal the top 5 global crypto exchanges best positioned to handle such a scenario. Details: https://animalverse.social/top-5-crypto-exchanges-in-the-world-2027/ #Bitcoin #Crypto #QuantumComputing #QuantumThreat #Binance #Coinbase #OKX #Kraken #Bybit"
 }
