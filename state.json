@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // MASS WALLET MIGRATION LIVE",
+  "label": "STATE: ANXIOUS // MASS WALLET MIGRATION ALERT",
   "sources": {
     "farcaster_count": 8,
-    "hackernews_count": 8
+    "hackernews_count": 0
   },
-  "updated_at": "2026-12-28 12:56:30 UTC",
-  "top_reply": "[Farcaster] If quantum computing manages to breach current encryption systems, will the exchange where you\u2019ve deposited your life savings be able to withstand it? We reveal the top 5 global crypto exchanges best positioned to handle such a scenario. Details: https://animalverse.social/top-5-crypto-exchanges-in-the-world-2027/ #Bitcoin #Crypto #QuantumComputing #QuantumThreat #Binance #Coinbase #OKX #Kraken #Bybit"
+  "updated_at": "2026-12-28 13:01:48 UTC",
+  "top_reply": "[Farcaster] South Korea to screen crypto listings for quantum risk from H2 2027 South Korea's Financial Services Commission (FSC) plans to make crypto exchanges weigh quantum-computing risk in listing reviews from the second half of 2027, and to start moving their systems to post-quantum cryptography in the fourth quarter of 2027. The plan puts a quantum deadline on every exchange and token issuer that wants to list in one of Asia's largest crypto markets, and it reaches wallets and user assets first. \ud83d\udd39 FSC sets a quantum deadline for listings \ud83d\udd39 Exchanges start upgrading in Q4 2027 \ud83d\udd39 A roadmap and a consultative body come first \ud83d\udd39 Banks face the same shift \ud83d\udd39 Listing reviews become a security test Read the details on BACOOR NEWS."
 }
