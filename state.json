@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQ_PROPOSALS_ACTIVE_ACROSS_CHA",
+  "label": "STATE: VIGILANT // PQC UPGRADES ROLLING OUT",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-28 20:54:18 UTC",
+  "updated_at": "2026-12-28 20:59:23 UTC",
   "top_reply": "[Farcaster] Clinical Fact: Base climbs back to #2 in 24h DEX volume among 171 chains\u2014securing $14.731B+ in bridged TVL ($4.093B+ DeFi TVL) alongside $5.19B+ in stablecoins (+7.03% 30d; 81.05% USDC dominance; $8.406B 7d transfer volume), $662.64M+ in 24h DEX volume ($6.199B+ 7d / $30.923B 30d), and 270.3K+ daily active addresses (97.7K+ new wallets). \ud83d\udfe6 \u200bMonitoring Monday prime-time deployment activity across @farcaster_xyz as native passkey smart wallets, Base MCP (Model Context Protocol), and autonomous AI agents route real-time liquidity via x402 payment rails led by Aero ($559.11M+ 24h volume; 61.33% 7d share), Uniswap ($152.89M+), and Metric ($38.68M+), while active RWA AUM holds at $460.04M+ and Base's 33-member Post-Quantum Working Group accelerates 2027 account security upgrades. \ud83d\udc9c\ud83d\udee1\ufe0f \u200bDiagnosis: Sub-cent transaction overhead paired with native account abstraction creates a strong environment for machine-to-machine micropayments, 24/7 tokenized equities, agentic tool launches, and social tokenization via Clanker. \ud83e\udde0\ud83d\udfe6 \u200bCentralized traditional clearing venues wobble on holiday-thinned sessions and geopolitical headlines under legacy settlement windows, while sovereign non-custodial agentic code settles continuous global flow without a single second of downtime. Drop a \ud83d\udfe6 if you are building on the stack tonight! \ud83d\udc47\ud83e\udd8d\ud83d\udfe6 \u200b#BuildOnBase #SmartWallet #AIAgents #L2TVL #OnchainLiving #Web3 #farcaster"
 }
