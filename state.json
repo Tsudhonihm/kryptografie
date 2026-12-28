@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ MIGRATION ACCELERATING",
+  "label": "STATE: ANXIOUS // PQ MIGRATION TALK RAMPING",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-28 17:26:01 UTC",
+  "updated_at": "2026-12-28 18:06:28 UTC",
   "top_reply": "[Farcaster] The Bitcoin Security Consortium now supports \"the plan to prioritize availability of post-quantum signatures in Bitcoin.\" \ud83d\udc40 \"Members will help fund, review, and test these proposals, while respecting the independence of Bitcoin contributors\" \ud83d\udc4f"
 }
