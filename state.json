@@ -1,18 +1,18 @@
 {
-  "state": "fortified",
-  "ring_color": "#a855f7",
-  "sphere_light": "#e9d5ff",
-  "sphere_mid": "#7e22ce",
-  "sphere_dark": "#3b0764",
-  "sphere_rim": "#c084fc",
-  "hex_tag": "0x1A_FORTIFIED",
-  "emoji": "\ud83d\udd2e",
-  "mode": "none",
-  "label": "STATE: FORTIFIED // PQ CRYPTO UPGRADES LIVE",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // PQ MIGRATION ACCELERATING",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-28 16:55:35 UTC",
-  "top_reply": "[Farcaster] Lido contributors propose post-quantum validator keys for Core Staking, freezing operator onboarding and key uploads, needing a DAO vote Lido contributors say the plan would pause new operators and key uploads in both community staking modules while stETH holders would not need to act. https://ethernews.org/story/lido-contributors-propose-a-post-quantum-plan-for-9e40bf3579?utm_source=farcaster&utm_medium=social&utm_campaign=story"
+  "updated_at": "2026-12-28 17:26:01 UTC",
+  "top_reply": "[Farcaster] The Bitcoin Security Consortium now supports \"the plan to prioritize availability of post-quantum signatures in Bitcoin.\" \ud83d\udc40 \"Members will help fund, review, and test these proposals, while respecting the independence of Bitcoin contributors\" \ud83d\udc4f"
 }
