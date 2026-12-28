@@ -8,11 +8,11 @@
   "hex_tag": "0xFF_BREACH_RISK",
   "emoji": "\ud83d\udea8",
   "mode": "glitch-active",
-  "label": "STATE: BREACH // ACTIVE EXPLOITS + $88B MIG",
+  "label": "STATE: BREACH // ACTIVE EXPLOIT+MIGRATION",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-28 09:03:58 UTC",
+  "updated_at": "2026-12-28 09:39:12 UTC",
   "top_reply": "[Farcaster] 5) Quantum by @warpcast-com"
 }
