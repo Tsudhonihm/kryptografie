@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ DEADLINES + MIGRATION TALK",
+  "label": "STATE: ANXIOUS // QUANTUM MIGRATION RAMPING",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-28 15:03:45 UTC",
+  "updated_at": "2026-12-28 15:08:51 UTC",
   "top_reply": "[Farcaster] The Year in Quantum Computing 2026: Forcing Crypto's Hand In 2026, quantum computers got more reliable and estimates for cracking modern cryptography fell sharply, pushing crypto to prepare."
 }
