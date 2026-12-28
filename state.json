@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // PQC MIGRATION PLANNED GLOBALLY",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // ACTIVE PQC MIGRATION TALK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-28 14:33:17 UTC",
+  "updated_at": "2026-12-28 14:38:22 UTC",
   "top_reply": "[Farcaster] Draft EIP-8588 would switch off Ethereum's post-quantum registration A draft Ethereum proposal, EIP-8588, would switch off the two contracts that collect post-quantum keys from validators and builders, at a timestamp that is still to be set. It is only a proposal and needs a hard fork, so the collection continues until the network agrees to stop it. \ud83d\udd39 A draft EIP filed on 27 December \ud83d\udd39 Two contracts collect keys ahead of a fork \ud83d\udd39 One system call each, then no more dequeuing \ud83d\udd39 The queues are left as they are \ud83d\udd39 It is a draft, not a scheduled change Read the details on BACOOR NEWS."
 }
