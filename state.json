@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // BTC MIGRATION TO PQC ACCEL",
+  "label": "STATE: ANXIOUS // BTC WALLET MIGRATION ACCEL",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-28 01:57:23 UTC",
+  "updated_at": "2026-12-28 02:07:33 UTC",
   "top_reply": "[Farcaster] Open System Categorical Quantum Semantics in Natural Language Processing https://arxiv.org/pdf/1502.00831"
 }
