@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // PQ UPGRADES ACROSS STACK",
+  "state": "conflict",
+  "ring_color": "#f59e0b",
+  "sphere_light": "#fde047",
+  "sphere_mid": "#d97706",
+  "sphere_dark": "#78350f",
+  "sphere_rim": "#f59e0b",
+  "hex_tag": "0x7C_CONFLICT",
+  "emoji": "\ud83e\uddd0",
+  "mode": "conflict-active",
+  "label": "STATE: CONFLICT // PQC RUSH VS SKEPTICISM",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-28 23:56:37 UTC",
+  "updated_at": "2026-12-29 00:01:56 UTC",
   "top_reply": "[Farcaster] An approval panel inside the wallet instead of in ten dapps. One screen across chains: every live allowance, what each spender can actually move, expiry where the token supports it, revoke-all in one batch. Butter Network's $3.2M on Dec 24 came out of approvals people granted once and forgot, no new signature needed; CryptoSlate's read of EIP-7851 this week says even a post-quantum key rotation at the same address leaves Dai allowances live unless they are cleared. The pieces exist in revoke sites and explorer tabs; the missing product is the habit living where the keys live."
 }
