@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ migration talk active",
+  "label": "STATE: ANXIOUS // PQ MIGRATION TALK ACTIVE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-29 09:05:10 UTC",
+  "updated_at": "2026-12-29 09:10:15 UTC",
   "top_reply": "[Farcaster] Ethereum is rehearsing for a quantum future that has not arrived yet. Its new test network ran 45,216 validators, quietly preparing stronger keys for tomorrow."
 }
