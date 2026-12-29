@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ WALLET MIGRATION ACTIVE",
+  "label": "STATE: ANXIOUS // ACTIVE PQC MIGRATION TALK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-29 05:53:33 UTC",
+  "updated_at": "2026-12-29 06:13:50 UTC",
   "top_reply": "[Farcaster] \"There's a 1 time action that is necessary for every single account on Ethereum to say these are my PQAI (post quantum AI) credentials.\" - Ansgar, Executive director of ETH Labs This is the first time in Ethereum and most of crypto's history that individuals will need to upgrade their accounts once the ecosystem has coordinated the PQAI migration plan. It's a great time to use a @safe with all of these account changes \u2022 Multiple signers for redundancy \u2022 An issue with 1 account reduces risk of process interruption, loss of funds, etc. @walletbeat is going to be an essential tool \u2022 It's exciting to see all of the new PQAI device accounts launch \u2022 It'll be important to follow developments on the software account side too https://www.youtube.com/watch?v=5kErRoWt6G0&t=2288s"
 }
