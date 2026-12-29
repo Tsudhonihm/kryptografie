@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // PQ MIGRATIONS ACCELERATING",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // ACTIVE PQ MIGRATION LIVE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-29 13:58:20 UTC",
+  "updated_at": "2026-12-29 14:08:32 UTC",
   "top_reply": "[Farcaster] Ethereum pauses automatic attester slashings on January 7 Ethereum mainnet will pause automatic attester slashings at 06:27:35 UTC on January 7, 2027, under EIP-8560, a temporary soft fork while the network moves to post-quantum signatures. Validators must update their beacon node and validator client before then, and the rule only holds if validators with a majority of staked ether (ETH) enforce it. \ud83d\udd39 EIP-8560 rejects blocks with attester slashings \ud83d\udd39 One forged proof could slash 131,072 validators \ud83d\udd39 Proposer slashings and finality thresholds stay \ud83d\udd39 Node operators must update both clients \ud83d\udd39 The pause removes a deterrent, not the finality rule Read the details on BACOOR NEWS."
 }
