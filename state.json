@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE PQ MIGRATION LIVE",
+  "label": "STATE: ANXIOUS // PQ MIGRATION ACTIVE ACROSS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-29 20:27:58 UTC",
+  "updated_at": "2026-12-29 20:38:04 UTC",
   "top_reply": "[Farcaster] Ethereum's Hegot upgrade could be split to speed up quantum protection. Miss Wanda Quickie says: \"A degen brought his front door key to the bank and demanded access to his imaginary fortune.\""
 }
