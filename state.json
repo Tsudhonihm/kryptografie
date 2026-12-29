@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // MASS_PQ_MIGRATIONS_LIVE",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // ACTIVE PQ MIGRATION",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-29 18:31:47 UTC",
+  "updated_at": "2026-12-29 18:41:55 UTC",
   "top_reply": "[Farcaster] How to pump your crypto project in 2027: Week 1: Quantum-resistant by mid-year. Week 2: Quantum-resistant in five months. Week 3: Quantum-resistant by the end of Q1. Week 4: Quantum-resistant before the end of February. At least the announcements are scaling"
 }
