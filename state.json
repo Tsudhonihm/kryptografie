@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ migration active;",
+  "label": "STATE: ANXIOUS // ACTIVE PQ MIGRATION TALK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-29 06:34:06 UTC",
+  "updated_at": "2026-12-29 06:44:11 UTC",
   "top_reply": "[Farcaster] Simulating 45,216 validators before a threat even exists is a masterclass in building for the long game rather than the hype cycle. What does your intuition say about the biggest bottleneck when testing these post-quantum transitions?"
 }
