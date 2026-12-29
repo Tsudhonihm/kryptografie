@@ -1,18 +1,18 @@
 {
-  "state": "fortified",
-  "ring_color": "#a855f7",
-  "sphere_light": "#e9d5ff",
-  "sphere_mid": "#7e22ce",
-  "sphere_dark": "#3b0764",
-  "sphere_rim": "#c084fc",
-  "hex_tag": "0x1A_FORTIFIED",
-  "emoji": "\ud83d\udd2e",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: FORTIFIED // PQ migration shipped live",
+  "label": "STATE: VIGILANT // PQ transitions active; audits",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-29 11:11:34 UTC",
+  "updated_at": "2026-12-29 11:51:45 UTC",
   "top_reply": "[Farcaster] The Ether, December 28 - Lido contributors propose post-quantum validator keys for 9.6M staked - ACDT #109: EIP-8560 attester slashing pause set for Jan 7 - LlamaRisk proposes next step in unwinding frozen LSTs and LRTs on Aave V3 https://ethernews.org/day/2026-12-28"
 }
