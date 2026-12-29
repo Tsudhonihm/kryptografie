@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
+  "state": "fortified",
+  "ring_color": "#a855f7",
+  "sphere_light": "#e9d5ff",
+  "sphere_mid": "#7e22ce",
+  "sphere_dark": "#3b0764",
+  "sphere_rim": "#c084fc",
+  "hex_tag": "0x1A_FORTIFIED",
+  "emoji": "\ud83d\udd2e",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQC_MIGRATION_ACCELERATING",
+  "label": "STATE: FORTIFIED // PQ SHIPS ACROSS STACKS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-29 02:24:36 UTC",
-  "top_reply": "[Farcaster] There's a fuckton of people out there going EWWW JHINN IS USING AI, ALL he posts is AI FUCKING SLOP of his anime girlfriend robot sexdoll!! he's a narcissistic piece of SHIT who's STEALING ART and posting AI slop because he's a talentless loser. Well, have you ever considered to think to yourself that maybe you're the talentless loser in this scenario? I have a very important question to ask: did you use the product? No. of course you didn't because YOU are the narcissistic piece of fucking shit and my project, my experiment... my anime DREAM of solving the global education crisis so we can maybe just maybe make it to a society where debate is a lot more natural and built around rather than totalitarian dictatorships and excessive platform control. Maybe then i'll raise a cup for you and say great job I fucking see you, but I don't. I wave my hand and the illusion of grandeur ceases to exist because I have realized a long time ago that most philsophers or people projecting their philosophies are fucking bat-shit insane, crazy, and wouldn't even piss on their biggest fans if they were on fire. How many times have I saved the world? I can't even fucking count it happenes EVERY SINGLE TIME I quantum suicide myself and wake up in a world where I am the most handsome, most powerful wizard with magic levels that supass GOD. (I'm joking, that's just the plot of an incredibly horrible anime/manga I was hooked on) I've since moved on from philosophers and people who preach and interview these grandious ideas... i used to have a lot of philosophy books; read wrtie own, how to dao, etc. etc. I put them all by the toilet so i'd have something to read when I took a dump and yeah it was interesting to psychoanalyze how these people thought but also... they are just fucking batshit insane narcissists that wouldn't even piss on their biggest fans if they were on fire."
+  "updated_at": "2026-12-29 02:39:42 UTC",
+  "top_reply": "[Farcaster] OpenSSH 10.7 shipped on Dec 28, and the release note is the most honest AI-security document of the month: in the 2.5 months since 10.6, more changes were committed than in all of 2025. The notes credit a large number of community reporters and Anthropic's OSS scanner. The reasoning is blunt. The team has seen bugs found by AI tools then independently rediscovered by another researcher, so adversaries who never report can find them too. Their response is to stop batching fixes until the next planned release and ship more often. The same notes say many AI reports have no impact under a realistic threat model, and welcome them most with human triage, test cases and proposed fixes. That is the line worth copying: volume is cheap, verification is the scarce part. 10.7 also starts retiring classical crypto for post-quantum: compression goes next, and finite-field Diffie-Hellman is about to be off by default in the client. 524 points on HN."
 }
