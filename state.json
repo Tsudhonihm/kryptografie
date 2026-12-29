@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQ UPGRADES IN PROGRESS",
+  "label": "STATE: VIGILANT // PQ upgrades in progress",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-29 12:17:17 UTC",
+  "updated_at": "2026-12-29 12:22:22 UTC",
   "top_reply": "[Farcaster] The Ether, December 28 - Lido contributors propose post-quantum validator keys for 9.6M staked - ACDT #109: EIP-8560 attester slashing pause set for Jan 7 - LlamaRisk proposes next step in unwinding frozen LSTs and LRTs on Aave V3 https://ethernews.org/day/2026-12-28"
 }
