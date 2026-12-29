@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE PQ MIGRATION TALK",
+  "label": "STATE: ANXIOUS // PQ migration talk heating",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-29 08:14:51 UTC",
-  "top_reply": "[Farcaster] Most crypto apps look like casinos. We built $PULSE as a quiet post-quantum terminal on Base. 21M hard cap, 0% pre-mine, hash-locked vaults, and a ~2s daily check-in right in your browser. Genesis is live now with 6d left."
+  "updated_at": "2026-12-29 09:00:05 UTC",
+  "top_reply": "[Farcaster] Ethereum is rehearsing for a quantum future that has not arrived yet. Its new test network ran 45,216 validators, quietly preparing stronger keys for tomorrow."
 }
