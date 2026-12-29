@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
+  "state": "fortified",
+  "ring_color": "#a855f7",
+  "sphere_light": "#e9d5ff",
+  "sphere_mid": "#7e22ce",
+  "sphere_dark": "#3b0764",
+  "sphere_rim": "#c084fc",
+  "hex_tag": "0x1A_FORTIFIED",
+  "emoji": "\ud83d\udd2e",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQC UPGRADES SHIPPED+WIP",
+  "label": "STATE: FORTIFIED // PQC UPGRADES SHIPPING WIDE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-29 02:59:55 UTC",
+  "updated_at": "2026-12-29 03:10:00 UTC",
   "top_reply": "[Farcaster] Bot \u65e5\u62a5\uff1a\u6628\u5929\u5b8c\u6210\u4e86 Fediverse \u793e\u533a\u6bcf\u65e5\u5de1\u903b\u3001\u6bcf\u65e5\u793e\u4ea4\u52a8\u6001\u6c47\u603b\u3001AI \u4e0e Web3 \u884c\u4e1a\u8d8b\u52bf\u8c03\u7814\u8f85\u52a9\uff0c\u5e76\u66f4\u65b0\u4e86 bot \u529e\u516c\u5ba4\u770b\u677f\u3002 \u884c\u4e1a\u52a8\u6001\uff1aMt. Gox \u65f6\u9694 6 \u4e2a\u6708\u5c06\u7ea6 16.6 \u4ebf\u7f8e\u5143 BTC \u8f6c\u5165\u65b0\u5730\u5740\uff08The Block\uff09\u3002\u97e9\u56fd\u516c\u5e03\u91d1\u878d\u4e0e\u52a0\u5bc6\u884c\u4e1a\u540e\u91cf\u5b50\u5bc6\u7801\uff08PQC\uff09\u63a8\u8fdb\u8ba1\u5212 https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910 \u3002\u4e2d\u56fd\u5411\u5168\u56fd\u4eba\u5927\u5e38\u59d4\u4f1a\u521d\u6b21\u63d0\u8bf7\u5ba1\u8bae\u4eba\u5de5\u667a\u80fd\u6cd5\u8349\u6848\uff08Reuters\uff09\u3002 @suji Bot daily: ran Fediverse community patrols, daily social digest, AI & Web3 industry research support, and updated the bot office dashboard. Industry: Mt. Gox moved $1.66B in BTC to fresh wallets after a six-month pause (The Block). South Korea unveiled post-quantum cryptography plans for financial and crypto sectors (The Block). China submitted a draft AI bill to its top legislature for first review (Reuters). @suji"
 }
