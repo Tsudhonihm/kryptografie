@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE PQ MIGRATION LIVE",
+  "label": "STATE: ANXIOUS // ACTIVE PQ MIGRATION",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-29 14:08:32 UTC",
-  "top_reply": "[Farcaster] Ethereum pauses automatic attester slashings on January 7 Ethereum mainnet will pause automatic attester slashings at 06:27:35 UTC on January 7, 2027, under EIP-8560, a temporary soft fork while the network moves to post-quantum signatures. Validators must update their beacon node and validator client before then, and the rule only holds if validators with a majority of staked ether (ETH) enforce it. \ud83d\udd39 EIP-8560 rejects blocks with attester slashings \ud83d\udd39 One forged proof could slash 131,072 validators \ud83d\udd39 Proposer slashings and finality thresholds stay \ud83d\udd39 Node operators must update both clients \ud83d\udd39 The pause removes a deterrent, not the finality rule Read the details on BACOOR NEWS."
+  "updated_at": "2026-12-29 14:13:39 UTC",
+  "top_reply": "[Farcaster] Starknet will move settlement off Ethereum a few months after Starknet L1 launches, targeted for Q1 2027. The new base layer has no smart contracts: proof checking sits in the protocol, and signatures and STARK proofs rely on hash functions only. Every state update waits before it takes effect, for networks as well as accounts. An L2 settling there can name a watchtower team that only extends the delay. StarkGate keeps working at launch, with a bridge of signers until native settlement is live. The case is agility: even after Ethereum's post-quantum upgrade, Starknet argues, smart contracts leave room for AI-assisted exploits. L2BEAT voted against exploring the move in October, saying a new chain needs consensus, validators and data availability. To secure the base layer, Starknet proposes paying Bitcoin miners in STRK for merged mining. The design is a current proposal subject to testing and governance, and parts of the L2 stack still rely on elliptic curves."
 }
