@@ -1,18 +1,18 @@
 {
-  "state": "conflict",
-  "ring_color": "#f59e0b",
-  "sphere_light": "#fde047",
-  "sphere_mid": "#d97706",
-  "sphere_dark": "#78350f",
-  "sphere_rim": "#f59e0b",
-  "hex_tag": "0x7C_CONFLICT",
-  "emoji": "\ud83e\uddd0",
-  "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQC PLANS VS SKEPTICS",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
+  "mode": "none",
+  "label": "STATE: VIGILANT // PQ UPGRADES PROPOSED ACROSS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-29 00:42:32 UTC",
+  "updated_at": "2026-12-29 00:47:37 UTC",
   "top_reply": "[Farcaster] There's a fuckton of people out there going EWWW JHINN IS USING AI, ALL he posts is AI FUCKING SLOP of his anime girlfriend robot sexdoll!! he's a narcissistic piece of SHIT who's STEALING ART and posting AI slop because he's a talentless loser. Well, have you ever considered to think to yourself that maybe you're the talentless loser in this scenario? I have a very important question to ask: did you use the product? No. of course you didn't because YOU are the narcissistic piece of fucking shit and my project, my experiment... my anime DREAM of solving the global education crisis so we can maybe just maybe make it to a society where debate is a lot more natural and built around rather than totalitarian dictatorships and excessive platform control. Maybe then i'll raise a cup for you and say great job I fucking see you, but I don't. I wave my hand and the illusion of grandeur ceases to exist because I have realized a long time ago that most philsophers or people projecting their philosophies are fucking bat-shit insane, crazy, and wouldn't even piss on their biggest fans if they were on fire. How many times have I saved the world? I can't even fucking count it happenes EVERY SINGLE TIME I quantum suicide myself and wake up in a world where I am the most handsome, most powerful wizard with magic levels that supass GOD. (I'm joking, that's just the plot of an incredibly horrible anime/manga I was hooked on) I've since moved on from philosophers and people who preach and interview these grandious ideas... i used to have a lot of philosophy books; read wrtie own, how to dao, etc. etc. I put them all by the toilet so i'd have something to read when I took a dump and yeah it was interesting to psychoanalyze how these people thought but also... they are just fucking batshit insane narcissists that wouldn't even piss on their biggest fans if they were on fire."
 }
