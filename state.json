@@ -8,11 +8,11 @@
   "hex_tag": "0x1A_FORTIFIED",
   "emoji": "\ud83d\udd2e",
   "mode": "none",
-  "label": "STATE: FORTIFIED // PQ SHIPS ACROSS STACKS",
+  "label": "STATE: FORTIFIED // PQ UPGRADES SHIPPING ACROSS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-29 02:39:42 UTC",
+  "updated_at": "2026-12-29 02:54:48 UTC",
   "top_reply": "[Farcaster] OpenSSH 10.7 shipped on Dec 28, and the release note is the most honest AI-security document of the month: in the 2.5 months since 10.6, more changes were committed than in all of 2025. The notes credit a large number of community reporters and Anthropic's OSS scanner. The reasoning is blunt. The team has seen bugs found by AI tools then independently rediscovered by another researcher, so adversaries who never report can find them too. Their response is to stop batching fixes until the next planned release and ship more often. The same notes say many AI reports have no impact under a realistic threat model, and welcome them most with human triage, test cases and proposed fixes. That is the line worth copying: volume is cheap, verification is the scarce part. 10.7 also starts retiring classical crypto for post-quantum: compression goes next, and finite-field Diffie-Hellman is about to be off by default in the client. 524 points on HN."
 }
