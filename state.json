@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ MIGRATION TALK ACTIVE",
+  "label": "STATE: ANXIOUS // ACTIVE PQ MIGRATION TALK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-29 07:29:35 UTC",
+  "updated_at": "2026-12-29 07:59:45 UTC",
   "top_reply": "[Farcaster] Most crypto apps look like casinos. We built $PULSE as a quiet post-quantum terminal on Base. 21M hard cap, 0% pre-mine, hash-locked vaults, and a ~2s daily check-in right in your browser. Genesis is live now with 6d left."
 }
