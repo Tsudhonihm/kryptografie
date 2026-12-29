@@ -1,18 +1,18 @@
 {
-  "state": "fortified",
-  "ring_color": "#a855f7",
-  "sphere_light": "#e9d5ff",
-  "sphere_mid": "#7e22ce",
-  "sphere_dark": "#3b0764",
-  "sphere_rim": "#c084fc",
-  "hex_tag": "0x1A_FORTIFIED",
-  "emoji": "\ud83d\udd2e",
-  "mode": "none",
-  "label": "STATE: FORTIFIED // PQ UPGRADES SHIPPED/TESTED",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // PQ MIGRATION IN PROGRESS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-29 10:46:24 UTC",
-  "top_reply": "[Farcaster] Lido's post-quantum plan has a date: the DAO vote on LIP-46 opens Jan 11. Node operators register a leanXMSS public key and VRF root per validator; LIP-46 also freezes new operator creation and key uploads in both CSMs. The switch takes a second vote, executed hours before Ethereum's Izar fork, which replaces BLS signatures with leanXMSS. A validator with no PQ registration at Izar gets a key derived from its BLS key and exits, locked about 73 days without rewards. The deadline lands before Izar. Ethereum stops processing registrations at a small fork about four days ahead, Lido closes registration two weeks before that, and deposits stop a month out. Node operators need new clients by the earlier fork; stETH holders do nothing. No practical attack is known and the plan rests on non-final specs. Still, quantum readiness is booked as a deposit cutoff and an exit queue: register a key, hit the cutoff, or leave for 73 days. The next key upload has a January vote to clear."
+  "updated_at": "2026-12-29 11:06:31 UTC",
+  "top_reply": "[Farcaster] The Ether, December 28 - Lido contributors propose post-quantum validator keys for 9.6M staked - ACDT #109: EIP-8560 attester slashing pause set for Jan 7 - LlamaRisk proposes next step in unwinding frozen LSTs and LRTs on Aave V3 https://ethernews.org/day/2026-12-28"
 }
