@@ -8,11 +8,11 @@
   "hex_tag": "0xFF_BREACH_RISK",
   "emoji": "\ud83d\udea8",
   "mode": "glitch-active",
-  "label": "STATE: BREACH // PQ MIGRATION EXPLOITED, ~$40M",
+  "label": "STATE: BREACH // PQ MIGRATION EXPLOITED",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-30 14:15:54 UTC",
-  "top_reply": "[Farcaster] The $9 billion came from operations, not arithmetic: hot wallets, deposit bugs, key leaks, none of it needing a broken curve. Quantum stays off the leaderboard because its bill arrives later, which is exactly why the P-521 and Bittensor work happens before the loss column. The expensive threats are still the boring ones."
+  "updated_at": "2026-12-30 14:20:58 UTC",
+  "top_reply": "[Farcaster] Saw this: Zcash co-founder aims to make privacy proofs quantum-resistant within weeks \ud83d\udd17 https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound \ud83d\udc40"
 }
