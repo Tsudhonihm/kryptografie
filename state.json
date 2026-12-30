@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // AGENCIES URGE FASTER PQC MIG",
+  "label": "STATE: ANXIOUS // AGENCIES URGE PQC MIGRAT",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-30 23:12:59 UTC",
-  "top_reply": "[Farcaster] US agencies urge faster crypto migration over AI findings Five US agencies called for an accelerated move to post-quantum cryptography and named four algorithm families to replace first, including the elliptic curves behind Bitcoin, Ethereum and Solana wallets. The statement sets no new deadline and says the threat is not immediate, but it puts wallet and protocol roadmaps on a faster clock. \ud83d\udd39 Five agencies name four algorithm families \ud83d\udd39 The list covers wallets and Ethereum validators \ud83d\udd39 AI labs found flaws in the math, not the software \ud83d\udd39 No new deadline, but NIST dates are already set \ud83d\udd39 Bitcoin's Waystone proposal already picks P-521 Read the details on BACOOR NEWS."
+  "updated_at": "2026-12-30 23:33:05 UTC",
+  "top_reply": "[Farcaster] bitcoin devs getting closer on the quantum upgrade thing, rough consensus in sight \ud83d\udc40"
 }
