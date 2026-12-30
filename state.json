@@ -13,6 +13,6 @@
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-30 13:19:53 UTC",
+  "updated_at": "2026-12-30 13:29:59 UTC",
   "top_reply": "[Farcaster] Bittensor is stuck at block 9,833,943 since 06:22 UTC. Five long-idle accounts sent about 229,000 TAO, near $39 million, before the stop, and the halt stranded 69,161 TAO in a receiving wallet. The team says the pause was deliberate while it investigates. Suspicion points at the post-quantum key migration: a holder swaps keys with a zero-knowledge proof instead of a signature from the old one. It went from pull request on Dec 5 to mainnet on Dec 11. A bot review flagged three high and five medium issues; the docs called it a prototype not ready to deploy. The proof checker was RISC Zero 3.1.0. On Dec 15 RISC Zero disclosed critical forgery flaws fixed in 3.2.0, yet seven runtime upgrades through Dec 29 still ran 3.1.0. Independent analysis says two accepted proofs made impossible claims. A signature can be refused; a valid proof cannot. Wrapped TAO fell from $175 to $40, then recovered to $119 against native TAO near $157. Upbit, Bithumb and Coinbase restricted TAO. No official cause yet."
 }
