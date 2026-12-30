@@ -11,23 +11,23 @@
     },
     {
       "trait_type": "Sentiment State",
-      "value": "Fortified"
+      "value": "Breach"
     },
     {
       "trait_type": "Mood Ring Hue",
-      "value": "Royal Violet"
+      "value": "Crimson Red"
     },
     {
       "trait_type": "Kinetic Mode",
-      "value": "None"
+      "value": "Glitch Active"
     },
     {
       "trait_type": "Hex Signature",
-      "value": "0x1A_FORTIFIED"
+      "value": "0xFF_BREACH_RISK"
     },
     {
       "trait_type": "Signal Emblem",
-      "value": "\ud83d\udd2e"
+      "value": "\ud83d\udea8"
     },
     {
       "trait_type": "Farcaster Signal",
