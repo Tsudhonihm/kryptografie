@@ -8,11 +8,11 @@
   "hex_tag": "0xFF_BREACH_RISK",
   "emoji": "\ud83d\udea8",
   "mode": "glitch-active",
-  "label": "STATE: BREACH // PQ_MIGRATION_EXPLOITED_40M",
+  "label": "STATE: BREACH // PQ MIGRATION EXPLOITED: $40M",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-30 14:05:45 UTC",
-  "top_reply": "[Farcaster] Crypto lost $9b in 2026 Quantum didn't even make the leaderboard"
+  "updated_at": "2026-12-30 14:10:50 UTC",
+  "top_reply": "[Farcaster] Ethereum Foundation researcher Antonio Sanso posted a Dec 30 update on Project ManhattAIn. By the team's current estimate its elliptic-curve attack clearly beats Pollard's rho on P-521, with memory below time, and may beat it on P-256 after more work. The slope is steep. A Tsinghua preprint this month claimed an L[1/2] method built largely with Codex. By Dec 17 Sanso's group was at L[1/2, 2], crossover near 2,100-bit curves and roughly 2^391 work for a 256-bit key. Thirteen days later the hidden constant has dropped a lot. Nothing breaks in practice. The algorithm is unpublished, the Lean 4 proof meant to let outsiders verify the claim without seeing it is unfinished, and the authors admit they underestimated the difficulty and overestimated the help frontier labs would give. But P-521 is the curve Bitcoin's Waystone proposal leans on for its post-quantum path. A claim that a standard curve is weakening, with no checkable proof attached, asks everyone else to price a risk they cannot audit."
 }
