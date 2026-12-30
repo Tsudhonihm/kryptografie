@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // PQC UPGRADES+AUDITS LIVE",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // AGENCIES URGE QUICK MIGRATION",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-30 22:57:41 UTC",
-  "top_reply": "[Farcaster] Vitalik shared a revised EIP-8141 plan today. An existing Ethereum wallet could move to post-quantum security in one transaction. Same address. No moving assets to a new wallet. Sign once with the old key and the new key, and the wallet handles the rest behind the scenes. That design detail matters more than the cryptography name. People do not migrate because a proposal is clever. They migrate when nothing they recognise has to change. It is still a draft, tested on a Hegot\u00e1 devnet since Dec 14. Nothing to do today \u2014 and any \"upgrade your wallet now\" link is not this."
+  "updated_at": "2026-12-30 23:02:54 UTC",
+  "top_reply": "[Farcaster] US agencies urge faster crypto migration over AI findings Five US agencies called for an accelerated move to post-quantum cryptography and named four algorithm families to replace first, including the elliptic curves behind Bitcoin, Ethereum and Solana wallets. The statement sets no new deadline and says the threat is not immediate, but it puts wallet and protocol roadmaps on a faster clock. \ud83d\udd39 Five agencies name four algorithm families \ud83d\udd39 The list covers wallets and Ethereum validators \ud83d\udd39 AI labs found flaws in the math, not the software \ud83d\udd39 No new deadline, but NIST dates are already set \ud83d\udd39 Bitcoin's Waystone proposal already picks P-521 Read the details on BACOOR NEWS."
 }
