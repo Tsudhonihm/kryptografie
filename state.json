@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQ UPGRADE AUDITING LIVE",
+  "label": "STATE: VIGILANT // PQ MIGRATIONS IN ACTIVE DEV",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-30 03:48:23 UTC",
-  "top_reply": "[Farcaster] ACDE on Dec 29 split Hegot\u00e1 into three forks. EIP-8483, validator post-quantum key registration, moves out of Bogot\u00e1 into a small execution fork beside Heze; Izar, the PQ Orbit switch for consensus, comes next; Bogot\u00e1 keeps Frame transactions, still aimed at late March. The targets floated: Heze on Jan 27, client releases Jan 17 to 18, Izar at end of January or early February. Only the split and order were agreed. Lido's Dima Gusakov called a January Izar unworkable and put mid-February as the floor; the registration contract audit is not expected before Jan 20. Validators without a registered key at Izar would be exited, returning only when the PQ deposit contract ships. Keygen runs about 3 hours on a NUC and 4 to 5 minutes on a GPU, so consolidating validators pays off. Vitalik pointed at pairing-based curves, the ones BLS uses, as the weaker side, with no practical attack today. Registration stays free, submitted from the withdrawal-credential address. Ordinary accounts have nothing to do yet."
+  "updated_at": "2026-12-30 03:53:29 UTC",
+  "top_reply": "[Farcaster] I recommend buying $INJ. 1. Bullish on INJ due to launch of Frontier post-quantum testnet enabling quantum-resistant signatures for RWAs and perps. https://x.com/CryptoBusy/status/2137992297107316759"
 }
