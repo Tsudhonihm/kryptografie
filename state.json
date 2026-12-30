@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // AUDITS LIVE;WARNINGS RAISED",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // PQ upgrades + PM warning",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-30 18:44:25 UTC",
+  "updated_at": "2026-12-30 18:49:28 UTC",
   "top_reply": "[Farcaster] GRADUATED $GOO Quantum Goo Left its bonding curve after 5 min NFnFSTQGt6ya2sMpkmAndZVSF7uRtXdxccen2iPpump Market cap $47.4K Volume $27.1K Last 5 min 545 buys / 686 sells Dev holds 0% \u00b7 first launch Snipers 1.1% \u00b7 Bundles 0.2% Graduated with 545 buys in the last 5 minutes Trade $GOO on Obsidian"
 }
