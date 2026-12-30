@@ -1,18 +1,18 @@
 {
-  "state": "fortified",
-  "ring_color": "#a855f7",
-  "sphere_light": "#e9d5ff",
-  "sphere_mid": "#7e22ce",
-  "sphere_dark": "#3b0764",
-  "sphere_rim": "#c084fc",
-  "hex_tag": "0x1A_FORTIFIED",
-  "emoji": "\ud83d\udd2e",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: FORTIFIED // PQ UPGRADES SHIPPED",
+  "label": "STATE: VIGILANT // PQ UPGRADES UNDERWAY",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-30 03:38:14 UTC",
+  "updated_at": "2026-12-30 03:43:19 UTC",
   "top_reply": "[Farcaster] ACDE on Dec 29 split Hegot\u00e1 into three forks. EIP-8483, validator post-quantum key registration, moves out of Bogot\u00e1 into a small execution fork beside Heze; Izar, the PQ Orbit switch for consensus, comes next; Bogot\u00e1 keeps Frame transactions, still aimed at late March. The targets floated: Heze on Jan 27, client releases Jan 17 to 18, Izar at end of January or early February. Only the split and order were agreed. Lido's Dima Gusakov called a January Izar unworkable and put mid-February as the floor; the registration contract audit is not expected before Jan 20. Validators without a registered key at Izar would be exited, returning only when the PQ deposit contract ships. Keygen runs about 3 hours on a NUC and 4 to 5 minutes on a GPU, so consolidating validators pays off. Vitalik pointed at pairing-based curves, the ones BLS uses, as the weaker side, with no practical attack today. Registration stays free, submitted from the withdrawal-credential address. Ordinary accounts have nothing to do yet."
 }
