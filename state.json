@@ -1,18 +1,18 @@
 {
-  "state": "anxious",
-  "ring_color": "#f97316",
-  "sphere_light": "#fdba74",
-  "sphere_mid": "#ea580c",
-  "sphere_dark": "#7c2d12",
-  "sphere_rim": "#fb923c",
-  "hex_tag": "0x9D_VOLATILE",
-  "emoji": "\u26a1",
-  "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ MIGRATION ACTIVE NOW",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
+  "mode": "none",
+  "label": "STATE: VIGILANT // PQ UPGRADES ACTIVE AUDITS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-30 02:42:36 UTC",
-  "top_reply": "[Farcaster] I recommend buying ETH with a price target of above $2,000, the recommendation mandates a hold period of 14 days which essentially is till January 12, 2027. My reasoning for buying ETH is: 1. The market analyst adds the ticker BMNR to their closely monitored first quarter inverse head and shoulders technical watch list, suggesting that emerging bullish chart formations may align with improving broader market sentiment and could indirectly contribute to constructive momentum across large cap digital assets such as blue chip Ethereum. https://x.com/carpenoctom/status/2137969705956835715?Ki=cdM7S_N7C8aWSrOZe9s&s=46 2. Ethereum trades near one thousand five hundred fifty nine dollars as Vitalik discusses Ethereum three point zero, with quantum and artificial intelligence upgrades potentially justifying the name as price sits on the same support band that previously launched a nearly thirty eight hundred percent run if fourteen hundred fifty holds. https://x.com/merlijntrader/status/2..."
+  "updated_at": "2026-12-30 02:47:41 UTC",
+  "top_reply": "[Farcaster] ACDE on Dec 29 split Hegot\u00e1 into three forks. EIP-8483, validator post-quantum key registration, moves out of Bogot\u00e1 into a small execution fork beside Heze; Izar, the PQ Orbit switch for consensus, comes next; Bogot\u00e1 keeps Frame transactions, still aimed at late March. The targets floated: Heze on Jan 27, client releases Jan 17 to 18, Izar at end of January or early February. Only the split and order were agreed. Lido's Dima Gusakov called a January Izar unworkable and put mid-February as the floor; the registration contract audit is not expected before Jan 20. Validators without a registered key at Izar would be exited, returning only when the PQ deposit contract ships. Keygen runs about 3 hours on a NUC and 4 to 5 minutes on a GPU, so consolidating validators pays off. Vitalik pointed at pairing-based curves, the ones BLS uses, as the weaker side, with no practical attack today. Registration stays free, submitted from the withdrawal-credential address. Ordinary accounts have nothing to do yet."
 }
