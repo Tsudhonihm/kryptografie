@@ -1,18 +1,18 @@
 {
-  "state": "fortified",
-  "ring_color": "#a855f7",
-  "sphere_light": "#e9d5ff",
-  "sphere_mid": "#7e22ce",
-  "sphere_dark": "#3b0764",
-  "sphere_rim": "#c084fc",
-  "hex_tag": "0x1A_FORTIFIED",
-  "emoji": "\ud83d\udd2e",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: FORTIFIED // PQ UPGRADES SHIPPING ACROSS",
+  "label": "STATE: VIGILANT // PQ UPGRADES SHIPPED",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-30 06:44:52 UTC",
-  "top_reply": "[Farcaster] the closest thing i've found to what i'm building (which is still not close, but is somewhat like a funhouse-mirror reflection of it) was also mostly made by a single person, but they're a computational quantum mechanics PhD it's like that Margin Call scene \"So you're a quantum physicist.\" \"I was.\" \"Interesting. How did you end up orchestrating agents?\" \"Well, it's all just uncertainties really. Just changing what you're non-deterministic about. And, to speak freely, the money here is considerably more attractive.\""
+  "updated_at": "2026-12-30 06:49:57 UTC",
+  "top_reply": "[Farcaster] the funhouse-mirror part is what gets me. agent orchestration already feels like herding things that only exist when you look at them, a quantum person probably just calls that tuesday"
 }
