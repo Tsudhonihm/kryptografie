@@ -8,11 +8,11 @@
   "hex_tag": "0xFF_BREACH_RISK",
   "emoji": "\ud83d\udea8",
   "mode": "glitch-active",
-  "label": "STATE: BREACH // BitTensor $40M EXPLOIT",
+  "label": "STATE: BREACH // $40M DRAINED PQ EXPLOIT",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-30 10:18:10 UTC",
+  "updated_at": "2026-12-30 10:33:19 UTC",
   "top_reply": "[Farcaster] Wallets on the BitTensor have been drained of nearly $40 million. BitTensor had introduced a feature `migrate_with_commitment` designed to make wallets \"quantum-resistant\". An attacker targeted this post-quantum migration mechanism, which allows a wallet to swap its keys by providing a zero-knowledge (ZK) proof instead of the owner\u2019s signature. The attacker linked the same new key to all five affected wallets, effectively disabling the original owners' keys. This scenario highlights a major risk associated with post-quantum migration: while such measures may provide protection against quantum computers, they do not necessarily guard against AI-driven attacks that can be executed using classical computing hardware. This will be the major risk in the future: new addresses that haven\u2019t been battle-tested or that are otherwise always susceptible to the discovery of some new, unforeseen bug."
 }
