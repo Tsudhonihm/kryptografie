@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // US AGENCIES URGE MIGRATION",
+  "label": "STATE: ANXIOUS // PQC migration urgent, wallets",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-31 10:11:31 UTC",
-  "top_reply": "[Farcaster] 2\ufe0f\u20e30\ufe0f\u20e32\ufe0f\u20e37\ufe0f\u20e3I wanted to run a poll about 2026, but it seems DeBank has removed the feature (I\u2019m not sure if permanently or just for now). In any case, as the 4-year cycle teaches us, I believe 2027 will be a recovery year for Bitcoin and the crypto sector. We might even see speculative, wild pumps for Bitcoin and, more broadly, for chains that introduce quantum-related innovations! Keep farming, the worst (the bear market) is over! Where I am, there are still quite a few hours left until 2027 in any case, happy New Year to you all!"
+  "updated_at": "2026-12-31 10:36:36 UTC",
+  "top_reply": "[Farcaster] 2026 exposed the real vulnerability in Web3 and AI: not broken math, not quantum panic \u2014 just silence and blind trust. Teams chased hype while ignoring researchers, stalling on bug reports for months, and shipping black-box code nobody could verify."
 }
