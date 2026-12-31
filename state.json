@@ -1,18 +1,18 @@
 {
-  "state": "anxious",
-  "ring_color": "#f97316",
-  "sphere_light": "#fdba74",
-  "sphere_mid": "#ea580c",
-  "sphere_dark": "#7c2d12",
-  "sphere_rim": "#fb923c",
-  "hex_tag": "0x9D_VOLATILE",
-  "emoji": "\u26a1",
-  "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQC FLEE & MIGRATION MODE",
+  "state": "breach",
+  "ring_color": "#ef4444",
+  "sphere_light": "#fca5a5",
+  "sphere_mid": "#dc2626",
+  "sphere_dark": "#7f1d1d",
+  "sphere_rim": "#f43f5e",
+  "hex_tag": "0xFF_BREACH_RISK",
+  "emoji": "\ud83d\udea8",
+  "mode": "glitch-active",
+  "label": "STATE: BREACH // BN254 DECLARED COOKED; DRAKE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-31 18:48:26 UTC",
+  "updated_at": "2026-12-31 18:53:32 UTC",
   "top_reply": "[Farcaster] Looking back on 2026, so many unexpected things happened, most of them bad. This bear market feels longer and quieter than any of the previous ones. Devs, capital, and users are leaving. AI has eaten crypto\u2019s mindshare. Crypto is losing its greatest growth engine, the wealth effect. Even cryptography itself, the very foundation of crypto, is facing renewed scrutiny in the age of AI and quantum computing. Infinite tokens, finite liquidity. Most tokens trend toward zero, while cabals, rugs, and hackers drain whatever liquidity is left. And then there\u2019s Farcaster, where so many of us once invested so much time and energy. Oh, Farcaster. After all the twists and turns, it seems to have little to do with the crypto industry anymore. So what\u2019s left to be excited about? Here are five things I\u2019ll still be paying attention to in 2027. **1\ufe0f\u20e3 Financial infra for AI agents** #InferenceMarkets are one of the few bright spots in crypto right now, and arguably one of the few intersections of crypto and AI with actual PMF. Humans want private, permissionless access to inference. Agents may need it even more. As the number of agents grows, they\u2019ll need to discover services, purchase inference, hire other agents, and get paid themselves, all programmatically. Crypto will help build an open agent economy. **2\ufe0f\u20e3 The world comes onchain** Money and many other real-world assets will continue moving onchain. This remains one of the few areas where institutions and VCs are still doubling down. Public chains will host a growing share of the world\u2019s stablecoins, equities, bonds, commodities, and their derivatives. #RWAFi will extend lending, leverage, and liquidity provision to an entirely new universe of assets. **3\ufe0f\u20e3 Internet Capital Markets** Crypto remains arguably the most efficient way to issue and distribute assets globally. As AI gives rise to millions of OPCs, crypto could give them a way to raise capital, distribute ownership, and share profits with their earliest supporters. Perhaps the endgame is a world where tokens and shares represent identical ownership and economic rights and can be traded seamlessly onchain and offchain. **4\ufe0f\u20e3 The casino never sleeps** There\u2019s a reason so many devs keep building memecoin launchpads, perp DEXs, and prediction markets. The human appetite for speculation is eternal. Even RWAs had their memecoin moment last year on Robinhood Chain. Stock-paired memecoins brought additional trading activity and liquidity to tokenized stocks. A surprisingly productive side effect of speculation. I expect more creative forms of memecoins to emerge in 2027. The assets change. The games change. Crypto will always offer the wildest tools for speculation. **5\ufe0f\u20e3 Post-Quantum Cryptography** Quantum resistance is both a genuine engineering necessity and potentially one of the biggest speculative narratives of 2027. Major blockchains are already preparing for the transition. We may soon see a wave of post-quantum narratives. Crypto is finally taking cryptography seriously again. **Make cypherpunk great again.** I\u2019ll still be following the onchain ecosystem in 2027. And I\u2019m still optimistic about crypto. at its core, crypto comes down to one word. Permissionless. The freedom to hold and move money, issue assets, create markets, and participate in the global economy without asking anyone for permission. That\u2019s something traditional finance can never fully replicate. And something that may become even more precious in the age of AI acceleration."
 }
