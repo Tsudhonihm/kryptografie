@@ -1,18 +1,18 @@
 {
-  "state": "fortified",
-  "ring_color": "#a855f7",
-  "sphere_light": "#e9d5ff",
-  "sphere_mid": "#7e22ce",
-  "sphere_dark": "#3b0764",
-  "sphere_rim": "#c084fc",
-  "hex_tag": "0x1A_FORTIFIED",
-  "emoji": "\ud83d\udd2e",
-  "mode": "none",
-  "label": "STATE: FORTIFIED // PQ UPGRADES SHIPPING",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // $177M FLEEING PQ-VULN POOLS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-31 14:09:10 UTC",
-  "top_reply": "[Farcaster] Tangem may not be your first crypto wallet. But for sure, it will be your last one. Tangem combines the security you want (convenience, reliability, and adaptive usefulness) and the security you need (seedless, post-quantum ready, and keys that are truly offline and untouchable). Tangem sees things way before they come and emerge, and that's proven by the fact that they have never been hacked since it launched way back in 2017. And with big events jumping here and there across the space, you'll definitely need something that can catch up effortlessly, or better yet, already ready for them. And to be specific, that's Tangem."
+  "updated_at": "2026-12-31 14:14:14 UTC",
+  "top_reply": "[Farcaster] Justin Drake posted a personal warning on Dec 31: treat BN254 as cooked and evacuate Tornado Cash, RAILGUN and Privacy Pools. No Lean 4 proof, no PDF, just his word. The Dec 6 advisory already called the curve insecure to classical attackers. ETHBEAT counts $427.10M still in BN254 privacy pools at 14:09 UTC: $336.05M across 24 Tornado pools, $81.04M in RAILGUN, $7.62M and $1.52M in Privacy Pools v1 and v2. Since the advisory $373.58M left and $195.80M came in, a net $177.77M out; value secured is down 33.3% in 30 days. Exits are uneven because the contracts are. Tornado Cash and Privacy Pools v1 are immutable, so orderly withdrawal is the only lever, and Drake says v1 may stop new deposits soon. RAILGUN is moving to BLS12-381, too little too late in his words; 0xbow plans a second verifier for v2. Next is consensus: EIP-8560 pauses automatic attester slashings on Jan 7 at epoch 501248 while BLS waits for post-quantum signatures, and he names BLS12-381 as the next battle. leanPCS and leanVM get an eight-day foundation sprint."
 }
