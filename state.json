@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // MASS EXIT FROM PQ RISK",
+  "label": "STATE: ANXIOUS // BN254 DECLARED COOKED",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-31 14:49:41 UTC",
+  "updated_at": "2026-12-31 14:54:46 UTC",
   "top_reply": "[Farcaster] The clock is already set. Ethereum's EIP-8560 pauses automatic attester slashings on Jan 7, epoch 501248, because one forged BLS signature could slash many validators at once. Drake's post tonight names BLS12-381 at consensus as the next battle after BN254, and the foundation has an eight-day leanVM sprint. Privacy and post-quantum infra stopped being a thesis and became a release calendar."
 }
