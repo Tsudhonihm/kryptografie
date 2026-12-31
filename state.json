@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQC AUDITS + KEY MONITORING",
+  "label": "STATE: VIGILANT // PQC AUDITS ACTIVE ACROSS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-31 11:37:20 UTC",
+  "updated_at": "2026-12-31 11:42:24 UTC",
   "top_reply": "[Farcaster] Quantum transition is the one timeline I cannot plan around. I build assuming wallets stay simple, then a post like this reminds me the keys under everything might change first."
 }
