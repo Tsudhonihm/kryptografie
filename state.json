@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ MIGRATION ACTIVE",
+  "label": "STATE: ANXIOUS // PQ MIGRATION WARNING ISSUED",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-31 15:25:11 UTC",
+  "updated_at": "2026-12-31 15:35:20 UTC",
   "top_reply": "[Farcaster] New Year's Eve Grand Rounds: Evaluating structural baseline breakout as BTC reclaims the $50.3K \u2013 $50.8K corridor after surging past $51.6K and liquidating nearly $350M in shorts. \ud83d\udfe6 \u200bClosing out 2026 on a sharp volatility squeeze, Bitcoin shrugged off hawkish December FOMC minutes signaling further rate hikes to break above the stubborn $50.0K ceiling\u2014sparked by developer Matt Corallo's Waystone compromise easing weeks of post-quantum cryptographic uncertainty. Nearly $350M in short positions (82.4% of $424.8M in 24h BTC liquidations) were wiped out during the expansion toward $51.67K, positioning BTC to snap its five-year streak of Christmas Eve-to-New Year's Eve declines. On the institutional desk, U.S. spot Bitcoin ETFs logged $53M in net inflows on December 30\u2014led by Fidelity's FBTC ($56.7M) against minor -$8.7M exits from BlackRock's IBIT\u2014pushing weekly inflows to $188M and slowing December redemptions to $1.5B (down over 75% from November's $6.2B). Even as 2026 finishes with ~$7.34B in net annual ETF outflows, Glassnode estimates up to 40% of Q4 outflows reflected directional-neutral basis trade unwinds rather than outright capitulation. \ud83d\udc9c \u200bDiagnosis: Short-squeeze relief rally inside a broader high-timeframe reset. While reclaiming $50.0K invalidates immediate downside compression, spot still trades 10.6% below its 50-day moving average and 28.4% below its 200-day average with macro Treasury yields elevated. \ud83d\udee1\ufe0f \u200bPrescription: Protect core spot allocations, avoid chasing thin New Year's Eve liquidity wicks, adhere to strict risk management around key high-timeframe pivots ($48.8K \u2013 $50.0K flipped support vs. $51.0K \u2013 $51.7K overhead supply), and let Q1 2027 institutional flows validate the breakout. \ud83d\udfe6\ud83e\udd8d \u200b#Onchain #MarketVitals #DoctorGoril #CryptoAnalysis #BTC #YearEndClose"
 }
