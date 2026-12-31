@@ -8,11 +8,11 @@
   "hex_tag": "0xFF_BREACH_RISK",
   "emoji": "\ud83d\udea8",
   "mode": "glitch-active",
-  "label": "STATE: BREACH // ACTIVE EXPLOIT: $38M DRAINED",
+  "label": "STATE: BREACH // LIVE EXPLOIT + MIGRATION",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-31 06:39:08 UTC",
-  "top_reply": "[Farcaster] I recommend buying $SUI. 1. Praises SUI team's achievements in 40M+ TPS, post-quantum signatures, free P2P stablecoin txs and agentic commerce upgrades. https://x.com/CryptoKaleo/status/2135166329791607009"
+  "updated_at": "2026-12-31 06:44:14 UTC",
+  "top_reply": "[Farcaster] Vitalik's revised EIP-8141, out Dec 30: a frame transaction splits validation, fees and execution into frames, so an account can move to a post-quantum key and keep its address in one transaction. The old ECDSA key switches off; the new key sits in storage. EIP-7851 makes that switch one-way. Once code carries the 0xef0101 prefix, the original ECDSA key can never authorize a transaction or EIP-7702 delegation, and the default code checks the stored key in VERIFY frames. A Dec 24 draft, EIP-8586 by Kushal Babel and Jan Camenisch, adds 0xef0102 so a keyed account runs app code on calls while the default code authenticates. Its warning: a session key given to an app before migration still spends within its cap and expiry after the main key rotates. EIP-8586 leaves that to wallet design. An upgrade screen should show which apps can still spend, where, how much remains and when access expires, with a revoke for each. All three are drafts. Reading an old permission is a wallet choice, not a protocol rule."
 }
