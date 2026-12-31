@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // MASS WALLET EXODUS & WARNINGS",
+  "label": "STATE: ANXIOUS // FUNDS FLEEING BROKEN CURVES",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-31 16:26:06 UTC",
+  "updated_at": "2026-12-31 16:31:11 UTC",
   "top_reply": "[Farcaster] Lido proposal would let its Curated Module Committee reassign staked ETH from node operators that miss post-quantum requirements Lido, the largest staking service, may give a committee power to move stake away from operators who miss security requirements, and the authority would reach beyond the Izar upgrade. https://ethernews.org/story/lido-proposal-would-let-its-curated-module-committee-b02beb6e87?utm_source=farcaster&utm_medium=social&utm_campaign=story"
 }
