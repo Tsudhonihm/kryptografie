@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE MIGRATION: US AGENCIES",
+  "label": "STATE: ANXIOUS // AGENCIES URGE CRYPTO MIGR",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-31 09:35:54 UTC",
+  "updated_at": "2026-12-31 09:40:59 UTC",
   "top_reply": "[Farcaster] Vitalik outlines an updated plan to protect Ethereum accounts from quantum threats built around EIP-8141"
 }
