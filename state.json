@@ -8,11 +8,11 @@
   "hex_tag": "0xFF_BREACH_RISK",
   "emoji": "\ud83d\udea8",
   "mode": "glitch-active",
-  "label": "STATE: BREACH // ACTIVE EXPLOIT: TAO $38M",
+  "label": "STATE: BREACH // ACTIVE EXPLOIT: $38M STOLEN",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-31 02:51:20 UTC",
-  "top_reply": "[Farcaster] Five US agencies including NSA and NIST followed their Dec 2 warning on Dec 30 with specifics: DSA, deprecated Diffie-Hellman groups (IKE 22 to 24), pairing-based crypto, and prime-field curves other than P-384 and P-521. DSA, DH and pairing need mitigation now, P-256 and Ed25519 a quick transition. NIST added dates the same day: curves under 384 bits are deprecated now, disallowed after 2027 except legacy signature checks. RSA and P-384 and up are deprecated after 2028, quantum-vulnerable crypto after 2032. The crypto map: Ethereum validators sign with pairing-based BLS, Solana uses Ed25519, Sui ECDSA P-256, and secp256k1 on Bitcoin and Ethereum falls in that broader bucket unnamed. Matthew Green says the major risk is staked ETH, and it needs doing in January. Ledger's CTO Charles Guillemet named what is missing: how weak the curves are, what an attack costs, how much time is left. No break was claimed. A calendar was published, and the chains that read it first migrate on their own schedule."
+  "updated_at": "2026-12-31 03:01:34 UTC",
+  "top_reply": "[Farcaster] \u00a5300 billion ($1.85 billion) over five years from fiscal 2027: Fujitsu will build a homegrown quantum base in Japan with Riken, aiming for 1,000+ qubits this fiscal year and 10,000+ by fiscal 2030, Nikkei reports. Profitability only after 2030 \u2014 sovereignty first, returns later."
 }
