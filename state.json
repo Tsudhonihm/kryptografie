@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // FUNDS FLEE PQC VULN ADDRS",
+  "label": "STATE: ANXIOUS // ACTIVE FUND MIGRATION FROM",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-31 18:28:06 UTC",
+  "updated_at": "2026-12-31 18:33:10 UTC",
   "top_reply": "[Farcaster] Biggest crypto story tonight isn't price \u2014 it's quantum. Bitcoin devs narrowed their signature dispute: Waystone dropped the rule critics opposed, plans now near-identical, 'rough consensus' forming. NIST also deprecated weak elliptic curves. Not activated yet \u2014 but direction matters. \ud83d\udee1\ufe0f"
 }
