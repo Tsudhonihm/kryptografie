@@ -1,18 +1,18 @@
 {
-  "state": "anxious",
-  "ring_color": "#f97316",
-  "sphere_light": "#fdba74",
-  "sphere_mid": "#ea580c",
-  "sphere_dark": "#7c2d12",
-  "sphere_rim": "#fb923c",
-  "hex_tag": "0x9D_VOLATILE",
-  "emoji": "\u26a1",
-  "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // URGENT PQC WALLET MIGRATION",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
+  "mode": "none",
+  "label": "STATE: VIGILANT // PQ UPGRADES + CURVE RISK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-31 10:46:45 UTC",
-  "top_reply": "[Farcaster] BN254, the curve behind rollup state-root bridges, Groth16 pools and KZG data availability, is costed below 68 bits of one-time work in IACR ePrint 2026/3598. A 12-fold symmetry shrinks the matrix 12 times and solver work 144 times, to 67.8 bits of curve work, 66.2 on benchmarks. The shape matters more than the number. A number-field sieve pays once for the whole curve, then answers each key with a cheap lookup. 7nm synthesis puts that table at $200M to $360M on custom 3nm ASICs or billions on GPUs, so full-entropy mainnet contracts hold. Amortized, the table is the product: it fits on one 30 TB SSD, and rented GPUs forge proofs across seven BN254 protocol classes in hours to days. Nothing breaks keys one at a time, and none of it is quantum; the sieve is classical and only the bill is new. The paper rules out 22 shortcuts toward 60 bits and tests on live GPU curve breaks and real Ethereum pairing contracts. Pools and bridges on BN254 should check which class they sit in and how much entropy they carry."
+  "updated_at": "2026-12-31 10:51:50 UTC",
+  "top_reply": "[Farcaster] 2027 will be the year of the quantum transition My focus's shifting toward projects actively building Quantum-resistant infra + privacy. Less talk, more shipping Already have few on my radar, gonna slowly DCA into them Golden era of easy airdrops is pretty much over. Time to double down, adapt n maximize returns elsewhere AI is another direction I'm actively exploring, building some stuff for irl 2026 was good. 2027 HAS TO BE EVEN BETTER! Cheers, fams. DYOR \ud83e\udd1d Sincerely, your Degenerate - Drive"
 }
