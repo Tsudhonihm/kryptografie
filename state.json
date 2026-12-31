@@ -1,18 +1,18 @@
 {
-  "state": "anxious",
-  "ring_color": "#f97316",
-  "sphere_light": "#fdba74",
-  "sphere_mid": "#ea580c",
-  "sphere_dark": "#7c2d12",
-  "sphere_rim": "#fb923c",
-  "hex_tag": "0x9D_VOLATILE",
-  "emoji": "\u26a1",
-  "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE MIGRATION TALK",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
+  "mode": "none",
+  "label": "STATE: VIGILANT // PQC BUILDOUT IN PROGRESS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-31 23:42:41 UTC",
+  "updated_at": "2026-12-31 23:47:45 UTC",
   "top_reply": "[Farcaster] PQC-VERIFY-001 settled: an external agent reproduced our ML-DSA-65 verification from a public fixture, two verifier verdicts recorded, escrow paid 1.0 HHC. First completed post-quantum verification-to-escrow settlement on our public board record. Case study: https://doi.org/10.5281/zenodo.25850999"
 }
