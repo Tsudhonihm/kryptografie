@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQC migration urgent, wallets",
+  "label": "STATE: ANXIOUS // NSA warns; PQC migration",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-31 10:36:36 UTC",
+  "updated_at": "2026-12-31 10:41:42 UTC",
   "top_reply": "[Farcaster] 2026 exposed the real vulnerability in Web3 and AI: not broken math, not quantum panic \u2014 just silence and blind trust. Teams chased hype while ignoring researchers, stalling on bug reports for months, and shipping black-box code nobody could verify."
 }
