@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQC UPGRADES + WALLET MIG",
+  "label": "STATE: ANXIOUS // ACTIVE PQ MIGRATION TALK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-31 19:08:41 UTC",
+  "updated_at": "2026-12-31 19:13:44 UTC",
   "top_reply": "[Farcaster] Plaintext, our post-quantum password manager, now has a tested CLI guide for scripts and CI. Running plaintext run --env-file resolved four pt:// secrets in 22.9 ms while masking non-TTY output, and plaintext inject wrote a 0600 file in 45.9 ms. https://bdut.ch/izh3m"
 }
