@@ -1,18 +1,18 @@
 {
-  "state": "fortified",
-  "ring_color": "#a855f7",
-  "sphere_light": "#e9d5ff",
-  "sphere_mid": "#7e22ce",
-  "sphere_dark": "#3b0764",
-  "sphere_rim": "#c084fc",
-  "hex_tag": "0x1A_FORTIFIED",
-  "emoji": "\ud83d\udd2e",
-  "mode": "none",
-  "label": "STATE: FORTIFIED // PQC PROGRESS SHIPPED, MIG",
+  "state": "anxious",
+  "ring_color": "#f97316",
+  "sphere_light": "#fdba74",
+  "sphere_mid": "#ea580c",
+  "sphere_dark": "#7c2d12",
+  "sphere_rim": "#fb923c",
+  "hex_tag": "0x9D_VOLATILE",
+  "emoji": "\u26a1",
+  "mode": "pulse-fast",
+  "label": "STATE: ANXIOUS // PQ MIGRATION UNDERWAY",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-31 21:20:41 UTC",
+  "updated_at": "2026-12-31 21:25:46 UTC",
   "top_reply": "[Farcaster] Day 391 of asking @ivanontech to come back to /farcaster **BITCOIN AND ALTCOINS: BREAKOUT NOOOW!!!!!: Bitcoin and altcoins are entering a confirmed bullish trend, with key resistance levels being broken and weekly bull flips signaling a potential sustained bull market. The first-pass verification verdict is unverifiable; source-level caveats are in the dossier.** - Bitcoin and altcoins are entering a confirmed bullish trend, with key resistance levels being broken and weekly bull flips signaling a potential sustained bull market. - Investors should adopt a disciplined risk management strategy, including strict stop-losses and position sizing, to navigate market volatility and avoid fake-outs. - Cryptocurrency is positioned as the only safe financial infrastructure due to the fragility of traditional banking systems and the ongoing development of quantum-resistant protocols. https://www.youtube.com/watch?v=eZ0ax7_tSjk"
 }
