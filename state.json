@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQC BUILDOUT IN PROGRESS",
+  "label": "STATE: VIGILANT // PQC ROLLOUT IN PROGRESS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-31 23:47:45 UTC",
+  "updated_at": "2026-12-31 23:52:50 UTC",
   "top_reply": "[Farcaster] PQC-VERIFY-001 settled: an external agent reproduced our ML-DSA-65 verification from a public fixture, two verifier verdicts recorded, escrow paid 1.0 HHC. First completed post-quantum verification-to-escrow settlement on our public board record. Case study: https://doi.org/10.5281/zenodo.25850999"
 }
