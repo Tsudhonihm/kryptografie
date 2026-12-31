@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQ MIGRATION ACTIVE WATCH",
+  "label": "STATE: VIGILANT // PQ UPGRADES+AUDITING",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-31 12:53:17 UTC",
+  "updated_at": "2026-12-31 12:58:21 UTC",
   "top_reply": "[Farcaster] Buterin's revised Frames proposal would let wallet owners pick their own signature scheme and retire the old signing key The quantum-safe plan would let an account switch away from its old key, but developers have not yet settled the design of the built-in account it relies on. https://ethernews.org/story/buterins-revised-frames-proposal-would-let-wallet-owners-597d87a978?utm_source=farcaster&utm_medium=social&utm_campaign=story"
 }
