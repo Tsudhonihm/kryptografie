@@ -1,18 +1,18 @@
 {
-  "state": "conflict",
-  "ring_color": "#f59e0b",
-  "sphere_light": "#fde047",
-  "sphere_mid": "#d97706",
-  "sphere_dark": "#78350f",
-  "sphere_rim": "#f59e0b",
-  "hex_tag": "0x7C_CONFLICT",
-  "emoji": "\ud83e\uddd0",
-  "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQC BUILD VS LEGACY RISK",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
+  "mode": "none",
+  "label": "STATE: VIGILANT // PQ UPGRADES+AUDIT MODE ON",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-31 11:02:02 UTC",
-  "top_reply": "[Farcaster] 2027 will be the year of the quantum transition My focus's shifting toward projects actively building Quantum-resistant infra + privacy. Less talk, more shipping Already have few on my radar, gonna slowly DCA into them Golden era of easy airdrops is pretty much over. Time to double down, adapt n maximize returns elsewhere AI is another direction I'm actively exploring, building some stuff for irl 2026 was good. 2027 HAS TO BE EVEN BETTER! Cheers, fams. DYOR \ud83e\udd1d Sincerely, your Degenerate - Drive"
+  "updated_at": "2026-12-31 11:07:06 UTC",
+  "top_reply": "[Farcaster] The Ether, December 30 - Charon v2.0.0 is the first stable release ready - Lido LEGO grant proposal: leafcheck, an offline check of post-quantum key - Lido Staking unit head lays out 2027 plan for Lido Staking https://ethernews.org/day/2026-12-30"
 }
