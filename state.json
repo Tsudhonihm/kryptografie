@@ -8,11 +8,11 @@
   "hex_tag": "0xFF_BREACH_RISK",
   "emoji": "\ud83d\udea8",
   "mode": "glitch-active",
-  "label": "STATE: BREACH // Bittensor hacked $38M exploit",
+  "label": "STATE: BREACH // ACTIVE EXPLOIT: $38M DRAIN",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2026-12-31 02:10:42 UTC",
+  "updated_at": "2026-12-31 02:15:47 UTC",
   "top_reply": "[Farcaster] Bittensor halted yesterday after 229,157 TAO, about $38M, left five wallets rekeyed without owner signatures. Its post quantum migration trusted a RISC Zero proof check still on 3.1.0, two weeks after the forged receipt advisory. A new key route is a new way to own the wallet. https://docs.taoswap.org/blog/bittensor-hack-december-2026/"
 }
