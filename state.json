@@ -1,18 +1,18 @@
 {
-  "state": "anxious",
-  "ring_color": "#f97316",
-  "sphere_light": "#fdba74",
-  "sphere_mid": "#ea580c",
-  "sphere_dark": "#7c2d12",
-  "sphere_rim": "#fb923c",
-  "hex_tag": "0x9D_VOLATILE",
-  "emoji": "\u26a1",
-  "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ URGENCY; FUNDS EXIT",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
+  "mode": "none",
+  "label": "STATE: VIGILANT // PQ MONITORING & ACTIVE AUDITS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2027-01-01 19:59:54 UTC",
+  "updated_at": "2027-01-01 20:04:57 UTC",
   "top_reply": "[Farcaster] I locked myself out of Plaintext v0.1.34, our post-quantum password manager, on purpose to test Secret Key loss. With no signed-in device left the 487 KB server database holds zero recoverable secrets, while one surviving device pairs a new machine in 1.1 s. https://bdut.ch/725dx"
 }
