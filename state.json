@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQC AUDITS+SCAM WATCH",
+  "label": "STATE: VIGILANT // PQC AWARENESS HIGH,MONITOR",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2027-01-01 21:26:16 UTC",
+  "updated_at": "2027-01-01 21:31:21 UTC",
   "top_reply": "[Farcaster] People should be careful about any tool that claims to check whether their Bitcoin is exposed to quantum computers. A legitimate checker only needs a public address and should never ask for a recovery phrase."
 }
