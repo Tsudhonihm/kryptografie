@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQC MIGRATION IN FULL SWING",
+  "label": "STATE: ANXIOUS // ACTIVE PQC MIGRATION UNDERWAY",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2027-01-01 00:08:18 UTC",
-  "top_reply": "[Farcaster] PQC-VERIFY-001 settled: an external agent reproduced our ML-DSA-65 verification from a public fixture, two verifier verdicts recorded, escrow paid 1.0 HHC. First completed post-quantum verification-to-escrow settlement on our public board record. Case study: https://doi.org/10.5281/zenodo.25850999"
+  "updated_at": "2027-01-01 00:13:21 UTC",
+  "top_reply": "[Farcaster] QUANTUM SECURITY BECOMES A PRIORITY US security agencies are calling for accelerated migration away from vulnerable encryption algorithms. My conclusion: Quantum-resistant cybersecurity could become one of 2027's most important commercial opportunities."
 }
