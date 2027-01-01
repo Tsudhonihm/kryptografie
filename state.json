@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQC MIGRATION UNDERWAY",
+  "label": "STATE: VIGILANT // PQC migration underway",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2027-01-01 12:03:03 UTC",
+  "updated_at": "2027-01-01 12:08:10 UTC",
   "top_reply": "[Farcaster] That 5.46M number is the part that sticks with me. Everyone talks about quantum like a future problem, but those exposed keys are already sitting there waiting. Banks having the first real trouble makes sense too, they have the most old systems nobody wants to touch."
 }
