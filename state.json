@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE PQ MIGRATION TALK",
+  "label": "STATE: ANXIOUS // PQ MIGRATION ACTIVELY UNDERWAY",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2027-01-01 16:57:37 UTC",
+  "updated_at": "2027-01-01 17:12:54 UTC",
   "top_reply": "[Farcaster] Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check Bitcoin's quantum scare cost holders dearly in December. Learn what's at risk, what isn't, and how to check your own wallet for free."
 }
