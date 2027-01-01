@@ -8,11 +8,11 @@
   "hex_tag": "0x5B_VIGILANT",
   "emoji": "\ud83e\uddff",
   "mode": "none",
-  "label": "STATE: VIGILANT // PQC MIGRATION ACTIVE",
+  "label": "STATE: VIGILANT // PQC migration underway",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2027-01-01 04:52:32 UTC",
+  "updated_at": "2027-01-01 05:02:39 UTC",
   "top_reply": "[Farcaster] quantum computers cant hack my wallet if theres nothing in it"
 }
