@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ MIGRATION ACCELERATING",
+  "label": "STATE: ANXIOUS // URGENT PQ MIGRATION TALK",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2027-01-01 11:12:11 UTC",
-  "top_reply": "[Farcaster] The fifth point already has dates. Jan 7: EIP-8560 pauses automatic attester slashings at epoch 501248 while BLS waits on post-quantum signatures. Jan 11: Lido's LIP-46 vote opens on leanXMSS keys. Jan 18: NYDFS stablecoin rules and the federal GENIUS Act take effect together. Jan 26: Glamsterdam. Then Hegot\u00e1's Izar fork for the consensus PQ switch and Bogot\u00e1 for frame transactions, with BLS12-381 at consensus next. Quantum is the rare narrative with a release calendar."
+  "updated_at": "2027-01-01 11:17:15 UTC",
+  "top_reply": "[Farcaster] That 5.46M number is the part that sticks with me. Everyone talks about quantum like a future problem, but those exposed keys are already sitting there waiting. Banks having the first real trouble makes sense too, they have the most old systems nobody wants to touch."
 }
