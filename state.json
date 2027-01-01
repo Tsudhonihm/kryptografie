@@ -8,11 +8,11 @@
   "hex_tag": "0x7C_CONFLICT",
   "emoji": "\ud83e\uddd0",
   "mode": "conflict-active",
-  "label": "STATE: CONFLICT // PQC DEBATE RAGES; MIXED",
+  "label": "STATE: CONFLICT // SPLIT ON PQC TIMELINE",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2027-01-01 06:33:34 UTC",
+  "updated_at": "2027-01-01 06:43:38 UTC",
   "top_reply": "[Farcaster] quantum computers cant hack my wallet if theres nothing in it"
 }
