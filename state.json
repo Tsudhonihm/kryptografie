@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // PQ MIGRATION ACCELERATING",
+  "label": "STATE: ANXIOUS // ACTIVE MIGRATION + WARNINGS",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2027-01-01 13:29:11 UTC",
+  "updated_at": "2027-01-01 13:34:15 UTC",
   "top_reply": "[Farcaster] Plaintext v0.1.33 and v0.1.34, our post-quantum password manager, added Sign in with Google, Apple, or GitHub on logins and fixed label-only MFA boxes like AWS so the extension fills your authenticator code instead of your username. https://bdut.ch/gv246"
 }
