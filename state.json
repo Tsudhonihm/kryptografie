@@ -8,11 +8,11 @@
   "hex_tag": "0x9D_VOLATILE",
   "emoji": "\u26a1",
   "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE QUANTUM MIGRATION",
+  "label": "STATE: ANXIOUS // ACTIVE PQC MIGRATION TALK",
   "sources": {
     "farcaster_count": 8,
-    "hackernews_count": 0
+    "hackernews_count": 8
   },
-  "updated_at": "2027-01-01 01:04:19 UTC",
+  "updated_at": "2027-01-01 01:09:24 UTC",
   "top_reply": "[Farcaster] QUANTUM SECURITY BECOMES A PRIORITY US security agencies are calling for accelerated migration away from vulnerable encryption algorithms. My conclusion: Quantum-resistant cybersecurity could become one of 2027's most important commercial opportunities."
 }
