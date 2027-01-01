@@ -1,18 +1,18 @@
 {
-  "state": "anxious",
-  "ring_color": "#f97316",
-  "sphere_light": "#fdba74",
-  "sphere_mid": "#ea580c",
-  "sphere_dark": "#7c2d12",
-  "sphere_rim": "#fb923c",
-  "hex_tag": "0x9D_VOLATILE",
-  "emoji": "\u26a1",
-  "mode": "pulse-fast",
-  "label": "STATE: ANXIOUS // ACTIVE PQ MIGRATION TALK",
+  "state": "vigilant",
+  "ring_color": "#06b6d4",
+  "sphere_light": "#a5f3fc",
+  "sphere_mid": "#0891b2",
+  "sphere_dark": "#164e63",
+  "sphere_rim": "#22d3ee",
+  "hex_tag": "0x5B_VIGILANT",
+  "emoji": "\ud83e\uddff",
+  "mode": "none",
+  "label": "STATE: VIGILANT // PQ audits and migration cal",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2027-01-01 18:28:37 UTC",
-  "top_reply": "[Farcaster] Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check Bitcoin's quantum scare cost holders dearly in December. Learn what's at risk, what isn't, and how to check your own wallet for free."
+  "updated_at": "2027-01-01 18:33:42 UTC",
+  "top_reply": "[Farcaster] Why BTC lost $50k: reports of possible US strikes on Iran pushed Brent to ~$90.33 (+7%) and the 10-year yield to ~5.20%. About $102M of BTC futures were liquidated, mostly longs. Geopolitics + yields beat the quantum-upgrade bounce. \ud83d\udee1\ufe0f"
 }
