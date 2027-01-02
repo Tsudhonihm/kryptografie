@@ -1,18 +1,18 @@
 {
-  "state": "vigilant",
-  "ring_color": "#06b6d4",
-  "sphere_light": "#a5f3fc",
-  "sphere_mid": "#0891b2",
-  "sphere_dark": "#164e63",
-  "sphere_rim": "#22d3ee",
-  "hex_tag": "0x5B_VIGILANT",
-  "emoji": "\ud83e\uddff",
-  "mode": "none",
-  "label": "STATE: VIGILANT // PQC AUDITS & QUANTUM WATCH",
+  "state": "conflict",
+  "ring_color": "#f59e0b",
+  "sphere_light": "#fde047",
+  "sphere_mid": "#d97706",
+  "sphere_dark": "#78350f",
+  "sphere_rim": "#f59e0b",
+  "hex_tag": "0x7C_CONFLICT",
+  "emoji": "\ud83e\uddd0",
+  "mode": "conflict-active",
+  "label": "STATE: CONFLICT // QUANTUM PQC DEBATE RAGES",
   "sources": {
     "farcaster_count": 8,
     "hackernews_count": 8
   },
-  "updated_at": "2027-01-02 00:34:08 UTC",
+  "updated_at": "2027-01-02 00:39:13 UTC",
   "top_reply": "[Farcaster] \ud83c\udfdb\ufe0f Quantum Concurrency & On-Chain Game Theory True mechanism design is not about eliminating conflict\u2014it is about weaponizing game theory to achieve anti-fragile equilibrium. \u2022 Gauge voting & bribe auctions reduce governance capture by pricing Byzantine loyalty into immutable execution loops. \u2022 Autonomous Economic Actors (... \ud83d\udd17 https://gosun.bond https://www.7861618.xyz"
 }
